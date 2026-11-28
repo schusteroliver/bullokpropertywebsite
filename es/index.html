@@ -3,206 +3,704 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BULLOK Properties · Análisis independiente de inmuebles para compradores en Barcelona</title>
-<meta name="description" content="Análisis independiente del inmueble que has encontrado en Barcelona: documentación, edificio y contrato. Honorarios fijos, sin comisión.">
+<title>¿Vas a firmar el contrato de arras? Estamos contigo | BULLOK</title>
+<meta name="description" content="Antes de firmar el contrato de arras en Barcelona: un arquitecto inspecciona la vivienda, revisamos la documentación y el contrato, y una persona te acompaña hasta la firma. Honorarios fijos, sin comisión.">
+<link rel="alternate" hreflang="en" href="https://bullokproperties.es/">
+<link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/">
+<link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/">
 <style>
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/dm-sans-latin-300-normal.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/dm-sans-latin-500-normal.woff2) format("woff2")}
-:root{--ink:#141414;--near:#111;--deep:#0b0b0b;--plat:#B8BCC2;--blue:#395A70;--mist:#DCE7ED;--muted:#5c6166;--max:1180px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--near);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
-a{color:inherit}img{max-width:100%}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
-.draft{background:var(--blue);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
-section{padding:112px 0;scroll-margin-top:0}
-.black{background:var(--near);color:#fff}.deep{background:var(--deep);color:#fff}.blue{background:var(--blue);color:#fff}.white{background:#fff;color:var(--ink)}
-.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin:0 0 20px;color:var(--blue)}
-.black .eyebrow,.deep .eyebrow{color:var(--plat)}.blue .eyebrow{color:var(--mist)}
-h1{margin:0;font-weight:300;font-size:clamp(42px,6.2vw,84px);line-height:1.02;letter-spacing:-.03em;max-width:12ch}
-h2{margin:0 0 20px;font-weight:300;font-size:clamp(30px,3.6vw,48px);line-height:1.08;letter-spacing:-.02em;max-width:20ch}
-h3{margin:0 0 10px;font-weight:500;font-size:20px}
-p{margin:0 0 16px}
-.lead{font-size:18px;max-width:56ch;color:#33373b}.black .lead,.deep .lead{color:#c9ccd0}.blue .lead{color:var(--mist)}
-.btn{display:inline-block;padding:16px 30px;border:1px solid #fff;background:#fff;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
-.btn.ghost{background:transparent;color:#fff}.btn:hover{background:transparent;color:#fff}.btn.ghost:hover{background:#fff;color:var(--ink)}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--mist);outline-offset:3px}
-.hero{position:relative;min-height:min(100vh,920px);display:flex;flex-direction:column;padding:0;background:#111 url(../assets/hero-home.jpg) 70% 50%/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.74) 40%,rgba(10,10,10,.12) 74%,rgba(10,10,10,.05) 100%)}
-.hero>*{position:relative}.hero .wrap{width:100%}.hero header{background:#111111}
-.bar{display:flex;align-items:center;justify-content:space-between;height:96px;gap:24px}
-.bar img{height:54px;width:auto;display:block}
-nav{display:flex;gap:30px;font-size:15px}nav a{text-decoration:none;color:#d7d9dc}nav a:hover{color:#fff}
-.herotext{margin-top:auto;padding-top:64px;padding-bottom:96px;color:#fff;display:flex;flex-direction:column;gap:26px}
-.herotext .eyebrow{color:var(--mist);margin:0}
-.sub{font-size:clamp(20px,2vw,24px);line-height:1.4;font-weight:300;color:#f1f2f3;max-width:30ch;margin:0}
-.herotext .body{font-size:17px;color:#d7d9dc;max-width:52ch;margin:0}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.split{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px}.split h2{margin:0}.split p{margin:0;max-width:46ch}
-.layers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid #fff;border-bottom:1px solid #fff}
-.layers div{padding:28px 18px;border-right:1px solid #6d8799;font-size:19px;font-weight:500}.layers div:last-child{border-right:0}
-.layers span{display:block;font-size:12px;letter-spacing:.18em;color:var(--mist);font-weight:400;margin-bottom:10px}
-.two{display:grid;grid-template-columns:5fr 6fr;gap:96px;align-items:center}
-.two img.tall{width:100%;height:600px;object-fit:cover;display:block}
-.rows>div{border-top:1px solid var(--ink);padding:18px 0;display:grid;grid-template-columns:1fr 2fr;gap:16px}.rows{border-bottom:1px solid var(--ink)}
-.rows b{font-size:19px;font-weight:500}.rows span{font-size:16px;color:#33373b}
-.blue .rows>div,.blue .rows{border-color:#fff}.blue .rows span{color:var(--mist)}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:56px}
-.svc{border-top:1px solid #4a4d52;padding-top:28px;display:flex;flex-direction:column}
-.role{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mist)}
-.svc h3{margin-top:10px}.price{font-size:42px;font-weight:300;margin:4px 0}.price small{font-size:14px;color:var(--plat);font-weight:400}
-.q{font-weight:500;margin:10px 0}.svc ul{margin:0 0 24px;padding-left:18px;font-size:15px;color:#c9ccd0}.svc li{margin-bottom:6px}
-.not{margin-top:auto;padding-top:20px;border-top:1px solid #333;font-size:14px;color:#9aa0a6}.not b{display:block;color:#fff;font-weight:500;margin-bottom:4px}
-.note{font-size:15px;color:var(--plat);margin-top:36px}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:48px 0 96px;counter-reset:s}
-.steps div{border-top:1px solid var(--ink);padding-top:18px;counter-increment:s}.steps div::before{content:"0" counter(s);font-size:12px;letter-spacing:.18em;color:var(--blue)}
-.steps p{font-size:15px;color:#33373b}
-table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:14px 16px 14px 0;border-bottom:1px solid #d5d8db;vertical-align:top}th{font-weight:500;border-bottom:1px solid var(--ink)}
-details{border-bottom:1px solid #333;padding:20px 0}summary{cursor:pointer;font-size:19px;list-style:none}summary::-webkit-details-marker{display:none}
-summary::after{content:"+";float:right;font-weight:300;font-size:24px;line-height:1}details[open] summary::after{content:"–"}details p{margin:12px 0 0;color:#c9ccd0;max-width:70ch}
-.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
-.people img{width:100%;height:520px;object-fit:cover;object-position:50% 20%;display:block;margin-bottom:18px}
-.people b{font-size:22px;font-weight:500;display:block}.people span{font-size:15px;color:var(--muted)}
-.teamhead{display:grid;grid-template-columns:5fr 6fr;gap:96px;align-items:end}.teamhead h2{margin:0}.teamhead>p{font-size:clamp(19px,2vw,24px);line-height:1.4;font-weight:300;margin:0}
-form label{display:block;font-size:14px;color:#c9ccd0;margin-bottom:16px}
-form input:not([type=checkbox]),form select,form textarea{display:block;width:100%;margin-top:6px;padding:13px;background:#1b1b1b;border:1px solid #3a3a3a;color:#fff;font:inherit;font-size:16px;border-radius:0}
+:root{--ink:#141414;--near:#111;--plat:#B8BCC2;--blue:#395A70;--mist:#DCE7ED;--sage:#819388;--sagelight:#DCE4DC;--muted:#5c6166;--line:#d9dcdf;--max:1160px;--pad:40px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3,p{margin:0}
+h1{font-weight:300;font-size:clamp(44px,6vw,88px);line-height:.98;letter-spacing:-.035em}
+h2{font-weight:300;font-size:clamp(28px,3vw,42px);line-height:1.08;letter-spacing:-.024em}
+h3{font-weight:500;font-size:21px;line-height:1.3;letter-spacing:-.005em}
+.label{font-size:15px;color:var(--blue);font-weight:500;margin-bottom:22px}
+.big{font-size:clamp(17px,1.35vw,19px);line-height:1.5;font-weight:300}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:16px;font-family:inherit;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.onphoto{background:#fff;color:var(--ink);border-color:#fff}
+.btn.onphoto:hover{background:var(--mist);border-color:var(--mist)}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.textlink{font-weight:500;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.dark :focus-visible,.hero :focus-visible{outline-color:#fff}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:30;background:#111;transition:box-shadow .25s}
+.top.solid{box-shadow:0 1px 0 rgba(255,255,255,.12)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:28px}
+.bar img{height:42px;width:auto;flex:none;max-width:none}
+.top nav{display:flex;gap:32px;font-size:15px;white-space:nowrap}
+.top nav a{text-decoration:none;color:#e4e6e8}
+.top nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex;gap:12px;font-size:14px}
+.lang a{color:#a9aeb3;text-decoration:none}
+.lang a[aria-current]{color:#fff;border-bottom:1px solid #fff}
+.top .btn{min-height:44px;padding:0 22px;font-size:15px;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;background:#111 url(../assets/case/codols-living.jpg) 62% 55%/cover no-repeat;color:#fff;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(98deg,rgba(14,12,10,.93) 0%,rgba(14,12,10,.8) 36%,rgba(20,16,12,.34) 66%,rgba(20,16,12,.16) 100%),linear-gradient(0deg,rgba(14,12,10,.72) 0%,rgba(14,12,10,0) 36%)}
+.heroin{position:relative;width:100%;padding-top:120px;padding-bottom:150px}
+.hero h1{max-width:8.5ch}
+.hook{margin-top:24px;max-width:40ch;font-size:clamp(18px,1.6vw,21px);line-height:1.45;font-weight:300;color:#f2f3f4}
+.hero .cta{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.hero .textlink{color:#fff}
+.rise{opacity:0;transform:translateY(18px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.26s}.rise.d3{animation-delay:.4s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* stage panel: the path of a purchase */
+.stagewrap{position:relative;margin-top:-104px;z-index:5}
+.stage{background:#fff;box-shadow:0 30px 80px rgba(17,17,17,.16)}
+.stagehead{padding:26px 36px 0}
+.stagehead h2{font-size:clamp(24px,2.5vw,34px);max-width:26ch;margin-bottom:10px}
+.stagehead p{font-size:15px;color:#33373b;max-width:78ch}
+.stagehead b{display:block;font-size:16px;font-weight:500;margin-top:20px}
+.path{display:grid;grid-template-columns:repeat(4,1fr);padding:14px 36px 0;position:relative}
+.path::before{content:"";position:absolute;left:36px;right:36px;top:22px;height:1px;background:var(--line)}
+.path button{position:relative;background:none;border:0;padding:0 16px 16px 0;text-align:left;font:inherit;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+.path button::before{content:"";display:block;width:17px;height:17px;border-radius:50%;background:#fff;border:1px solid #9aa0a6;margin-bottom:12px;transition:background .2s,border-color .2s,box-shadow .2s}
+.path button:hover{color:var(--ink)}
+.path button[aria-selected=true]{color:var(--ink);font-weight:500;border-bottom-color:var(--blue)}
+.path button[aria-selected=true]::before{background:var(--blue);border-color:var(--blue);box-shadow:0 0 0 6px var(--mist)}
+.path button.done::before{background:var(--ink);border-color:var(--ink)}
+.pane{display:grid;grid-template-columns:7fr 5fr;gap:44px;padding:26px 36px 30px;border-top:1px solid var(--line)}
+.pane[hidden]{display:none}
+.pane h3{font-size:clamp(21px,2vw,26px);font-weight:300;letter-spacing:-.02em;line-height:1.15;margin-bottom:10px;max-width:26ch}
+.pane p{color:#33373b;max-width:56ch}
+.pane .do{background:var(--sagelight);padding:20px 22px;align-self:start}
+.pane .do b{display:block;font-weight:500;margin-bottom:8px}
+.pane .do p{font-size:15px;margin-bottom:14px;color:var(--ink)}
+.pane .do .btn{width:100%}
+.promise{display:flex;gap:36px;flex-wrap:wrap;padding:20px 0 0;font-size:15px;color:#33373b}
+.promise span{display:flex;align-items:center;gap:12px}
+.promise span::before{content:"";width:9px;height:9px;background:var(--sage);border-radius:50%}
+
+/* case */
+.case{background:var(--mist)}
+.casehead{display:grid;grid-template-columns:6fr 5fr;gap:96px;align-items:end;margin-bottom:64px}
+.casehead h2{max-width:16ch}
+.casehead .big{color:#2c3033}
+.casegrid{display:grid;grid-template-columns:4fr 4fr 5fr;gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.casegrid>div{padding:34px 36px 36px 0;border-right:1px solid rgba(20,20,20,.25)}
+.casegrid>div+div{padding-left:36px}
+.casegrid>div:last-child{border-right:0;padding-right:0}
+.casegrid h3{font-size:24px;font-weight:300;letter-spacing:-.015em;margin-bottom:16px}
+.casegrid p,.casegrid li{font-size:16px;color:#2c3033}
+.casegrid ul{margin:0;padding:0;list-style:none}
+.casegrid li{padding:11px 0;border-top:1px solid rgba(20,20,20,.16)}
+.casegrid li:first-child{border-top:0;padding-top:0}
+.caseout{display:grid;grid-template-columns:1fr 1fr;gap:28px 96px;margin-top:48px}
+.caseout p{font-size:clamp(18px,1.5vw,21px);line-height:1.55;font-weight:300}
+/* hero credit */
+.credit{position:absolute;right:var(--pad);bottom:122px;font-size:13px;color:#d9d6d0;max-width:26ch;text-align:right;margin:0}
+/* calm band */
+.feel{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:start}
+.feel h2{max-width:14ch}
+.feel p{font-size:clamp(17px,1.3vw,18px);line-height:1.55;font-weight:300;color:#23272a;margin-bottom:14px;max-width:52ch}
+/* case file */
+.casefile{background:#fff}
+.cf-head{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:end;margin-bottom:32px}
+.cf-head h2{max-width:17ch;font-size:clamp(30px,3.6vw,50px)}
+.cf-head .big{color:#33373b}
+figure{margin:0}
+figcaption{font-size:14px;line-height:1.5;color:#4a4f54;margin-top:10px}
+figcaption b{color:var(--ink);font-weight:500}
+.cf-shown{display:grid;grid-template-columns:2.1fr 1fr;gap:16px;align-items:start}
+.cf-shown img{width:100%;height:380px;object-fit:cover}
+.cf-sub{font-size:clamp(22px,2.2vw,28px);font-weight:300;letter-spacing:-.02em;margin:48px 0 18px}
+.cf-evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cf-evidence img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cf-evidence figcaption{font-size:15px;color:#33373b;max-width:42ch}
+.cf-ledger{display:grid;grid-template-columns:6fr 5fr;gap:64px;margin-top:48px;padding-top:36px;border-top:1px solid var(--ink)}
+.cf-why h3{font-size:clamp(21px,2vw,26px);font-weight:300;letter-spacing:-.02em;margin-bottom:12px;max-width:26ch}
+.cf-why ul{list-style:none;margin:0;padding:0}
+.cf-why li{padding:11px 0;font-size:15px;border-top:1px solid var(--line);color:#33373b;max-width:58ch}
+.cf-why li b{color:var(--ink);font-weight:500}
+.cf-sum{background:var(--mist);padding:22px 26px;align-self:start}
+.cf-sum table{font-size:15px}
+.cf-sum td{border-bottom:1px solid rgba(20,20,20,.18);padding:10px 0;color:var(--ink)}
+.cf-sum td:last-child{text-align:right;white-space:nowrap;color:var(--ink);padding-left:20px}
+.cf-sum .tot td{font-weight:500;border-bottom:0;font-size:17px;padding-top:12px}
+.cf-sum p{font-size:14px;color:#3d4347;margin-top:14px}
+.cf-out{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:start;margin-top:48px}
+.cf-out .verdict{font-size:clamp(26px,3vw,40px);line-height:1.06;color:var(--ink);font-weight:300;letter-spacing:-.03em;max-width:16ch}
+.cf-out p{color:#33373b;margin-bottom:12px;max-width:58ch;font-size:15px}
+.small{font-size:14px!important;color:var(--muted)!important}
+/* founder case */
+.own-head{margin-bottom:28px}
+.own-head h2{max-width:20ch;font-size:clamp(30px,3.6vw,50px)}
+.by{margin-top:12px;color:var(--mist);font-size:16px}
+.own-grid{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:start}
+.own-text p{font-size:clamp(17px,1.3vw,18px);line-height:1.55;font-weight:300;color:#e4e6e8;margin-bottom:14px;max-width:52ch}
+.compare{border:1px solid #4a4e53;display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}
+.compare>div{padding:18px 22px;border-right:1px solid #4a4e53}
+.compare>div:last-child{border-right:0}
+.car-stage{position:relative;background:#000}
+.car-stage img{width:100%;height:440px;object-fit:contain;display:block}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;background:rgba(17,17,17,.72);color:#fff;font-size:30px;line-height:1;cursor:pointer;font-family:inherit}
+.car-btn:hover{background:var(--blue)}
+.car-btn.prev{left:0}.car-btn.next{right:0}
+.car-meta{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding-top:10px}
+.car-meta p{font-size:14px;color:#c3c7cb;margin:0}
+.car-meta span{font-size:14px;color:#a9aeb3;white-space:nowrap}
+.compare span{display:block;font-size:14px;color:var(--mist);margin-bottom:8px}
+.compare b{display:block;font-size:21px;font-weight:300;letter-spacing:-.015em;margin-bottom:8px}
+.compare p{font-size:15px;color:#c3c7cb}
+.compare .note{padding:14px 22px;font-size:14px;color:#a9aeb3}
+.held{background:var(--sagelight)}
+.held .cf-head{margin-bottom:28px}
+.held .cf-head h2{max-width:20ch}
+.held-fig img{width:100%;height:340px;object-fit:cover;object-position:50% 42%;display:block}
+.held-fig figcaption{margin:8px 0 26px}
+.held-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink)}
+.held-grid li{padding:18px 22px 6px 0;border-right:1px solid rgba(20,20,20,.18);margin-right:22px}
+.held-grid li:last-child{border-right:0;margin-right:0}
+.held-grid h3{font-size:16px;font-weight:500;margin-bottom:8px;padding-left:20px;position:relative}
+.held-grid h3::before{content:"";position:absolute;left:0;top:.42em;width:10px;height:6px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.held-grid p{font-size:15px;color:#33373b}
+.held .cf-out{margin-top:36px}
+@media(max-width:900px){.held-grid{grid-template-columns:1fr 1fr}.held-grid li:nth-child(2){border-right:0;margin-right:0}}
+@media(max-width:560px){.held-grid{grid-template-columns:1fr}.held-grid li{border-right:0;margin-right:0;border-bottom:1px solid rgba(20,20,20,.18);padding-bottom:14px}}
+/* dossier request */
+.dossier{background:var(--mist)}
+.dz{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:start}
+.dz h2{margin-bottom:14px;max-width:18ch}
+.dz .big{color:#2c3033;margin-bottom:12px;max-width:52ch}
+.dz form{background:#fff;padding:24px 26px}
+.dz form label{color:var(--ink)}
+.dz form input:not([type=checkbox]){background:#fff;border:1px solid #9aa0a6;color:var(--ink)}
+.dz form input:focus{outline:2px solid var(--blue)}
+.dz .fnote{color:var(--muted)}
+/* research */
+.research{background:var(--sagelight)}
+.rs-head{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:end;margin-bottom:28px}
+.rs-head h2{max-width:17ch}
+.rs-head .big{color:#2c3033}
+.rs-row{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-bottom:22px}
+.rs-row>div{padding:20px 26px 22px 0;border-right:1px solid rgba(20,20,20,.25)}
+.rs-row>div+div{padding-left:26px}
+.rs-row>div:last-child{border-right:0}
+.rs-row b{display:block;font-size:clamp(30px,3.2vw,42px);font-weight:300;letter-spacing:-.03em;line-height:1.05;margin-bottom:12px}
+.rs-row p{color:#2c3033;max-width:36ch;font-size:15px}
+.teamtitle{margin-bottom:28px}
+.rs-viz{display:grid;grid-template-columns:7fr 4fr;gap:56px;align-items:start;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:26px 0 28px;margin-bottom:16px}
+.legend{display:flex;gap:26px;flex-wrap:wrap;font-size:14px;color:#2c3033;margin-bottom:18px}
+.legend i{display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px}
+.legend .plan,.vbar.plan{background:#aebfb3}
+.legend .did,.vbar.did{background:var(--ink)}
+.brow{display:grid;grid-template-columns:190px 1fr;gap:18px;align-items:center;padding:10px 0}
+.brow p{font-size:15px;color:var(--ink);line-height:1.3}
+.vbar{height:26px;margin:3px 0;position:relative;min-width:2px}
+.vbar b{position:absolute;left:100%;margin-left:8px;top:50%;transform:translateY(-50%);font-size:15px;font-weight:500;color:var(--ink)}
+.dotgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;max-width:250px;margin-bottom:16px}
+.dotgrid span{aspect-ratio:1;border-radius:50%;background:#aebfb3}
+.dotgrid span.on{background:var(--ink)}
+.dots p{font-size:15px;color:#2c3033;max-width:30ch}
+.dots p b{font-weight:500;font-size:19px;color:var(--ink)}
+/* sections */
+section{padding:76px 0}
+.calm{background:var(--sagelight)}
+.dark{background:var(--near);color:#fff}
+.bluebg{background:var(--blue);color:#fff}
+.intro{padding-top:64px}
+.cols{display:grid;grid-template-columns:5fr 6fr;gap:104px;align-items:start}
+.calm h2{max-width:15ch}
+.moments>div{padding:30px 0;border-top:1px solid rgba(20,20,20,.28)}
+.moments>div:last-child{border-bottom:1px solid rgba(20,20,20,.28)}
+.moments h3{margin-bottom:8px;font-size:26px;font-weight:300;letter-spacing:-.015em}
+.moments p{color:#2c3033;max-width:54ch}
+
+.checks{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center}
+.checks figure{margin:0;position:relative}
+.checks figure img{width:100%;height:400px;object-fit:cover}
+.checks figcaption{font-size:14px;color:var(--muted);margin-top:12px}
+.checks h2{margin-bottom:14px;max-width:18ch}
+.checks .big{color:#33373b;margin-bottom:20px;max-width:48ch}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:12px 0;border-top:1px solid var(--line);font-size:15px;color:#33373b}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list b{font-weight:500;font-size:17px;color:var(--ink)}
+
+.story{display:grid;grid-template-columns:6fr 5fr;gap:96px;align-items:start;margin-bottom:104px}
+.story h2{max-width:13ch}
+.storytext p{font-size:clamp(19px,1.6vw,22px);line-height:1.55;font-weight:300;color:#e4e6e8;margin-bottom:22px}
+.storytext .sig{font-size:16px;font-weight:400;color:var(--mist);margin:34px 0 0}
+.peopletitle{font-size:26px;font-weight:300;letter-spacing:-.015em;margin-bottom:28px}
+.dark .label{color:var(--mist)}
+.people{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.people img{width:100%;height:380px;object-fit:cover;object-position:50% 18%}
+.people .who{padding-top:20px}
+.people b{font-size:20px;font-weight:400;letter-spacing:-.01em;display:block}
+.people span{font-size:15px;color:#a9aeb3;display:block;max-width:52ch;margin-top:4px}
+.howcontact{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:36px;padding-top:24px;border-top:1px solid #3a3d41}
+.howcontact b{display:block;font-weight:500;font-size:18px;margin-bottom:6px}
+.howcontact p{font-size:15px;color:#c3c7cb}
+
+.svchead{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:end;margin-bottom:32px}
+.svchead .big{color:#33373b}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink)}
+.svc{padding:26px 26px 24px;border-right:1px solid var(--ink);display:flex;flex-direction:column}
+.svc:last-child{border-right:0}
+.svc.main{background:var(--mist)}
+.svc .q{font-size:14px;color:var(--blue);font-weight:500;margin-bottom:14px}
+.svc h3{font-size:22px;font-weight:300;letter-spacing:.06em}
+.price{font-size:38px;font-weight:300;letter-spacing:-.03em;line-height:1.1;margin:6px 0 2px}
+.vat{font-size:13px;color:var(--muted);margin-bottom:16px}
+.svc ul{margin:0 0 18px;padding:0;list-style:none;font-size:15px}
+.svc li{padding:8px 0;border-top:1px solid rgba(20,20,20,.16)}
+.not{margin-top:auto;font-size:14px;color:var(--muted);padding-top:18px;border-top:1px solid var(--ink)}
+.not b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+.svcnote{margin-top:28px;font-size:16px;color:#33373b;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+.indep{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:start}
+.indep h2{margin-bottom:16px;max-width:18ch}
+.indep .big{color:var(--mist);margin-bottom:18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 18px 11px 0;border-bottom:1px solid rgba(255,255,255,.3);vertical-align:top}
+th{font-weight:500;border-bottom:1px solid #fff}
+td:last-child,th:last-child{color:var(--mist)}
+
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+details{border-top:1px solid var(--line);padding:15px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:24px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:300;font-size:26px;line-height:1;color:var(--blue)}
+details[open] summary::after{content:"–"}
+details p{margin-top:14px;color:#33373b;max-width:64ch}
+
+.contact{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:start}
+.contact h2{margin-bottom:24px;max-width:12ch}
+.contact .big{color:#d3d6d9;margin-bottom:34px}
+.direct{font-size:17px;line-height:2}
+.direct a{text-underline-offset:5px;text-decoration-thickness:1px}
+form label{display:block;font-size:14px;color:#d3d6d9;margin-bottom:12px}
+form input:not([type=checkbox]),form select,form textarea{display:block;width:100%;margin-top:5px;padding:10px 12px;background:#1c1c1c;border:1px solid #45494e;color:#fff;font:inherit;font-size:16px;border-radius:0}
 form input:focus,form select:focus,form textarea:focus{outline:2px solid var(--mist);outline-offset:1px}
-.opt{color:#8a9096;font-size:12px}.chk{display:flex!important;gap:10px;align-items:flex-start}.chk input{margin-top:4px}
-.btn.light{background:#fff;color:var(--ink)}.fnote{font-size:13px;color:#9aa0a6;margin-top:14px}
-.alt{margin-top:22px;padding-top:18px;border-top:1px solid #3a3a3a;font-size:15px}
-.contact{display:grid;grid-template-columns:5fr 6fr;gap:96px;align-items:start}
-footer{background:var(--deep);color:#8a9096;font-size:13px;padding:40px 0 100px;border-top:1px solid #2a2a2a}
-.fgrid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}footer a{color:#c9ccd0}
-.wa{position:fixed;right:22px;bottom:22px;z-index:20;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;text-decoration:none;padding:13px 22px 13px 18px;font-size:15px;font-weight:500;box-shadow:0 6px 24px rgba(0,0,0,.35);border-radius:999px}
-.wa svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8}.wa:hover{background:#1ebe5b}
-@media(max-width:960px){nav{display:none}section{padding:72px 0}.wrap{padding:0 24px}.two,.contact,.teamhead{grid-template-columns:1fr;gap:36px}.grid3,.steps,.people{grid-template-columns:1fr}.layers{grid-template-columns:repeat(2,minmax(0,1fr))}.layers div{border-bottom:1px solid #6d8799}.layers div:nth-child(2n){border-right:0}.two img.tall{height:380px}.people img{height:420px}.bar .btn{padding:10px 14px;font-size:14px}.bar img{height:46px}.hero{background-position:78% 50%}.hero::before{background:rgba(10,10,10,.72)}.wa span{display:none}.wa{padding:14px}.rows>div{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.lang{display:flex;gap:10px;font-size:13px;letter-spacing:.08em}.lang a{color:#9aa0a6;text-decoration:none}.lang a[aria-current]{color:#fff;border-bottom:1px solid #fff}
+.opt{color:#8f959b;font-size:13px}
+.chk{display:flex!important;gap:12px;align-items:flex-start}
+.chk input{margin-top:5px;width:18px;height:18px}
+.fnote{font-size:14px;color:#a9aeb3;margin-top:16px}
+footer{background:#0d0d0d;color:#8f959b;font-size:14px;padding:44px 0 110px}
+.fgrid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer a{color:#d3d6d9}
+.wa{position:fixed;right:22px;bottom:22px;z-index:20;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;text-decoration:none;padding:13px 22px 13px 18px;font-size:15px;font-weight:500;box-shadow:0 6px 24px rgba(0,0,0,.3);border-radius:999px}
+.wa svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8}
+.wa:hover{background:#1ebe5b}
+
+@media(max-width:1020px){
+  :root{--pad:24px}
+  .top nav{display:none}
+  .bar{height:72px}.bar img{height:42px}
+  section{padding:56px 0}
+  .heroin{padding-top:104px;padding-bottom:0}
+  .cols,.checks,.story,.svchead,.indep,.faq,.contact,.feel,.cf-head,.cf-ledger,.cf-out,.own-grid,.rs-head,.dz{grid-template-columns:1fr;gap:36px}
+  .cf-shown,.cf-evidence,.rs-row,.rs-viz,.compare{grid-template-columns:1fr}
+  .compare>div{border-right:0;border-bottom:1px solid #4a4e53}
+  .car-stage img{height:260px}
+  .brow{grid-template-columns:1fr;gap:4px}
+  .cf-shown img{height:auto}
+  .rs-row>div,.rs-row>div+div{padding:26px 0;border-right:0;border-bottom:1px solid rgba(20,20,20,.25)}
+  .rs-row>div:last-child{border-bottom:0}
+  .credit{position:static;text-align:left;max-width:none;margin:20px var(--pad) 0;padding-bottom:128px}
+  .heroin{padding-bottom:0}
+  .cf-sub,.cf-ledger,.cf-out{margin-top:64px}
+  .casegrid{grid-template-columns:1fr}
+  .casegrid>div,.casegrid>div+div{padding:28px 0;border-right:0;border-bottom:1px solid rgba(20,20,20,.25)}
+  .casegrid>div:last-child{border-bottom:0}
+  .stagehead,.path,.pane{padding-left:24px;padding-right:24px}
+  .path{grid-template-columns:1fr;padding-top:18px}
+  .path::before{display:none}
+  .path button{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:0;border-left:0}
+  .path button::before{margin:0;flex:none}
+  .pane{grid-template-columns:1fr;gap:28px}
+  .promise{gap:14px;flex-direction:column}
+  .checks figure img{height:380px}
+  .people,.howcontact,.svcs{grid-template-columns:1fr}
+  .people img{height:440px}
+  .svc{border-right:0;border-bottom:1px solid var(--ink)}.svc:last-child{border-bottom:0}
+  .svc .q{min-height:0}
+  .list li{grid-template-columns:1fr;gap:4px}
+  .hero{background-position:76% 50%}
+  .hero::before{background:rgba(12,12,12,.74)}
+  .wa span{display:none}.wa{padding:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{animation:none;opacity:1;transform:none}}
+@media(max-width:480px){.bar{gap:12px}.bar img{height:34px}.top .btn{padding:0 12px;font-size:14px}.lang{gap:9px}}
 </style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "BULLOK Properties", "legalName": "Bullok Advisory, S.L.", "url": "https://bullokproperties.es/es/", "description": "Inspección de la vivienda, revisión documental y revisión jurídica independientes para compradores de vivienda en Barcelona, antes de la oferta y del contrato de arras. Honorarios fijos, sin comisión, solo para el comprador.", "telephone": "+34653170007", "email": "hola@bullokproperties.es", "address": {"@type": "PostalAddress", "streetAddress": "Calle Taulat 40, 1º 2ª", "postalCode": "08005", "addressLocality": "Barcelona", "addressCountry": "ES"}, "areaServed": ["Barcelona", "Barcelona metropolitan area", "Maresme"], "knowsLanguage": ["en", "es", "de"], "founder": {"@type": "Person", "name": "Oliver Schuster"}, "makesOffer": [{"@type": "Offer", "name": "CHECK", "price": "690", "priceCurrency": "EUR", "description": "Revisión inicial de la documentación del inmueble: informe escrito de riesgos y cuestiones abiertas, y una sesión para explicarlo."}, {"@type": "Offer", "name": "INSPECT", "price": "2474", "priceCurrency": "EUR", "description": "Inspección de la vivienda por un arquitecto e informe técnico, revisión completa de documentación y contratos, diagnóstico de cada riesgo relevante y una conclusión."}, {"@type": "Offer", "name": "ADVISE", "price": "5374", "priceCurrency": "EUR", "description": "Todo lo de INSPECT más propuesta de condiciones de compra, redacción de contratos por un abogado independiente y acompañamiento hasta la firma."}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué debo comprobar antes de firmar el contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "Antes de la firma de arras, lo que más suele importar es: quién es de verdad el propietario y qué cargas tiene el inmueble (la nota simple), el estado de la vivienda y del edificio, si el edificio ha pasado la inspección técnica (ITE), las cuentas y las obras previstas de la comunidad de propietarios, y qué dice el contrato sobre tu señal si te deniegan la hipoteca o aparece un problema. Lo comprobamos todo y te lo explicamos antes de firmar."}}, {"@type": "Question", "name": "¿Qué es un contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "El contrato de arras es el contrato privado que comprador y vendedor firman antes de la escritura. Fija el precio y los plazos, y con él entregas una señal, a menudo el 10 % del precio. Qué pasa con esa señal si una de las partes se retira depende de cómo esté redactado el contrato. Es la firma que te compromete; por eso las comprobaciones van antes."}}, {"@type": "Question", "name": "¿Qué es una nota simple y por qué importa?", "acceptedAnswer": {"@type": "Answer", "text": "La nota simple es el extracto del Registro de la Propiedad. Dice quién es el propietario, cómo se describe la finca y qué cargas tiene, como hipotecas o embargos. Cualquiera puede pedirla por unos euros. Su valor está en leerla junto al anuncio y los planos: así es como se detecta, por ejemplo, una terraza que se enseña pero no está registrada."}}, {"@type": "Question", "name": "¿Qué es la ITE?", "acceptedAnswer": {"@type": "Answer", "text": "La ITE es la inspección técnica que deben pasar los edificios de viviendas antiguos en Cataluña. Recoge el estado de la cubierta, las fachadas, la estructura y las instalaciones, y lo que hay que reparar. Si falta o es desfavorable, las reparaciones suelen pagarlas los propietarios mediante derramas, así que debe entrar en tu decisión antes de hacer una oferta."}}, {"@type": "Question", "name": "¿Es esto una inspección de viviendas?", "acceptedAnswer": {"@type": "Answer", "text": "INSPECT y ADVISE incluyen una inspección de la vivienda antes de comprar (también llamada inspección técnica de vivienda) hecha por un arquitecto colegiado. Además cubren lo que una inspección sola no cubre: la documentación, la comunidad de propietarios y los contratos que te piden firmar. Hay quien llama a todo el conjunto due diligence inmobiliaria."}}, {"@type": "Question", "name": "¿Podéis garantizar que el inmueble no tiene problemas?", "acceptedAnswer": {"@type": "Answer", "text": "No, y nadie puede. Informamos de lo que muestran los documentos y la inspección, decimos dónde falta información y dejamos abierto lo que no se puede comprobar."}}, {"@type": "Question", "name": "Me han dado unos días para decidir. ¿Es suficiente?", "acceptedAnswer": {"@type": "Answer", "text": "Dinos primero la fecha. Antes de que nos contrates te decimos qué se puede entregar en ese tiempo, y te avisamos si el plazo es demasiado corto para que el trabajo sea útil."}}, {"@type": "Question", "name": "Ya he pagado una reserva. ¿Es demasiado tarde?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Todavía podemos analizar el inmueble y explicarte a qué te has comprometido."}}, {"@type": "Question", "name": "¿Basta con CHECK si estoy a punto de firmar?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente no. CHECK identifica riesgos a partir de documentos; no los analiza y no incluye inspección. Si estás cerca de firmar, lo habitual es que recomendemos INSPECT o ADVISE."}}, {"@type": "Question", "name": "¿Buscáis inmuebles?", "acceptedAnswer": {"@type": "Answer", "text": "No. Empezamos cuando ya has encontrado un inmueble. No vendemos, no anunciamos y no buscamos."}}, {"@type": "Question", "name": "¿Dónde trabajáis y en qué idiomas?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona, su área metropolitana y el Maresme, en español, inglés y alemán."}}], "inLanguage": "es"}]</script>
 </head>
 <body>
 
+<header class="top" id="topbar"><div class="wrap bar">
+  <a href="#top" aria-label="BULLOK Properties, inicio"><img src="../assets/logo-dark.png" alt="BULLOK Properties"></a>
+  <nav aria-label="Main"><a href="#stage">Tu momento</a><a href="#case">Casos reales</a><a href="#team">Quiénes somos</a><a href="#services">Servicios y precios</a><a href="#faq">Preguntas</a></nav>
+  <span class="lang"><a href="../index.html">EN</a><a href="index.html" aria-current="true">ES</a><a href="../de/index.html">DE</a></span>
+  <a class="btn onphoto" href="#contact">Contacto</a>
+</div></header>
+
 <main id="top">
-<section class="hero">
-  <header><div class="wrap bar"><a href="#top" aria-label="BULLOK Properties, inicio"><img src="../assets/logo-dark.png" alt="BULLOK Properties"></a>
-  <nav aria-label="Main"><a href="#stage">Antes de firmar</a><a href="#services">Servicios</a><a href="#how">Cómo trabajamos</a><a href="#team">Equipo</a><a href="#faq">Preguntas</a></nav><span class="lang"><a href="../index.html">EN</a><a href="../es/index.html" aria-current="true">ES</a><a href="../de/index.html">DE</a></span>
-  <a class="btn" href="#contact">Contacto</a></div></header>
-  <div class="wrap herotext">
-    <p class="eyebrow">Para el lugar que vas a llamar hogar</p>
-    <h1>Conoce lo que compras antes de firmar.</h1>
-    <p class="sub">Tu casa debería ser el lugar donde te sientes seguro. Eso empieza por una decisión que entiendes.</p>
-    <p class="body">Analizamos la documentación, el edificio y el contrato del inmueble que has encontrado en Barcelona, y te contamos lo que vemos. Honorarios fijos. Sin comisión. Solo para el comprador.</p>
-    <div class="cta"><a class="btn" href="#contact">Cuéntanos el inmueble</a><a class="btn ghost" href="#services">Ver los tres servicios</a></div>
+<div class="hero">
+  <div class="wrap heroin">
+    <h1 class="rise">No compras a solas.</h1>
+    <p class="hook rise d1">Has encontrado el lugar que quieres convertir en tu hogar. Antes de hacer una oferta o de firmar el contrato de arras, revisamos todo lo que una visita no enseña, y te acompañamos hasta la firma.</p>
+    <div class="cta rise d2"><a class="btn onphoto" href="#contact">Háblanos de tu futuro hogar</a><a class="textlink" href="#services">Ver servicios y precios</a></div>
+    <p class="credit">Un piso que revisamos en Barcelona en noviembre de 2026. Su historia está más abajo.</p>
+</div>
+</div>
+
+<div class="wrap stagewrap" id="stage">
+  <div class="stage rise d3">
+    <div class="stagehead"><div><h2>El mejor momento para llamarnos es antes de firmar nada.</h2><p>Hasta que firmes una oferta vinculante, pagues una reserva o firmes el contrato de arras, todavía puedes preguntar, poner condiciones y retirarte. Después tienes menos margen.</p></div><b>¿En qué punto estás ahora?</b></div>
+    <div class="path" role="tablist" aria-label="Tu momento en la compra">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" class="done">He encontrado una vivienda que me gusta</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="true">Estoy a punto de hacer una oferta</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false">El contrato de arras está sobre la mesa</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">Ya he firmado</button>
+    </div>
+    <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+      <div><h3>El mejor momento. No hay nada firmado.</h3><p>Todavía puedes hacer todas las preguntas y retirarte sin coste. Lo que encontremos ahora puede decidir si este será tu hogar, y a qué precio.</p></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>Leer la documentación y decirte qué debería preocuparte, antes de que pongas más tiempo y más ilusión.</p><a class="btn" href="#contact">Envíanos el anuncio</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2">
+      <div><h3>Haz tu oferta con seguridad.</h3><p>Es posible que la agencia te pida una respuesta rápida; es una parte normal de una venta. Unos días de comprobaciones ahora valen más que cualquier revisión después de comprometerte: lo que encontremos todavía puede influir en tu precio y en tus condiciones.</p></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>Un arquitecto inspecciona la vivienda y el edificio. Revisamos la documentación y los borradores de contrato, y te explicamos qué significan para tu oferta.</p><a class="btn" href="#contact">Dinos tu plazo</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+      <div><h3>Esta es la firma que te compromete.</h3><p>El contrato de arras es el contrato privado que fija el precio y los plazos antes de la escritura, y con él entregas una señal. Dinos la fecha que te han dado para la firma de arras. Te decimos con honestidad qué se puede comprobar en el tiempo que queda, y qué no.</p></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>Mirar primero el borrador del contrato y los plazos que ya corren, y después la vivienda y el edificio en el tiempo disponible.</p><a class="btn" href="#contact">Dinos tu fecha</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <div><h3>Todavía puedes entender lo que has comprado.</h3><p>No podemos deshacer un compromiso. Sí podemos enseñarte qué dicen de verdad tu nueva vivienda, el edificio y tu contrato, para que entres sabiendo lo que hay. Si alguna condición aún puede cambiarse lo valora un abogado dentro de ADVISE.</p></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>Leer lo que has firmado, ordenar los plazos y revisar la vivienda y el edificio antes de la escritura.</p><a class="btn" href="#contact">Cuéntanos qué has firmado</a></div>
+    </div>
   </div>
-</section>
+  <div class="promise"><span>Honorarios fijos, los mismos compres o no</span><span>Sin comisión de nadie</span><span>Trabajamos solo para el comprador</span></div>
+</div>
 
-<section class="blue" id="layers"><div class="wrap">
-  <div class="split"><h2>Seis capas, una conclusión.</h2><p class="lead">Cada hallazgo indica su fuente. Lo que no se puede comprobar queda abierto, y lo decimos.</p></div>
-  <div class="layers"><div><span>01</span>Inmueble</div><div><span>02</span>Legal</div><div><span>03</span>Comunidad</div><div><span>04</span>Finanzas</div><div><span>05</span>Mercado</div><div><span>06</span>Decisión</div></div>
-</div></section>
-
-<section class="white" id="why"><div class="wrap two">
-  <img class="tall" src="../assets/eixample-aerial.jpg" alt="Manzanas del Eixample de Barcelona vistas desde el aire">
+<section class="calm intro" style="margin-top:56px"><div class="wrap feel">
+  <h2>Ilusión por la vivienda, inquietud por la firma. Las dos cosas son normales.</h2>
   <div>
-    <p class="eyebrow">Por qué existimos</p>
-    <h2>Una casa no es una transacción.</h2>
-    <p class="lead" style="margin-bottom:28px">Es donde vivirá tu familia y donde estará buena parte de tus ahorros. Deberías entrar sabiendo qué hay detrás de las paredes, en los papeles y en las cuentas del edificio.</p>
-    <div class="rows"><div><b>Escuchado</b><span>Empezamos por tu situación y tus plazos, no por un producto.</span></div><div><b>Informado</b><span>Ves lo que dicen de verdad los documentos, el edificio y el contrato.</span></div><div><b>Con el control</b><span>Cada decisión sigue siendo tuya. Nos ocupamos de que la tomes con los ojos abiertos.</span></div></div>
+    <p>Probablemente es la decisión más grande que vas a tomar, y te piden tomarla en días. Lo primero es escuchar: tu situación, tu fecha y lo que te preocupa.</p>
+    <p>Después un arquitecto revisa la vivienda y el edificio, y nosotros leemos cada documento y cada contrato, para que firmes con seguridad. Una persona, con nombre y apellidos, te acompaña todo el camino. Cada decisión sigue siendo tuya. Solo que no la tomas a solas.</p>
   </div>
 </div></section>
 
-<section class="black" id="services"><div class="wrap">
-  <p class="eyebrow">Servicios y precios</p>
-  <h2>Tres niveles. Una pregunta cada uno.</h2>
-  <p class="lead">Te recomendamos un nivel tras una breve conversación sobre tu situación. El nivel depende de lo que necesitas de nosotros, no del presupuesto.</p>
-  <div class="grid3"><div class="svc"><span class="role">Identificar</span><h3>CHECK</h3><div class="price">€690 <small>IVA incluido</small></div><p class="q">¿Qué debería preocuparme?</p><ul><li>Revisión inicial de la documentación que nos facilitas</li><li>Informe escrito de riesgos y preguntas abiertas, con fuentes</li><li>Una sesión para explicarte el informe</li></ul><div class="not"><b>No incluye</b>Análisis de los riesgos detectados, visita al inmueble, inspección técnica, revisión de contratos, dictamen jurídico ni una recomendación de comprar o no.</div></div><div class="svc"><span class="role">Analizar</span><h3>INSPECT</h3><div class="price">€2,474 <small>IVA incluido</small></div><p class="q">¿Qué significan realmente estos riesgos?</p><ul><li>Due diligence completa de documentación, contratos y estado técnico</li><li>Inspección del inmueble por un arquitecto técnico e informe técnico</li><li>Diagnóstico de cada riesgo relevante y una conclusión</li><li>Una reunión de resultados</li></ul><div class="not"><b>No incluye</b>Proponer condiciones alternativas, redactar cláusulas o contratos, negociar ni contactar en tu nombre con la agencia, el vendedor o terceros.</div></div><div class="svc"><span class="role">Actuar</span><h3>ADVISE</h3><div class="price">€5,374 <small>IVA incluido</small></div><p class="q">¿Qué hacemos al respecto?</p><ul><li>Todo lo incluido en INSPECT</li><li>Propuesta de condiciones de compra</li><li>Redacción contractual por un abogado en ejercicio independiente</li><li>Orientación sobre el valor del inmueble</li><li>Comunicación con la agencia y otras partes, y apoyo en la negociación</li></ul><div class="not"><b>No incluye</b>Garantía de resultado, tasación oficial, búsqueda de inmuebles, gestión de hipoteca, asesoramiento fiscal, litigios ni obras de reforma.</div></div></div>
-  <p class="note"><a href="../assets/BULLOK_sample_report_INSPECT_ES.pdf" style="color:#fff">Ver un informe de ejemplo (redactado)</a> &nbsp;·&nbsp; Honorarios fijos, IVA incluido. Sin comisión. Sin honorarios de éxito.</p>
+
+
+<section class="casefile" id="case"><div class="wrap">
+  <div class="cf-head">
+    <h2>El piso era precioso. Las preguntas estaban en la cubierta.</h2>
+    <p class="big">En noviembre de 2026 una pareja nos pidió revisar un piso en Barcelona antes de hacer una oferta. Suelos hidráulicos originales, techos altos, un patio con pinturas. Les encantó, y a nosotros también.</p>
+  </div>
+
+  <div class="cf-shown">
+    <figure class="wide"><img src="../assets/case/codols-dining.jpg" alt="Salón comedor del piso con una mesa larga de nogal, lámpara colgante y puertas al balcón"><figcaption>Lo que enseña una visita: el salón, tal como se anuncia.</figcaption></figure>
+    <figure><img src="../assets/case/codols-atrium.jpg" alt="Patio interior del edificio con paredes decoradas, visto desde la galería del piso"><figcaption>El patio, fotografiado en nuestra visita.</figcaption></figure>
+  </div>
+
+  <h3 class="cf-sub">Lo que una visita no enseña</h3>
+  <div class="cf-evidence">
+    <figure><img src="../assets/case/codols-roof-paint.jpg" alt="Pintura impermeabilizante agrietada y desprendida en la cubierta transitable del edificio">
+      <figcaption><b>La cubierta.</b> La pintura impermeabilizante de la cubierta comunitaria está agrietada y se desprende. Nuestro arquitecto prevé que la comunidad necesite renovar la cubierta por completo a corto o medio plazo: unos 25.000 €.</figcaption></figure>
+    <figure><img src="../assets/case/codols-patio-render.jpg" alt="Una mano junto al revoco que se desprende de la pared de un patio interior">
+      <figcaption><b>Los patios interiores.</b> El revoco se desprende de las paredes a varias alturas, con riesgo de caída de fragmentos. Reparación estimada de los patios para la comunidad: de 35.000 a 40.000 €.</figcaption></figure>
+    <figure><img src="../assets/case/codols-lintel.jpg" alt="Dintel de madera deteriorado sobre una ventana del patio, con el revoco agrietado">
+      <figcaption><b>La madera.</b> Los marcos y dinteles de las ventanas de los patios se están deteriorando. Un edificio de 1900 debe pasar la inspección técnica (ITE). Aquí seguía pendiente, y hallazgos como estos son los que recoge.</figcaption></figure>
+  </div>
+
+  <div class="cf-ledger">
+    <div class="cf-why">
+      <h3>Por qué un comprador no lo habría encontrado solo</h3>
+      <ul>
+        <li><b>La cubierta y los patios</b> no forman parte de una visita. Nuestro arquitecto subió con las llaves.</li>
+        <li><b>El archivo municipal.</b> El agente creía que una rehabilitación de 2003 hacía innecesaria la inspección del edificio. El archivo es público, y no recoge ninguna rehabilitación que exima al edificio.</li>
+        <li><b>Las actas y las cuentas de la comunidad</b> mostraban un ejercicio cerrado en negativo y cubierto con una derrama. Una comunidad sin reservas paga las obras con más derramas a sus propietarios.</li>
+        <li><b>El modelo de oferta de la agencia</b> renunciaba al derecho del comprador a desistir si le denegaban la hipoteca, salvo que se marcara una casilla.</li>
+      </ul>
+    </div>
+    <div class="cf-sum">
+      <table>
+        <tr><td>Inspección técnica del edificio (ITE), honorarios</td><td>2.000 €</td></tr>
+        <tr><td>Renovación de la cubierta</td><td>25.000 €</td></tr>
+        <tr><td>Patios interiores</td><td>35.000–40.000 €</td></tr>
+        <tr class="tot"><td>Total orientativo para la comunidad</td><td>62.000–67.000 €</td></tr>
+      </table>
+      <p>Estimación del arquitecto a partir de una inspección visual, a repartir entre veinte propietarios según su coeficiente, antes de lo que pueda añadir la propia inspección.</p>
+    </div>
+  </div>
+
+  <div class="cf-out">
+    <p class="verdict">Con todo sobre la mesa, decidieron no hacer oferta.</p>
+    <div>
+      <p>Era un piso muy bueno, y el precio de salida no era el problema. La valoración general de nuestro arquitecto sobre el piso y el edificio fue favorable.</p>
+      <p>Lo que faltaba era transparencia: un coste para la comunidad que ningún anuncio menciona, una inspección todavía pendiente y un modelo de contrato que había que cambiar antes de firmarlo. Nuestro trabajo no era decir sí o no. Era hacer transparente la decisión, y lo hicimos. La tomaron ellos.</p>
+      <p class="small">Publicado con permiso de los clientes. Trece documentos revisados, 63 fotografías tomadas en la visita. <a class="textlink" href="#dossier">Pide el dossier completo de este caso</a></p>
+    </div>
+  </div>
 </div></section>
 
-<section class="blue" id="stage"><div class="wrap two" style="align-items:start">
+<section class="held" id="case2"><div class="wrap">
+  <div class="cf-head">
+    <h2>Otro piso, otra respuesta: este aguantó la revisión.</h2>
+    <p class="big">Un piso totalmente reformado en Barcelona, en un edificio de 1968. Evaluamos el piso, la comunidad, la documentación y los contratos, como siempre. Esta vez las respuestas fueron buenas.</p>
+  </div>
+  <figure class="held-fig">
+    <img src="../assets/case/eixample-facade.jpg" alt="Fachada de un edificio de viviendas en Barcelona con luz de tarde" loading="lazy">
+    <figcaption class="small">Barcelona. Foto ilustrativa, no es el edificio que revisamos. Foto: Oliver Schmid, Unsplash.</figcaption>
+  </figure>
+  <ul class="held-grid">
+    <li><h3>El piso</h3><p>Nuestro arquitecto lo visitó. La reforma es completa y la ejecución es muy buena.</p></li>
+    <li><h3>La inspección del edificio (ITE)</h3><p>La inspección recoge 22 deficiencias, ninguna grave. La comunidad las conoce y las está resolviendo.</p></li>
+    <li><h3>La comunidad</h3><p>Las actas muestran unos 151.000 € invertidos en obras en tres años, pagados con los fondos de la comunidad, para poner el edificio al día.</p></li>
+    <li><h3>La oferta y el contrato de arras</h3><p>Revisamos los modelos de la agencia. Eran equilibrados para el comprador, y no había nada que cambiar ni añadir.</p></li>
+  </ul>
+  <div class="cf-out">
+    <p class="verdict">Nada en los papeles lo impedía.</p>
+    <div>
+      <p>El Registro de la Propiedad no mostraba hipotecas ni embargos, y los certificados del piso estaban vigentes. Un edificio con una lista de reparaciones es normal en Barcelona. Lo que importa es si la comunidad se está ocupando y puede pagarlo, y aquí era así.</p>
+      <p>Nuestro trabajo es el mismo en los dos casos: hacer transparente la decisión. A veces eso significa una lista de cuestiones abiertas y su coste. A veces significa que puedes decidir con la cabeza tranquila.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="dark own" id="own"><div class="wrap">
+  <div class="own-head">
+    <h2>Mi propio piso: lo que no me contaron.</h2>
+    <p class="by">Oliver Schuster, fundador</p>
+  </div>
+  <div class="own-grid">
+    <div class="carousel" id="car" aria-roledescription="carousel" aria-label="Fotos del piso del fundador">
+      <div class="car-stage"><img id="car-img" src="../assets/case/taulat-01.jpg" alt="Terraza con mesa alta, taburetes y lucernarios de vidrio en el suelo, tal como aparece en el anuncio">
+        <button class="car-btn prev" type="button" aria-label="Foto anterior">&#8249;</button>
+        <button class="car-btn next" type="button" aria-label="Foto siguiente">&#8250;</button>
+      </div>
+      <div class="car-meta"><p id="car-cap" aria-live="polite">En el anuncio: la terraza.</p><span id="car-count">1 / 13</span></div>
+    </div>
+    <div class="own-text">
+      <p>Compré un piso en el Poblenou. Se enseñó y se vendió con una terraza de unos veinte metros cuadrados, y la pagué como parte del precio.</p>
+      <p>La terraza no figura en la nota simple, el extracto del Registro de la Propiedad del piso. Sobre el papel es un elemento común del edificio del que mi piso tiene el derecho de uso.</p>
+      <p>Había más. El agua se filtraba al vecino de abajo. Y como la terraza no está en el Registro, los vecinos la calificaron de ilegal y amenazaron con hacerla retirar.</p>
+      <p>Todo esto se había tratado en una junta de la comunidad de propietarios antes de que yo firmara. En esa junta, el propietario anterior estuvo representado por la agencia que me vendió el piso. Nada de ello se me comunicó: ni la junta, ni el agua, ni la objeción a la terraza.</p>
+      <p>Por eso existe BULLOK: para que el próximo comprador tenga a alguien de su lado de la mesa, que pida las actas antes de la firma.</p>
+    </div>
+  </div>
+  <div class="compare" aria-label="Lo que se enseñó frente a lo que está registrado">
+    <div><span>Lo que me enseñaron</span><b>Un piso con terraza</b><p>Unos 20 m² de espacio exterior con una mesa y un banco, presentados en el anuncio como parte de la vivienda.</p></div>
+    <div><span>Lo que describe el Registro</span><b>Un piso</b><p>La terraza no aparece en la descripción de la finca que compré.</p></div>
+    <div><span>Dónde estaban las respuestas</span><b>En dos documentos</b><p>La nota simple muestra que la terraza no consta. El acta de la junta de la comunidad, celebrada antes de mi firma, recoge el agua y la objeción de los vecinos a la terraza. Una visita no enseña ninguna de las dos cosas.</p></div>
+  </div>
+</div></section>
+
+<section class="dossier" id="dossier"><div class="wrap dz">
   <div>
-    <p class="eyebrow">¿En qué punto de la compra estás?</p>
-    <h2>El mejor momento para llamarnos es antes de firmar nada.</h2>
-    <p class="lead">Hasta que firmes una oferta vinculante, pagues una reserva o firmes el contrato de arras, todavía puedes preguntar, poner condiciones y retirarte. Después, tus opciones son más limitadas.</p>
+    <h2>Consulta el dossier completo de este caso.</h2>
+    <p class="big">El documento que recibieron los clientes: nuestra revisión de cada papel, el informe del abogado sobre la oferta y el contrato de arras, y el informe del arquitecto con fotografías y costes. Sin nombres, sin dirección y sin otros datos confidenciales.</p>
+    <p class="small">Te lo enviamos por correo electrónico, normalmente en un día laborable.</p>
   </div>
-  <div class="rows"><div><b>Aún no has firmado nada</b><span>Es cuando el análisis resulta más útil: lo que encontremos todavía puede dar forma a tu oferta y a tus condiciones.</span></div><div><b>Reserva pagada</b><span>Primero vemos qué has firmado y qué plazos corren, y te decimos con franqueza qué se puede entregar en el tiempo que queda.</span></div><div><b>Arras firmadas</b><span>Todavía podemos ayudarte a entender el inmueble y a qué te has comprometido. No podemos deshacer un compromiso; si las condiciones aún pueden cambiar lo valora un abogado dentro de ADVISE.</span></div></div>
+  <form id="dz" novalidate>
+    <label>Tu nombre<input name="name" required autocomplete="name"></label>
+    <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
+    <label class="chk"><input type="checkbox" name="ok" required> <span>He leído la <a href="../privacidad.html">información de privacidad</a>. Bullok Advisory, S.L. usará estos datos para enviarme el dossier y responder a mis preguntas.</span></label>
+    <button class="btn" type="submit">Enviadme el dossier</button>
+    <p class="fnote" id="dzmsg" role="status">Se abrirá tu aplicación de correo con la solicitud lista para enviar a hola@bullokproperties.es.</p>
+  </form>
 </div></section>
 
-<section class="white" id="how"><div class="wrap">
-  <p class="eyebrow">Cómo trabajamos</p>
-  <h2>Un alcance claro antes de empezar.</h2>
-  <div class="steps">
-    <div><h3>Nos cuentas dónde estás</h3><p>El inmueble, lo que has firmado o pagado y la fecha en la que debes decidir.</p></div>
-    <div><h3>Te hacemos unas preguntas</h3><p>Por mensaje o en una llamada de 15 minutos, para entender qué esperas de nosotros.</p></div>
-    <div><h3>Te recomendamos un nivel</h3><p>Con un alcance por escrito: qué incluye, qué no, qué recibes y cuándo.</p></div>
-    <div><h3>Entregamos y explicamos</h3><p>Un informe escrito y una reunión. Cada hallazgo indica su fuente; lo abierto queda abierto.</p></div>
+<section class="research" id="research"><div class="wrap">
+  <div class="rs-head">
+    <h2>Estos casos no son una excepción. Lo dicen los datos.</h2>
+    <p class="big">Antes de crear BULLOK miramos cómo se compra de verdad en España. El patrón es el mismo que en nuestros casos: el comprador quiere comprobar, y luego gana la presión del momento.</p>
   </div>
-  <div class="two" id="independence" style="align-items:start">
-    <div><p class="eyebrow">Independencia</p><h2>Para quién trabajamos y cómo cobramos.</h2>
-    <p class="lead">Nos pagas un honorario fijo. Es el mismo compres o no el inmueble, así que nuestra conclusión puede ser cualquiera de las dos.</p>
-    <p class="lead">En una venta habitual, la agencia trabaja por encargo del vendedor. Es un papel legítimo. El nuestro es distinto: nos contrata el comprador y nadie más. No recibimos comisiones, honorarios de éxito ni pagos por recomendación de nadie, y tampoco los pagamos.</p></div>
-    <table><thead><tr><th>BULLOK sí</th><th>BULLOK no</th></tr></thead><tbody>
-    <tr><td>Trabaja solo para el comprador, por un honorario fijo</td><td>Vende, anuncia ni busca inmuebles</td></tr>
-    <tr><td>Identifica, analiza y explica los riesgos del inmueble que has encontrado</td><td>Garantiza que un inmueble no tiene defectos</td></tr>
-    <tr><td>Incorpora a un arquitecto técnico para la inspección</td><td>Ejecuta obras de reforma</td></tr>
-    <tr><td>Cuenta con un abogado independiente para la redacción contractual en ADVISE</td><td>Actúa como despacho de abogados ni asesora en fiscalidad o hipotecas</td></tr>
-    <tr><td>Te dice cuándo te conviene acudir a otro profesional</td><td>Acepta pagos de vendedores o agencias</td></tr></tbody></table>
+  <div class="rs-viz">
+    <div class="bars" role="img" aria-label="Gráfico: el 67 % de quienes planean comprar contrataría a un técnico, el 22 % de los compradores lo hizo. El 47 % consultaría a un abogado, el 16 % lo hizo. El 28 % se fiaría del aspecto y del vendedor, el 44 % lo hizo.">
+      <div class="legend"><span><i class="plan"></i>Lo que dicen que harían quienes planean comprar</span><span><i class="did"></i>Lo que hicieron los compradores</span></div>
+      <div class="brow"><p>Contratar a un técnico</p><div><div class="vbar plan" style="width:67%"><b>67%</b></div><div class="vbar did" style="width:22%"><b>22%</b></div></div></div>
+      <div class="brow"><p>Consultar a un abogado</p><div><div class="vbar plan" style="width:47%"><b>47%</b></div><div class="vbar did" style="width:16%"><b>16%</b></div></div></div>
+      <div class="brow"><p>Fiarse del aspecto de la vivienda y de lo que dice el vendedor</p><div><div class="vbar plan" style="width:28%"><b>28%</b></div><div class="vbar did" style="width:44%"><b>44%</b></div></div></div>
+    </div>
+    <div class="dots" role="img" aria-label="13 de cada 100 compradores encontraron problemas estructurales graves">
+      <div class="dotgrid" id="dotgrid"></div>
+      <p><b>13 de cada 100</b> compradores encontraron problemas estructurales graves, como humedades o grietas, después de comprar.</p>
+    </div>
+  </div>
+  <p class="small">Fuente: GAD3 para el CGATE, Consejo General de la Arquitectura Técnica de España, «La vivienda en España: experiencias y proyecciones futuras», febrero de 2025. 1.257 entrevistas en toda España; 238 personas planeaban comprar una vivienda de segunda mano y 383 la habían comprado. <a class="textlink" href="https://www.activatie.org/www.tuedificioenforma.es/files/pdf1758617120.pdf" rel="noopener">Leer el estudio</a></p>
+</div></section>
+
+
+
+<section id="checks"><div class="wrap checks">
+  <figure><img src="../assets/eixample-aerial.jpg" alt="Manzanas del Eixample de Barcelona vistas desde el aire"><figcaption>Eixample, Barcelona.</figcaption></figure>
+  <div>
+    <h2>Una inspección de la vivienda, y todo lo que la rodea.</h2>
+    <p class="big">Un hogar es donde va a vivir tu familia y donde va a estar buena parte de tus ahorros. También es un edificio, una comunidad de propietarios y un conjunto de contratos. Lo miramos todo y te damos una sola conclusión.</p>
+    <ul class="list">
+      <li><b>La vivienda</b><span>Una inspección de la vivienda por un arquitecto antes de comprar: estructura, humedades, instalaciones y lo que una reforma tendría que resolver.</span></li>
+      <li><b>El edificio</b><span>Su estado, su inspección técnica (ITE), y las obras y derramas que la comunidad de propietarios ha aprobado o está debatiendo.</span></li>
+      <li><b>Los papeles</b><span>La nota simple, las cargas y deudas, la cédula de habitabilidad y el certificado energético, y si lo registrado coincide con lo que has visto.</span></li>
+      <li><b>El contrato</b><span>La oferta de compra, la reserva y el contrato de arras: a qué te comprometes, hasta cuándo, y qué pasa si algo sale mal.</span></li>
+    </ul>
   </div>
 </div></section>
 
-<section class="black" id="faq"><div class="wrap">
-  <p class="eyebrow">Preguntas</p>
-  <h2>Lo que los compradores preguntan primero.</h2>
-  <details><summary>¿Buscáis inmuebles?</summary><p>No. Empezamos cuando ya has encontrado un inmueble. No vendemos, anunciamos ni buscamos.</p></details>
-  <details><summary>¿Podéis garantizar que el inmueble no tiene problemas?</summary><p>No, y nadie puede. Informamos de lo que muestran los documentos y la inspección, decimos dónde falta información y dejamos abierto lo que no se puede comprobar.</p></details>
-  <details><summary>Ya he pagado una reserva. ¿Es demasiado tarde?</summary><p>No necesariamente. Todavía podemos analizar el inmueble y explicarte a qué te has comprometido. Antes de que nos contrates te diremos si tu plazo es demasiado corto para que el trabajo sea útil.</p></details>
-  <details><summary>¿Basta con CHECK si estoy a punto de firmar?</summary><p>Normalmente no. CHECK identifica riesgos a partir de documentos; no los analiza ni incluye inspección. Si estás cerca de firmar, lo habitual es que recomendemos INSPECT o ADVISE.</p></details>
-  <details><summary>¿Dónde trabajáis?</summary><p>En Barcelona, su área metropolitana y el Maresme, en español, inglés y alemán.</p></details>
-</div></section>
-
-<section class="white" id="team"><div class="wrap">
-  <div class="teamhead"><div><p class="eyebrow">Los responsables</p><h2>Detrás de cada hallazgo hay un nombre.</h2></div>
-  <p>Cuando compré mi propio piso en Barcelona, sentí que me faltaba información clave. BULLOK existe para que otros compradores tengan una visión clara e independiente antes de comprometerse.</p></div>
+<section class="dark" id="team"><div class="wrap">
+  <h2 class="teamtitle">Las personas que te acompañan.</h2>
   <div class="people">
-    <div><img src="../assets/founder.jpg" alt="Oliver Schuster, fundador de BULLOK Properties"><b>Oliver Schuster</b><span>Fundador, BULLOK Properties</span></div>
-    <div><img src="../assets/christian.jpg" alt="Christian Díaz Ruiz, arquitecto técnico que colabora con BULLOK Properties"><b>Christian Díaz Ruiz</b><span>Arquitecto Técnico e Ingeniero de Edificación · colegiado n.º 12310 del CAATEEB. Responsable de la inspección y del informe técnico en INSPECT y ADVISE.</span></div>
+    <div><img src="../assets/founder.jpg" alt="Oliver Schuster, fundador de BULLOK Properties"><div class="who"><b>Oliver Schuster</b><span>Fundador. Es quien primero escucha tu caso y tu persona responsable hasta la firma.</span></div></div>
+    <div><img src="../assets/christian.jpg" alt="Christian Díaz Ruiz, arquitecto técnico que colabora con BULLOK Properties"><div class="who"><b>Christian Díaz Ruiz</b><span>Arquitecto Técnico e Ingeniero de Edificación, colegiado CAATEEB n.º 12310. Inspecciona la vivienda y el edificio y firma el informe técnico en INSPECT y ADVISE.</span></div></div>
   </div>
-  <p class="lead" style="margin-top:40px">En ADVISE, la redacción contractual corre a cargo de un abogado en ejercicio independiente. Recibirás sus datos con la propuesta.</p>
+  <div class="howcontact">
+    <div><b>Una persona, con nombre</b><p>Siempre sabes quién es responsable de tu caso y cómo localizarle.</p></div>
+    <div><b>Acompañado hasta la firma</b><p>Tus preguntas por teléfono, correo o WhatsApp. Respondemos en un día laborable.</p></div>
+    <div><b>Un abogado cuando hace falta</b><p>En ADVISE, la redacción de los contratos la hace un abogado independiente en ejercicio. Recibes sus datos con tu propuesta.</p></div>
+  </div>
 </div></section>
 
-<section class="black" id="contact"><div class="wrap contact">
-  <div><p class="eyebrow">Contacto</p><h2>Cuéntanos el inmueble.</h2>
-  <p class="lead">Envíanos el enlace del anuncio, en qué punto de la compra estás y la fecha en la que debes decidir. Por favor, no envíes documentos de identidad ni contratos firmados en el primer mensaje. Respondemos en un día laborable.</p></div>
+<section id="services"><div class="wrap">
+  <div class="svchead"><div><h2>Tres niveles. Una pregunta cada uno.</h2></div>
+  <p class="big">Recomendamos un nivel después de una conversación breve sobre tu situación. El nivel depende de lo que necesitas de nosotros, no de tu presupuesto.</p></div>
+  <div class="svcs">
+    <div class="svc"><p class="q">¿Qué debería preocuparme?</p><h3>CHECK</h3><div class="price">690 €</div><p class="vat">IVA incluido</p><ul><li>Revisión inicial de la documentación que nos facilitas</li><li>Informe escrito de riesgos y cuestiones abiertas, con sus fuentes</li><li>Una sesión para explicarte el informe</li></ul><div class="not"><b>No incluye</b>El análisis de los riesgos detectados, la visita al inmueble, la inspección de un arquitecto, la revisión de contratos, un dictamen jurídico ni una recomendación de comprar o no.</div></div>
+    <div class="svc main"><p class="q">¿Qué significan de verdad estos riesgos?</p><h3>INSPECT</h3><div class="price">2.474 €</div><p class="vat">IVA incluido</p><ul><li>Inspección de la vivienda por un arquitecto e informe técnico</li><li>Revisión completa de la documentación y de los contratos</li><li>Diagnóstico de cada riesgo relevante y una conclusión</li><li>Una reunión de resultados</li></ul><div class="not"><b>No incluye</b>Proponer condiciones alternativas, redactar cláusulas o contratos, negociar ni contactar con la agencia, el vendedor u otras partes en tu nombre.</div></div>
+    <div class="svc"><p class="q">¿Qué hacemos al respecto?</p><h3>ADVISE</h3><div class="price">5.374 €</div><p class="vat">IVA incluido</p><ul><li>Todo lo de INSPECT</li><li>Propuesta de condiciones de compra</li><li>Redacción de contratos por un abogado independiente en ejercicio</li><li>Orientación sobre el valor del inmueble</li><li>Comunicación con la agencia y las demás partes, y apoyo en la negociación, hasta la firma</li></ul><div class="not"><b>No incluye</b>Ninguna garantía de resultado, tasación oficial, búsqueda de inmuebles, gestión de hipotecas, asesoramiento fiscal, litigios ni obras de reforma.</div></div>
+  </div>
+  <div class="svcnote"><span>Honorarios fijos. Sin comisión. Sin prima de éxito.</span><a class="textlink" href="#dossier">Pide un dossier INSPECT real</a></div>
+</div></section>
+
+<section class="bluebg" id="independence"><div class="wrap indep">
+  <div><h2>Para quién trabajamos, y cómo cobramos.</h2>
+  <p class="big">Nos pagas unos honorarios fijos. Son los mismos compres el inmueble o no, así que nuestra conclusión puede ser cualquiera de las dos.</p>
+  <p class="big">En una venta habitual, la agencia trabaja por encargo del vendedor. Es un papel legítimo. El nuestro es otro: trabajamos por encargo tuyo y de nadie más, sin comisión, prima de éxito ni pago por recomendación de nadie.</p></div>
+  <table><thead><tr><th>BULLOK sí</th><th>BULLOK no</th></tr></thead><tbody>
+  <tr><td>Trabaja solo para el comprador, por honorarios fijos</td><td>Vende, anuncia o busca inmuebles</td></tr>
+  <tr><td>Identifica, analiza y explica los riesgos del inmueble que has encontrado</td><td>Garantiza que un inmueble no tiene defectos</td></tr>
+  <tr><td>Incorpora a un arquitecto para la inspección</td><td>Ejecuta obras de reforma</td></tr>
+  <tr><td>Cuenta con un abogado independiente para redactar contratos en ADVISE</td><td>Actúa como despacho de abogados ni da asesoramiento fiscal o hipotecario</td></tr>
+  <tr><td>Te dice cuándo estarías mejor atendido en otro sitio</td><td>Acepta pagos de vendedores o agencias</td></tr></tbody></table>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+  <h2>Lo que preguntan los compradores antes de firmar.</h2>
+  <div>
+  <details><summary>¿Qué debo comprobar antes de firmar el contrato de arras?</summary><p>Antes de la firma de arras, lo que más suele importar es: quién es de verdad el propietario y qué cargas tiene el inmueble (la nota simple), el estado de la vivienda y del edificio, si el edificio ha pasado la inspección técnica (ITE), las cuentas y las obras previstas de la comunidad de propietarios, y qué dice el contrato sobre tu señal si te deniegan la hipoteca o aparece un problema. Lo comprobamos todo y te lo explicamos antes de firmar.</p></details>
+  <details><summary>¿Qué es un contrato de arras?</summary><p>El contrato de arras es el contrato privado que comprador y vendedor firman antes de la escritura. Fija el precio y los plazos, y con él entregas una señal, a menudo el 10 % del precio. Qué pasa con esa señal si una de las partes se retira depende de cómo esté redactado el contrato. Es la firma que te compromete; por eso las comprobaciones van antes.</p></details>
+  <details><summary>¿Qué es una nota simple y por qué importa?</summary><p>La nota simple es el extracto del Registro de la Propiedad. Dice quién es el propietario, cómo se describe la finca y qué cargas tiene, como hipotecas o embargos. Cualquiera puede pedirla por unos euros. Su valor está en leerla junto al anuncio y los planos: así es como se detecta, por ejemplo, una terraza que se enseña pero no está registrada.</p></details>
+  <details><summary>¿Qué es la ITE?</summary><p>La ITE es la inspección técnica que deben pasar los edificios de viviendas antiguos en Cataluña. Recoge el estado de la cubierta, las fachadas, la estructura y las instalaciones, y lo que hay que reparar. Si falta o es desfavorable, las reparaciones suelen pagarlas los propietarios mediante derramas, así que debe entrar en tu decisión antes de hacer una oferta.</p></details>
+  <details><summary>¿Es esto una inspección de viviendas?</summary><p>INSPECT y ADVISE incluyen una inspección de la vivienda antes de comprar (también llamada inspección técnica de vivienda) hecha por un arquitecto colegiado. Además cubren lo que una inspección sola no cubre: la documentación, la comunidad de propietarios y los contratos que te piden firmar. Hay quien llama a todo el conjunto due diligence inmobiliaria.</p></details>
+  <details><summary>¿Podéis garantizar que el inmueble no tiene problemas?</summary><p>No, y nadie puede. Informamos de lo que muestran los documentos y la inspección, decimos dónde falta información y dejamos abierto lo que no se puede comprobar.</p></details>
+  <details><summary>Me han dado unos días para decidir. ¿Es suficiente?</summary><p>Dinos primero la fecha. Antes de que nos contrates te decimos qué se puede entregar en ese tiempo, y te avisamos si el plazo es demasiado corto para que el trabajo sea útil.</p></details>
+  <details><summary>Ya he pagado una reserva. ¿Es demasiado tarde?</summary><p>No necesariamente. Todavía podemos analizar el inmueble y explicarte a qué te has comprometido.</p></details>
+  <details><summary>¿Basta con CHECK si estoy a punto de firmar?</summary><p>Normalmente no. CHECK identifica riesgos a partir de documentos; no los analiza y no incluye inspección. Si estás cerca de firmar, lo habitual es que recomendemos INSPECT o ADVISE.</p></details>
+  <details><summary>¿Buscáis inmuebles?</summary><p>No. Empezamos cuando ya has encontrado un inmueble. No vendemos, no anunciamos y no buscamos.</p></details>
+  <details><summary>¿Dónde trabajáis y en qué idiomas?</summary><p>Barcelona, su área metropolitana y el Maresme, en español, inglés y alemán.</p></details>
+  </div>
+</div></section>
+
+<section class="dark" id="contact"><div class="wrap contact">
+  <div><h2>Háblanos de tu futuro hogar.</h2>
+  <p class="big">Envíanos el enlace del anuncio, en qué punto de la compra estás y la fecha en la que tienes que decidir. Respondemos en un día laborable.</p>
+  <p class="direct"><a href="tel:+34653170007">+34 653 170 007</a><br><a href="mailto:hola@bullokproperties.es">hola@bullokproperties.es</a><br><a href="https://wa.me/34653170007">WhatsApp</a></p></div>
   <div><form id="enq" novalidate>
       <label>Tu nombre<input name="name" required autocomplete="name"></label>
       <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
       <label>¿En qué punto de la compra estás?
         <select name="stage" required>
           <option value="">Elige una opción</option>
-          <option>Sigo buscando</option><option>He encontrado un inmueble, nada firmado</option><option>Oferta hecha o reserva pagada</option><option>Arras firmadas</option><option>Escritura programada</option>
+          <option>Todavía buscando</option><option>He encontrado un inmueble, nada firmado</option><option>A punto de hacer una oferta</option><option>Oferta hecha o reserva pagada</option><option>Contrato de arras firmado</option><option>Escritura con fecha</option>
         </select></label>
-      <label>¿Hay una fecha límite para decidir o firmar? <span class="opt">opcional</span><input name="deadline" placeholder="p. ej., 12 de diciembre"></label>
-      <label>Enlace del anuncio y tu duda principal <span class="opt">opcional</span><textarea name="msg" rows="4"></textarea></label>
+      <label>¿Hay una fecha en la que debas decidir o firmar? <span class="opt">opcional</span><input name="deadline" placeholder="p. ej. 12 de diciembre"></label>
+      <label>Enlace del anuncio y tu pregunta principal <span class="opt">opcional</span><textarea name="msg" rows="3"></textarea></label>
+      <label>¿Cómo nos has encontrado? <span class="opt">opcional</span>
+        <select name="source">
+          <option value="">Elige una opción</option>
+          <option>Asistente de IA (ChatGPT, Claude u otro)</option><option>Búsqueda en Google</option><option>Recomendación</option><option>Redes sociales</option><option>Otro</option>
+        </select></label>
       <label class="chk"><input type="checkbox" name="ok" required> <span>He leído la <a href="../privacidad.html">información de privacidad</a>. Bullok Advisory, S.L. usará estos datos solo para responder a mi consulta.</span></label>
-      <button class="btn light" type="submit">Preparar mi consulta</button>
-      <p class="fnote" id="fmsg" role="status">Se abrirá tu programa de correo con la consulta lista para enviar a hola@bullokproperties.es. Este sitio web no guarda nada.</p>
-    </form>
-  <div class="alt"><a href="mailto:hola@bullokproperties.es">hola@bullokproperties.es</a> &middot; <a href="tel:+34653170007">+34 653 170 007</a> &middot; <a href="https://wa.me/34653170007">WhatsApp</a></div></div>
+      <button class="btn onphoto" type="submit">Preparar mi consulta</button>
+      <p class="fnote" id="fmsg" role="status">Se abrirá tu aplicación de correo con la consulta lista para enviar a hola@bullokproperties.es. En esta web no se guarda nada. Por favor, no envíes documentos de identidad ni contratos firmados en el primer mensaje.</p>
+    </form></div>
 </div></section>
 </main>
-<a class="wa" href="https://wa.me/34653170007" aria-label="Escribe a BULLOK Properties por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19L4 20z" stroke-linejoin="round"/></svg><span>WhatsApp</span></a>
+<a class="wa" href="https://wa.me/34653170007" aria-label="Escribir a BULLOK Properties por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19L4 20z" stroke-linejoin="round"/></svg><span>WhatsApp</span></a>
 <footer><div class="wrap fgrid">
   <div>BULLOK Properties es una marca de Bullok Advisory, S.L.<br>NIF B05904602 · Calle Taulat 40, 1º 2ª, 08005 Barcelona<br>Registro Mercantil de Barcelona, hoja B-666765, inscripción 1ª</div>
   <div><a href="../aviso-legal.html">Aviso legal</a> · <a href="../privacidad.html">Privacidad</a><br>Este sitio no usa cookies ni seguimiento.</div>
 </div></footer>
 <script>
-document.getElementById('enq').addEventListener('submit',function(e){
-  e.preventDefault();var f=e.target,m=document.getElementById('fmsg');
-  if(!f.checkValidity()){m.textContent='Indica tu nombre, correo y fase de la compra, y marca la casilla de privacidad.';f.reportValidity&&f.reportValidity();return;}
-  var b='Nombre: '+f.name.value+'\nCorreo: '+f.email.value+'\nFase: '+f.stage.value+'\nFecha límite: '+(f.deadline.value||'-')+'\n\n'+(f.msg.value||'');
-  window.location.href='mailto:hola@bullokproperties.es?subject='+encodeURIComponent('Consulta sobre un inmueble')+'&body='+encodeURIComponent(b);
-  m.textContent='Tu programa de correo debería mostrar la consulta. Si no se ha abierto nada, escribe a hola@bullokproperties.es o usa WhatsApp.';
-});
+(function(){
+  var bar=document.getElementById('topbar');
+  function onScroll(){bar.classList.toggle('solid',window.scrollY>40)}
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  var tabs=[].slice.call(document.querySelectorAll('.path [role=tab]'));
+  function pick(i,focus){
+    tabs.forEach(function(t,k){
+      var on=k===i;
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+      t.classList.toggle('done',k<i);
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    });
+    if(focus)tabs[i].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){pick(i)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();pick((i+1)%tabs.length,true)}
+      if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();pick((i+tabs.length-1)%tabs.length,true)}
+    });
+  });
+  pick(1);
+
+  var photos=[
+    ['taulat-01','En el anuncio: la terraza.','Terraza con mesa alta, taburetes y lucernarios de vidrio en el suelo'],
+    ['taulat-02','En el anuncio: la terraza desde el otro lado.','Terraza con banco de obra y mesa alta'],
+    ['taulat-03','En el anuncio: salón comedor con la pared de piedra.','Salón comedor con pared de piedra vista y vigas de madera'],
+    ['taulat-04','En el anuncio: el salón.','Salón con sofá y televisión'],
+    ['taulat-05','En el anuncio: el salón, vista general.','Vista general del salón'],
+    ['taulat-06','En el anuncio: salón y cocina, mirando hacia la terraza.','Salón y cocina abiertos con la puerta de la terraza al fondo'],
+    ['taulat-07','En el anuncio: el dormitorio.','Dormitorio con puerta al balcón y pared de piedra'],
+    ['taulat-08','En el anuncio: el dormitorio y el armario.','Dormitorio con armario empotrado'],
+    ['taulat-09','En el anuncio: la cocina.','Cocina blanca bajo vigas de madera'],
+    ['taulat-10','En el anuncio: el pasillo.','Pasillo con armarios empotrados'],
+    ['taulat-own-1','Foto mía, después de comprar: una abertura en el techo con manchas oscuras alrededor.','Esquina de un techo blanco con un agujero y manchas oscuras'],
+    ['taulat-own-2','Foto mía, después de comprar: la misma abertura, más de cerca.','Vista cercana de un agujero en el techo con manchas oscuras'],
+    ['taulat-own-3','Foto mía, después de comprar: baldosas del suelo levantadas en las juntas.','Baldosas del suelo vistas a ras, levantadas en las juntas']
+  ],ci=0,cimg=document.getElementById('car-img'),ccap=document.getElementById('car-cap'),ccnt=document.getElementById('car-count');
+  function show(i){ci=(i+photos.length)%photos.length;var ph=photos[ci];cimg.src='../assets/case/'+ph[0]+'.jpg';cimg.alt=ph[2];ccap.textContent=ph[1];ccnt.textContent=(ci+1)+' / '+photos.length}
+  document.querySelector('.car-btn.prev').addEventListener('click',function(){show(ci-1)});
+  document.querySelector('.car-btn.next').addEventListener('click',function(){show(ci+1)});
+  document.getElementById('car').addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(ci-1);if(e.key==='ArrowRight')show(ci+1)});
+  show(0);
+
+  var dg=document.getElementById('dotgrid');for(var k=0;k<100;k++){var sp=document.createElement('span');if(k<13)sp.className='on';dg.appendChild(sp)}
+
+  document.getElementById('dz').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,m=document.getElementById('dzmsg');
+    if(!f.checkValidity()){m.textContent='Por favor, indica tu nombre y tu correo, y marca la casilla de privacidad.';f.reportValidity&&f.reportValidity();return;}
+    window.location.href='mailto:hola@bullokproperties.es?subject='+encodeURIComponent('Solicitud de dossier')+'&body='+encodeURIComponent('Por favor, enviadme el dossier completo del caso de vuestra web.\n\nNombre: '+f.name.value+'\nCorreo: '+f.email.value);
+    m.textContent='Tu aplicación de correo debería mostrar ahora la solicitud. Si no se ha abierto nada, escribe a hola@bullokproperties.es.';
+  });
+  document.getElementById('enq').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,m=document.getElementById('fmsg');
+    if(!f.checkValidity()){m.textContent='Por favor, indica tu nombre, tu correo y el punto de la compra, y marca la casilla de privacidad.';f.reportValidity&&f.reportValidity();return;}
+    var b='Nombre: '+f.name.value+'\nCorreo: '+f.email.value+'\nMomento: '+f.stage.value+'\nFecha límite: '+(f.deadline.value||'-')+'\nNos encontró por: '+(f.source.value||'-')+'\n\n'+(f.msg.value||'');
+    window.location.href='mailto:hola@bullokproperties.es?subject='+encodeURIComponent('Consulta sobre un inmueble')+'&body='+encodeURIComponent(b);
+    m.textContent='Tu aplicación de correo debería mostrar ahora la consulta. Si no se ha abierto nada, escribe a hola@bullokproperties.es o usa WhatsApp.';
+  });
+})();
 </script>
 </body>
 </html>
