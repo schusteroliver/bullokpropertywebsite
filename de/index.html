@@ -60,6 +60,10 @@ h3{font-weight:500;font-size:21px;line-height:1.3;letter-spacing:-.005em}
 .top .btn{min-height:44px;padding:0 22px;font-size:15px;white-space:nowrap}
 .menu{display:none;background:none;border:1px solid #6b7076;color:#fff;font:inherit;font-size:15px;min-height:44px;padding:0 16px;cursor:pointer}
 .top nav .navcontact{display:none}
+.sendrow{display:flex;gap:12px;flex-wrap:wrap}
+.sendrow .btn{flex:1 1 200px}
+.btn.wabtn{background:#25D366;border-color:#25D366;color:#111}
+.btn.wabtn:hover{background:#1fbe5b;border-color:#1fbe5b;color:#111}
 .hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
 .when{font-size:14px;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
 .who a{color:#fff;text-underline-offset:4px;white-space:nowrap}
@@ -555,7 +559,7 @@ footer a{color:#d3d6d9}
     <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
     <label class="chk"><input type="checkbox" name="ok" required> <span>Ich habe die <a href="../privacidad.html">Datenschutzhinweise</a> gelesen. Bullok Advisory, S.L. verwendet diese Angaben, um mir das Dossier zu senden und meine Fragen zu beantworten.</span></label>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn" type="submit">Dossier zusenden</button>
+    <div class="sendrow"><button class="btn" type="submit">Dossier zusenden</button><button class="btn wabtn" type="button">Per WhatsApp anfragen</button></div>
     <p class="fnote" id="dzmsg" role="status">Wir verwenden Ihre Angaben nur, um Ihnen das Dossier zu senden und Ihre Fragen zu beantworten.</p>
   </form>
 </div></section>
@@ -670,7 +674,7 @@ footer a{color:#d3d6d9}
         </select></label>
       <label class="chk"><input type="checkbox" name="ok" required> <span>Ich habe die <a href="../privacidad.html">Datenschutzhinweise</a> gelesen. Bullok Advisory, S.L. verwendet diese Angaben nur, um meine Anfrage zu beantworten.</span></label>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn onphoto" type="submit">Anfrage senden</button>
+      <div class="sendrow"><button class="btn onphoto" type="submit">Anfrage senden</button><button class="btn wabtn" type="button">Per WhatsApp senden</button></div>
       <p class="fnote" id="fmsg" role="status">Ihre Nachricht geht direkt in unser Postfach und wird auf dieser Website nicht gespeichert. Bitte senden Sie in der ersten Nachricht keine Ausweise oder unterschriebenen Verträge.</p>
     </form></div>
 </div></section>
@@ -740,7 +744,12 @@ footer a{color:#d3d6d9}
     sending:'Wird gesendet…',
     done_dz:['Ihre Anfrage ist bei uns angekommen.','Wir senden Ihnen das Dossier per E-Mail, in der Regel innerhalb eines Werktags.'],
     done_enq:['Ihre Anfrage ist bei uns angekommen.','Wir antworten innerhalb eines Werktags. Wenn Ihre Frist kürzer ist, rufen Sie an oder nutzen Sie WhatsApp.'],
-    fail:'Das Senden hat nicht funktioniert. Bitte schreiben Sie an hola@bullokproperties.es oder nutzen Sie WhatsApp, wir antworten dort.'
+    fail:'Das Senden hat nicht funktioniert. Bitte schreiben Sie an hola@bullokproperties.es oder nutzen Sie WhatsApp, wir antworten dort.',
+    need_wa:'Bitte geben Sie zuerst Ihren Namen an.',
+    wa_dz:'Guten Tag, bitte senden Sie mir das vollständige Dossier des Falls auf Ihrer Website.',
+    wa_enq:'Guten Tag, ich habe eine Anfrage zu einer Immobilie.',
+    wa_l:['Name','E-Mail','Stand','Frist','Gefunden über'],
+    wa_done:'WhatsApp sollte jetzt Ihre Nachricht zeigen. Klicken Sie dort auf Senden, dann erreicht sie uns.'
   };
   function wire(id,msgId,kind){
     var f=document.getElementById(id),m=document.getElementById(msgId);
@@ -758,7 +767,23 @@ footer a{color:#d3d6d9}
       .catch(function(){f.removeAttribute('aria-busy');m.textContent=MSG.fail;});
     });
   }
-  wire('dz','dzmsg','dz');wire('enq','fmsg','enq');
+  function wa(id,msgId,kind){
+    var f=document.getElementById(id),m=document.getElementById(msgId),b=f.querySelector('.wabtn');
+    b.addEventListener('click',function(){
+      if(!f.name.value.trim()){m.textContent=MSG.need_wa;f.name.focus();return;}
+      var L=MSG.wa_l,t=[MSG['wa_'+kind],'',L[0]+': '+f.name.value.trim()];
+      if(f.email.value)t.push(L[1]+': '+f.email.value);
+      if(kind==='enq'){
+        if(f.stage.value)t.push(L[2]+': '+f.stage.value);
+        if(f.deadline.value)t.push(L[3]+': '+f.deadline.value);
+        if(f.source.value)t.push(L[4]+': '+f.source.value);
+        if(f.msg.value)t.push('',f.msg.value);
+      }
+      window.open('https://wa.me/34653170007?text='+encodeURIComponent(t.join('\n')),'_blank','noopener');
+      m.textContent=MSG.wa_done;
+    });
+  }
+  wire('dz','dzmsg','dz');wire('enq','fmsg','enq');wa('dz','dzmsg','dz');wa('enq','fmsg','enq');
 })();
 </script>
 </body>
