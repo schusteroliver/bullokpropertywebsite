@@ -8,6 +8,17 @@
 <link rel="alternate" hreflang="en" href="https://bullokproperties.es/">
 <link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/">
 <link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/">
+<link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/">
+<link rel="canonical" href="https://bullokproperties.es/es/">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BULLOK Properties">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://bullokproperties.es/es/">
+<meta property="og:title" content="¿Has encontrado una vivienda en Barcelona? Sabe lo que compras antes de comprometerte.">
+<meta property="og:description" content="Revisión independiente para compradores de vivienda en Barcelona: documentación, contratos e inspección técnica antes de la oferta, la reserva o el contrato de arras. Honorarios fijos desde 690 €.">
+<meta property="og:image" content="https://bullokproperties.es/assets/case/codols-living.jpg">
 <style>
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/dm-sans-latin-300-normal.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
@@ -47,13 +58,19 @@ h3{font-weight:500;font-size:21px;line-height:1.3;letter-spacing:-.005em}
 .lang a{color:#a9aeb3;text-decoration:none}
 .lang a[aria-current]{color:#fff;border-bottom:1px solid #fff}
 .top .btn{min-height:44px;padding:0 22px;font-size:15px;white-space:nowrap}
+.menu{display:none;background:none;border:1px solid #6b7076;color:#fff;font:inherit;font-size:15px;min-height:44px;padding:0 16px;cursor:pointer}
+.top nav .navcontact{display:none}
+.fpre{font-size:15px;margin:0 0 18px;padding:12px 14px;border-left:2px solid var(--plat)}
+.dz .fpre{border-left-color:var(--blue);color:#2c3033}
 
 /* hero */
 .hero{position:relative;background:#111 url(../assets/case/codols-living.jpg) 62% 55%/cover no-repeat;color:#fff;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:flex-end}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(98deg,rgba(14,12,10,.93) 0%,rgba(14,12,10,.8) 36%,rgba(20,16,12,.34) 66%,rgba(20,16,12,.16) 100%),linear-gradient(0deg,rgba(14,12,10,.72) 0%,rgba(14,12,10,0) 36%)}
 .heroin{position:relative;width:100%;padding-top:120px;padding-bottom:150px}
-.hero h1{max-width:8.5ch}
-.hook{margin-top:24px;max-width:40ch;font-size:clamp(18px,1.6vw,21px);line-height:1.45;font-weight:300;color:#f2f3f4}
+.hero h1{max-width:17ch;font-size:clamp(34px,4.5vw,64px);line-height:1.04;letter-spacing:-.03em}
+.over{font-size:clamp(17px,1.5vw,20px);margin-bottom:14px;color:#fff}
+.terms{margin-top:16px;font-size:15px;color:#e4e6e8}
+.hook{margin-top:20px;max-width:54ch;font-size:clamp(17px,1.4vw,19px);line-height:1.45;font-weight:300;color:#f2f3f4}
 .hero .cta{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:28px}
 .hero .textlink{color:#fff}
 .rise{opacity:0;transform:translateY(18px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
@@ -67,9 +84,9 @@ h3{font-weight:500;font-size:21px;line-height:1.3;letter-spacing:-.005em}
 .stagehead h2{font-size:clamp(24px,2.5vw,34px);max-width:26ch;margin-bottom:10px}
 .stagehead p{font-size:15px;color:#33373b;max-width:78ch}
 .stagehead b{display:block;font-size:16px;font-weight:500;margin-top:20px}
-.path{display:grid;grid-template-columns:repeat(4,1fr);padding:14px 36px 0;position:relative}
+.path{display:grid;grid-template-columns:repeat(6,1fr);padding:14px 36px 0;position:relative}
 .path::before{content:"";position:absolute;left:36px;right:36px;top:22px;height:1px;background:var(--line)}
-.path button{position:relative;background:none;border:0;padding:0 16px 16px 0;text-align:left;font:inherit;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+.path button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;position:relative;background:none;border:0;padding:0 14px 16px 0;text-align:left;font:inherit;font-size:14px;line-height:1.35;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
 .path button::before{content:"";display:block;width:17px;height:17px;border-radius:50%;background:#fff;border:1px solid #9aa0a6;margin-bottom:12px;transition:background .2s,border-color .2s,box-shadow .2s}
 .path button:hover{color:var(--ink)}
 .path button[aria-selected=true]{color:var(--ink);font-weight:500;border-bottom-color:var(--blue)}
@@ -302,7 +319,13 @@ footer a{color:#d3d6d9}
 
 @media(max-width:1020px){
   :root{--pad:24px}
-  .top nav{display:none}
+  .menu{display:inline-flex;align-items:center}
+  .top nav{display:none;position:absolute;top:72px;left:0;right:0;background:#111;flex-direction:column;gap:0;padding:4px var(--pad) 14px;border-top:1px solid #2a2d30;white-space:normal}
+  .top nav.open{display:flex}
+  .top nav a{padding:13px 0;border-bottom:1px solid #2a2d30;font-size:16px}
+  .top nav .navcontact{display:block}
+  .top .bar>.btn{display:none}
+  .hero h1{max-width:none}
   .bar{height:72px}.bar img{height:42px}
   section{padding:56px 0}
   .heroin{padding-top:104px;padding-bottom:0}
@@ -323,7 +346,7 @@ footer a{color:#d3d6d9}
   .stagehead,.path,.pane{padding-left:24px;padding-right:24px}
   .path{grid-template-columns:1fr;padding-top:18px}
   .path::before{display:none}
-  .path button{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:0;border-left:0}
+  .path button{display:flex;flex-direction:row;align-items:center;gap:14px;padding:12px 0;border-bottom:0;border-left:0}
   .path button::before{margin:0;flex:none}
   .pane{grid-template-columns:1fr;gap:28px}
   .promise{gap:14px;flex-direction:column}
@@ -340,23 +363,26 @@ footer a{color:#d3d6d9}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{animation:none;opacity:1;transform:none}}
 @media(max-width:480px){.bar{gap:12px}.bar img{height:34px}.top .btn{padding:0 12px;font-size:14px}.lang{gap:9px}}
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "BULLOK Properties", "legalName": "Bullok Advisory, S.L.", "url": "https://bullokproperties.es/es/", "description": "Inspección de la vivienda, revisión documental y revisión jurídica independientes para compradores de vivienda en Barcelona, antes de la oferta y del contrato de arras. Honorarios fijos, sin comisión, solo para el comprador.", "telephone": "+34653170007", "email": "hola@bullokproperties.es", "address": {"@type": "PostalAddress", "streetAddress": "Calle Taulat 40, 1º 2ª", "postalCode": "08005", "addressLocality": "Barcelona", "addressCountry": "ES"}, "areaServed": ["Barcelona", "Barcelona metropolitan area", "Maresme"], "knowsLanguage": ["en", "es", "de"], "founder": {"@type": "Person", "name": "Oliver Schuster"}, "makesOffer": [{"@type": "Offer", "name": "CHECK", "price": "690", "priceCurrency": "EUR", "description": "Revisión inicial de la documentación del inmueble: informe escrito de riesgos y cuestiones abiertas, y una sesión para explicarlo."}, {"@type": "Offer", "name": "INSPECT", "price": "2474", "priceCurrency": "EUR", "description": "Inspección de la vivienda por un arquitecto e informe técnico, revisión completa de documentación y contratos, diagnóstico de cada riesgo relevante y una conclusión."}, {"@type": "Offer", "name": "ADVISE", "price": "5374", "priceCurrency": "EUR", "description": "Todo lo de INSPECT más propuesta de condiciones de compra, redacción de contratos por un abogado independiente y acompañamiento hasta la firma."}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué debo comprobar antes de firmar el contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "Antes de la firma de arras, lo que más suele importar es: quién es de verdad el propietario y qué cargas tiene el inmueble (la nota simple), el estado de la vivienda y del edificio, si el edificio ha pasado la inspección técnica (ITE), las cuentas y las obras previstas de la comunidad de propietarios, y qué dice el contrato sobre tu señal si te deniegan la hipoteca o aparece un problema. Lo comprobamos todo y te lo explicamos antes de firmar."}}, {"@type": "Question", "name": "¿Qué es un contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "El contrato de arras es el contrato privado que comprador y vendedor firman antes de la escritura. Fija el precio y los plazos, y con él entregas una señal, a menudo el 10 % del precio. Qué pasa con esa señal si una de las partes se retira depende de cómo esté redactado el contrato. Es la firma que te compromete; por eso las comprobaciones van antes."}}, {"@type": "Question", "name": "¿Qué es una nota simple y por qué importa?", "acceptedAnswer": {"@type": "Answer", "text": "La nota simple es el extracto del Registro de la Propiedad. Dice quién es el propietario, cómo se describe la finca y qué cargas tiene, como hipotecas o embargos. Cualquiera puede pedirla por unos euros. Su valor está en leerla junto al anuncio y los planos: así es como se detecta, por ejemplo, una terraza que se enseña pero no está registrada."}}, {"@type": "Question", "name": "¿Qué es la ITE?", "acceptedAnswer": {"@type": "Answer", "text": "La ITE es la inspección técnica que deben pasar los edificios de viviendas antiguos en Cataluña. Recoge el estado de la cubierta, las fachadas, la estructura y las instalaciones, y lo que hay que reparar. Si falta o es desfavorable, las reparaciones suelen pagarlas los propietarios mediante derramas, así que debe entrar en tu decisión antes de hacer una oferta."}}, {"@type": "Question", "name": "¿Es esto una inspección de viviendas?", "acceptedAnswer": {"@type": "Answer", "text": "INSPECT y ADVISE incluyen una inspección de la vivienda antes de comprar (también llamada inspección técnica de vivienda) hecha por un arquitecto colegiado. Además cubren lo que una inspección sola no cubre: la documentación, la comunidad de propietarios y los contratos que te piden firmar. Hay quien llama a todo el conjunto due diligence inmobiliaria."}}, {"@type": "Question", "name": "¿Podéis garantizar que el inmueble no tiene problemas?", "acceptedAnswer": {"@type": "Answer", "text": "No, y nadie puede. Informamos de lo que muestran los documentos y la inspección, decimos dónde falta información y dejamos abierto lo que no se puede comprobar."}}, {"@type": "Question", "name": "Me han dado unos días para decidir. ¿Es suficiente?", "acceptedAnswer": {"@type": "Answer", "text": "Dinos primero la fecha. Antes de que nos contrates te decimos qué se puede entregar en ese tiempo, y te avisamos si el plazo es demasiado corto para que el trabajo sea útil."}}, {"@type": "Question", "name": "Ya he pagado una reserva. ¿Es demasiado tarde?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Todavía podemos analizar el inmueble y explicarte a qué te has comprometido."}}, {"@type": "Question", "name": "¿Basta con CHECK si estoy a punto de firmar?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente no. CHECK identifica riesgos a partir de documentos; no los analiza y no incluye inspección. Si estás cerca de firmar, lo habitual es que recomendemos INSPECT o ADVISE."}}, {"@type": "Question", "name": "¿Buscáis inmuebles?", "acceptedAnswer": {"@type": "Answer", "text": "No. Empezamos cuando ya has encontrado un inmueble. No vendemos, no anunciamos y no buscamos."}}, {"@type": "Question", "name": "¿Dónde trabajáis y en qué idiomas?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona, su área metropolitana y el Maresme, en español, inglés y alemán."}}], "inLanguage": "es"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "BULLOK Properties", "legalName": "Bullok Advisory, S.L.", "url": "https://bullokproperties.es/es/", "description": "Revisión independiente para compradores de vivienda en Barcelona antes de la oferta, la reserva y el contrato de arras: documentación, contratos e inspección técnica de la vivienda y del edificio. Honorarios fijos, sin comisión, solo para el comprador.", "telephone": "+34653170007", "email": "hola@bullokproperties.es", "address": {"@type": "PostalAddress", "streetAddress": "Calle Taulat 40, 1º 2ª", "postalCode": "08005", "addressLocality": "Barcelona", "addressCountry": "ES"}, "areaServed": ["Barcelona", "Barcelona metropolitan area", "Maresme"], "knowsLanguage": ["en", "es", "de"], "founder": {"@type": "Person", "name": "Oliver Schuster"}, "makesOffer": [{"@type": "Offer", "name": "CHECK", "price": "690", "priceCurrency": "EUR", "description": "Revisión inicial de la documentación del inmueble: informe escrito de riesgos y cuestiones abiertas, y una sesión para explicarlo."}, {"@type": "Offer", "name": "INSPECT", "price": "2474", "priceCurrency": "EUR", "description": "Inspección de la vivienda por un arquitecto técnico e informe técnico, revisión completa de documentación y contratos, diagnóstico de cada riesgo relevante y una conclusión."}, {"@type": "Offer", "name": "ADVISE", "price": "5374", "priceCurrency": "EUR", "description": "Todo lo de INSPECT más propuesta de condiciones de compra, redacción de contratos por un abogado independiente, orientación sobre el valor del inmueble, comunicación con la agencia y las demás partes, y apoyo en la negociación hasta la firma."}], "logo": "https://bullokproperties.es/assets/logo-primary.png", "image": "https://bullokproperties.es/assets/case/codols-living.jpg", "sameAs": ["https://www.linkedin.com/company/bullok-properties"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué debo comprobar antes de firmar el contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "Antes de la firma de arras, lo que más suele importar es: quién es de verdad el propietario y qué cargas tiene el inmueble (la nota simple), el estado de la vivienda y del edificio, si el edificio ha pasado la inspección técnica (ITE), las cuentas y las obras previstas de la comunidad de propietarios, y qué dice el contrato sobre tu señal si te deniegan la hipoteca o aparece un problema. INSPECT y ADVISE cubren todo esto, incluida la inspección. CHECK cubre lo que pueden mostrar los documentos que ya tienes."}}, {"@type": "Question", "name": "¿Qué es un contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "El contrato de arras es el contrato privado que comprador y vendedor firman antes de la escritura. Fija el precio y los plazos, y con él entregas una señal, a menudo el 10 % del precio. Qué pasa con esa señal si una de las partes se retira depende de cómo esté redactado el contrato. Es la firma que te compromete; por eso las comprobaciones van antes."}}, {"@type": "Question", "name": "¿Qué es una nota simple y por qué importa?", "acceptedAnswer": {"@type": "Answer", "text": "La nota simple es el extracto del Registro de la Propiedad. Dice quién es el propietario, cómo se describe la finca y qué cargas tiene, como hipotecas o embargos. Cualquiera puede pedirla por unos euros. Su valor está en leerla junto al anuncio y los planos: así es como se detecta, por ejemplo, una terraza que se enseña pero no está registrada."}}, {"@type": "Question", "name": "¿Qué es la ITE?", "acceptedAnswer": {"@type": "Answer", "text": "La ITE es la inspección técnica que deben pasar los edificios de viviendas antiguos en Cataluña. Recoge el estado de la cubierta, las fachadas, la estructura y las instalaciones, y lo que hay que reparar. Si falta o es desfavorable, las reparaciones suelen pagarlas los propietarios mediante derramas, así que debe entrar en tu decisión antes de hacer una oferta."}}, {"@type": "Question", "name": "¿Es esto una inspección de viviendas?", "acceptedAnswer": {"@type": "Answer", "text": "INSPECT y ADVISE incluyen una inspección de la vivienda antes de comprar (también llamada inspección técnica de vivienda) hecha por un arquitecto técnico colegiado. Además cubren lo que una inspección sola no cubre: la documentación, la comunidad de propietarios y los contratos que te piden firmar. Hay quien llama a todo el conjunto due diligence inmobiliaria."}}, {"@type": "Question", "name": "¿Podéis garantizar que el inmueble no tiene problemas?", "acceptedAnswer": {"@type": "Answer", "text": "No, y nadie puede. Informamos de lo que muestran los documentos y la inspección, decimos dónde falta información y dejamos abierto lo que no se puede comprobar."}}, {"@type": "Question", "name": "Me han dado unos días para decidir. ¿Es suficiente?", "acceptedAnswer": {"@type": "Answer", "text": "Dinos primero la fecha. Antes de que nos contrates te decimos qué se puede entregar en ese tiempo, y te avisamos si el plazo es demasiado corto para que el trabajo sea útil."}}, {"@type": "Question", "name": "Ya he pagado una reserva. ¿Es demasiado tarde?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Todavía podemos analizar el inmueble y explicarte a qué te has comprometido."}}, {"@type": "Question", "name": "¿Basta con CHECK si estoy a punto de firmar?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente no. CHECK identifica riesgos a partir de documentos; no los analiza y no incluye inspección. Si estás cerca de firmar, lo habitual es que recomendemos INSPECT o ADVISE."}}, {"@type": "Question", "name": "¿Buscáis inmuebles?", "acceptedAnswer": {"@type": "Answer", "text": "No. Empezamos cuando ya has encontrado un inmueble. No vendemos, no anunciamos y no buscamos."}}, {"@type": "Question", "name": "¿Dónde trabajáis y en qué idiomas?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona, su área metropolitana y el Maresme, en español, inglés y alemán."}}], "inLanguage": "es"}]</script>
 </head>
 <body>
 
 <header class="top" id="topbar"><div class="wrap bar">
   <a href="#top" aria-label="BULLOK Properties, inicio"><img src="../assets/logo-dark.png" alt="BULLOK Properties"></a>
-  <nav aria-label="Main"><a href="#stage">Tu momento</a><a href="#case">Casos reales</a><a href="#team">Quiénes somos</a><a href="#services">Servicios y precios</a><a href="#faq">Preguntas</a></nav>
-  <span class="lang"><a href="../index.html">EN</a><a href="index.html" aria-current="true">ES</a><a href="../de/index.html">DE</a></span>
+  <nav aria-label="Main" id="mainnav"><a href="#stage">Tu momento</a><a href="#case">Casos reales</a><a href="#team">Quiénes somos</a><a href="#services">Servicios y precios</a><a href="#faq">Preguntas</a><a class="navcontact" href="#contact">Contacto</a></nav>
+  <span class="lang"><a href="../">EN</a><a href="./" aria-current="true">ES</a><a href="../de/">DE</a></span>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="mainnav">Menú</button>
   <a class="btn onphoto" href="#contact">Contacto</a>
 </div></header>
 
 <main id="top">
 <div class="hero">
   <div class="wrap heroin">
-    <h1 class="rise">No compras a solas.</h1>
-    <p class="hook rise d1">Has encontrado el lugar que quieres convertir en tu hogar. Antes de hacer una oferta o de firmar el contrato de arras, revisamos todo lo que una visita no enseña, y te acompañamos hasta la firma.</p>
-    <div class="cta rise d2"><a class="btn onphoto" href="#contact">Háblanos de tu futuro hogar</a><a class="textlink" href="#services">Ver servicios y precios</a></div>
+    <p class="over rise">No compras a solas.</p>
+    <h1 class="rise">¿Has encontrado una vivienda en Barcelona? Sabe lo que compras antes de comprometerte.</h1>
+    <p class="hook rise d1">BULLOK Properties trabaja de forma independiente para el comprador. Antes de hacer una oferta, pagar una reserva o firmar el contrato de arras, revisamos la documentación y los contratos y, a partir del nivel INSPECT, un arquitecto técnico inspecciona la vivienda y el edificio. En español, inglés o alemán.</p>
+    <div class="cta rise d2"><a class="btn onphoto" href="#contact">Envíanos el anuncio y tu plazo</a><a class="textlink" href="#services">Comparar servicios y precios</a></div>
+    <p class="terms rise d2">Honorarios fijos desde 690 €, IVA incluido. Sin comisión. Trabajamos solo para el comprador.</p>
     <p class="credit">Un piso que revisamos en Barcelona en noviembre de 2026. Su historia está más abajo.</p>
 </div>
 </div>
@@ -365,24 +391,34 @@ footer a{color:#d3d6d9}
   <div class="stage rise d3">
     <div class="stagehead"><div><h2>El mejor momento para llamarnos es antes de firmar nada.</h2><p>Hasta que firmes una oferta vinculante, pagues una reserva o firmes el contrato de arras, todavía puedes preguntar, poner condiciones y retirarte. Después tienes menos margen.</p></div><b>¿En qué punto estás ahora?</b></div>
     <div class="path" role="tablist" aria-label="Tu momento en la compra">
-      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" class="done">He encontrado una vivienda que me gusta</button>
-      <button role="tab" id="t2" aria-controls="p2" aria-selected="true">Estoy a punto de hacer una oferta</button>
-      <button role="tab" id="t3" aria-controls="p3" aria-selected="false">El contrato de arras está sobre la mesa</button>
-      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">Ya he firmado</button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" class="done">Todavía estoy buscando</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" class="done">He encontrado una vivienda que me gusta</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="true">Estoy a punto de hacer una oferta o pagar una reserva</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">He pagado una reserva</button>
+      <button role="tab" id="t5" aria-controls="p5" aria-selected="false">El contrato de arras está sobre la mesa</button>
+      <button role="tab" id="t6" aria-controls="p6" aria-selected="false">Ya he firmado las arras</button>
     </div>
     <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+      <div><h3>Sigue buscando. Vuelve con la primera vivienda que te interese de verdad.</h3><p>No buscamos inmuebles, así que todavía no hay nada que pagar. En cada visita, pide a la agencia tres cosas: la nota simple, la inspección técnica del edificio (ITE) y las últimas actas de la comunidad de propietarios.</p></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>Todavía nada. Envíanos el anuncio cuando una vivienda merezca una segunda visita. Te decimos qué nivel encaja y con qué rapidez podemos trabajar.</p><a class="btn" href="#contact">Envíanos un anuncio</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
       <div><h3>El mejor momento. No hay nada firmado.</h3><p>Todavía puedes hacer todas las preguntas y retirarte sin coste. Lo que encontremos ahora puede decidir si este será tu hogar, y a qué precio.</p></div>
       <div class="do"><b>Qué haríamos ahora</b><p>Leer la documentación y decirte qué debería preocuparte, antes de que pongas más tiempo y más ilusión.</p><a class="btn" href="#contact">Envíanos el anuncio</a></div>
     </div>
-    <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2">
+    <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3">
       <div><h3>Haz tu oferta con seguridad.</h3><p>Es posible que la agencia te pida una respuesta rápida; es una parte normal de una venta. Unos días de comprobaciones ahora valen más que cualquier revisión después de comprometerte: lo que encontremos todavía puede influir en tu precio y en tus condiciones.</p></div>
-      <div class="do"><b>Qué haríamos ahora</b><p>Un arquitecto inspecciona la vivienda y el edificio. Revisamos la documentación y los borradores de contrato, y te explicamos qué significan para tu oferta.</p><a class="btn" href="#contact">Dinos tu plazo</a></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>En INSPECT y ADVISE, un arquitecto técnico inspecciona la vivienda y el edificio. Revisamos la documentación y los borradores de contrato, y te explicamos qué significan para tu oferta.</p><a class="btn" href="#contact">Dinos tu plazo</a></div>
     </div>
-    <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <div><h3>Reservado, y las arras aún sin firmar.</h3><p>Una reserva suele retirar la vivienda del mercado durante poco tiempo, hasta el contrato de arras. Qué pasa con el dinero si te echas atrás depende del documento que firmaste. Dinos qué has pagado, qué has firmado y la próxima fecha que te han dado.</p></div>
+      <div class="do"><b>Qué haríamos ahora</b><p>Leer el documento de reserva, ordenar las fechas y aprovechar el tiempo antes de las arras para revisar la vivienda, el edificio y el contrato. Si alguna condición aún puede cambiarse lo valora un abogado dentro de ADVISE.</p><a class="btn" href="#contact">Cuéntanos qué has reservado</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
       <div><h3>Esta es la firma que te compromete.</h3><p>El contrato de arras es el contrato privado que fija el precio y los plazos antes de la escritura, y con él entregas una señal. Dinos la fecha que te han dado para la firma de arras. Te decimos con honestidad qué se puede comprobar en el tiempo que queda, y qué no.</p></div>
       <div class="do"><b>Qué haríamos ahora</b><p>Mirar primero el borrador del contrato y los plazos que ya corren, y después la vivienda y el edificio en el tiempo disponible.</p><a class="btn" href="#contact">Dinos tu fecha</a></div>
     </div>
-    <div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <div class="pane" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
       <div><h3>Todavía puedes entender lo que has comprado.</h3><p>No podemos deshacer un compromiso. Sí podemos enseñarte qué dicen de verdad tu nueva vivienda, el edificio y tu contrato, para que entres sabiendo lo que hay. Si alguna condición aún puede cambiarse lo valora un abogado dentro de ADVISE.</p></div>
       <div class="do"><b>Qué haríamos ahora</b><p>Leer lo que has firmado, ordenar los plazos y revisar la vivienda y el edificio antes de la escritura.</p><a class="btn" href="#contact">Cuéntanos qué has firmado</a></div>
     </div>
@@ -394,7 +430,7 @@ footer a{color:#d3d6d9}
   <h2>Ilusión por la vivienda, inquietud por la firma. Las dos cosas son normales.</h2>
   <div>
     <p>Probablemente es la decisión más grande que vas a tomar, y te piden tomarla en días. Lo primero es escuchar: tu situación, tu fecha y lo que te preocupa.</p>
-    <p>Después un arquitecto revisa la vivienda y el edificio, y nosotros leemos cada documento y cada contrato, para que firmes con seguridad. Una persona, con nombre y apellidos, te acompaña todo el camino. Cada decisión sigue siendo tuya. Solo que no la tomas a solas.</p>
+    <p>Después un arquitecto técnico revisa la vivienda y el edificio, y nosotros leemos cada documento y cada contrato, para que firmes con seguridad. Una persona, con nombre y apellidos, responde a tus preguntas mientras trabajamos para ti. Cada decisión sigue siendo tuya. Solo que no la tomas a solas.</p>
   </div>
 </div></section>
 
@@ -407,17 +443,17 @@ footer a{color:#d3d6d9}
   </div>
 
   <div class="cf-shown">
-    <figure class="wide"><img src="../assets/case/codols-dining.jpg" alt="Salón comedor del piso con una mesa larga de nogal, lámpara colgante y puertas al balcón"><figcaption>Lo que enseña una visita: el salón, tal como se anuncia.</figcaption></figure>
-    <figure><img src="../assets/case/codols-atrium.jpg" alt="Patio interior del edificio con paredes decoradas, visto desde la galería del piso"><figcaption>El patio, fotografiado en nuestra visita.</figcaption></figure>
+    <figure class="wide"><img loading="lazy" src="../assets/case/codols-dining.jpg" alt="Salón comedor del piso con una mesa larga de nogal, lámpara colgante y puertas al balcón"><figcaption>Lo que enseña una visita: el salón, tal como se anuncia.</figcaption></figure>
+    <figure><img loading="lazy" src="../assets/case/codols-atrium.jpg" alt="Patio interior del edificio con paredes decoradas, visto desde la galería del piso"><figcaption>El patio, fotografiado en nuestra visita.</figcaption></figure>
   </div>
 
   <h3 class="cf-sub">Lo que una visita no enseña</h3>
   <div class="cf-evidence">
-    <figure><img src="../assets/case/codols-roof-paint.jpg" alt="Pintura impermeabilizante agrietada y desprendida en la cubierta transitable del edificio">
-      <figcaption><b>La cubierta.</b> La pintura impermeabilizante de la cubierta comunitaria está agrietada y se desprende. Nuestro arquitecto prevé que la comunidad necesite renovar la cubierta por completo a corto o medio plazo: unos 25.000 €.</figcaption></figure>
-    <figure><img src="../assets/case/codols-patio-render.jpg" alt="Una mano junto al revoco que se desprende de la pared de un patio interior">
+    <figure><img loading="lazy" src="../assets/case/codols-roof-paint.jpg" alt="Pintura impermeabilizante agrietada y desprendida en la cubierta transitable del edificio">
+      <figcaption><b>La cubierta.</b> La pintura impermeabilizante de la cubierta comunitaria está agrietada y se desprende. Nuestro arquitecto técnico prevé que la comunidad necesite renovar la cubierta por completo a corto o medio plazo: unos 25.000 €.</figcaption></figure>
+    <figure><img loading="lazy" src="../assets/case/codols-patio-render.jpg" alt="Una mano junto al revoco que se desprende de la pared de un patio interior">
       <figcaption><b>Los patios interiores.</b> El revoco se desprende de las paredes a varias alturas, con riesgo de caída de fragmentos. Reparación estimada de los patios para la comunidad: de 35.000 a 40.000 €.</figcaption></figure>
-    <figure><img src="../assets/case/codols-lintel.jpg" alt="Dintel de madera deteriorado sobre una ventana del patio, con el revoco agrietado">
+    <figure><img loading="lazy" src="../assets/case/codols-lintel.jpg" alt="Dintel de madera deteriorado sobre una ventana del patio, con el revoco agrietado">
       <figcaption><b>La madera.</b> Los marcos y dinteles de las ventanas de los patios se están deteriorando. Un edificio de 1900 debe pasar la inspección técnica (ITE). Aquí seguía pendiente, y hallazgos como estos son los que recoge.</figcaption></figure>
   </div>
 
@@ -425,7 +461,7 @@ footer a{color:#d3d6d9}
     <div class="cf-why">
       <h3>Por qué un comprador no lo habría encontrado solo</h3>
       <ul>
-        <li><b>La cubierta y los patios</b> no forman parte de una visita. Nuestro arquitecto subió con las llaves.</li>
+        <li><b>La cubierta y los patios</b> no forman parte de una visita. Nuestro arquitecto técnico subió con las llaves.</li>
         <li><b>El archivo municipal.</b> El agente creía que una rehabilitación de 2003 hacía innecesaria la inspección del edificio. El archivo es público, y no recoge ninguna rehabilitación que exima al edificio.</li>
         <li><b>Las actas y las cuentas de la comunidad</b> mostraban un ejercicio cerrado en negativo y cubierto con una derrama. Una comunidad sin reservas paga las obras con más derramas a sus propietarios.</li>
         <li><b>El modelo de oferta de la agencia</b> renunciaba al derecho del comprador a desistir si le denegaban la hipoteca, salvo que se marcara una casilla.</li>
@@ -438,14 +474,14 @@ footer a{color:#d3d6d9}
         <tr><td>Patios interiores</td><td>35.000–40.000 €</td></tr>
         <tr class="tot"><td>Total orientativo para la comunidad</td><td>62.000–67.000 €</td></tr>
       </table>
-      <p>Estimación del arquitecto a partir de una inspección visual, a repartir entre veinte propietarios según su coeficiente, antes de lo que pueda añadir la propia inspección.</p>
+      <p>Estimación del arquitecto técnico a partir de una inspección visual, a repartir entre veinte propietarios según su coeficiente, antes de lo que pueda añadir la propia inspección.</p>
     </div>
   </div>
 
   <div class="cf-out">
     <p class="verdict">Con todo sobre la mesa, decidieron no hacer oferta.</p>
     <div>
-      <p>Era un piso muy bueno, y el precio de salida no era el problema. La valoración general de nuestro arquitecto sobre el piso y el edificio fue favorable.</p>
+      <p>Era un piso muy bueno, y el precio de salida no era el problema. La valoración general de nuestro arquitecto técnico sobre el piso y el edificio fue favorable.</p>
       <p>Lo que faltaba era transparencia: un coste para la comunidad que ningún anuncio menciona, una inspección todavía pendiente y un modelo de contrato que había que cambiar antes de firmarlo. Nuestro trabajo no era decir sí o no. Era hacer transparente la decisión, y lo hicimos. La tomaron ellos.</p>
       <p class="small">Publicado con permiso de los clientes. Trece documentos revisados, 63 fotografías tomadas en la visita. <a class="textlink" href="#dossier">Pide el dossier completo de este caso</a></p>
     </div>
@@ -462,7 +498,7 @@ footer a{color:#d3d6d9}
     <figcaption class="small">Barcelona. Foto ilustrativa, no es el edificio que revisamos. Foto: Oliver Schmid, Unsplash.</figcaption>
   </figure>
   <ul class="held-grid">
-    <li><h3>El piso</h3><p>Nuestro arquitecto lo visitó. La reforma es completa y la ejecución es muy buena.</p></li>
+    <li><h3>El piso</h3><p>Nuestro arquitecto técnico lo visitó. La reforma es completa y la ejecución es muy buena.</p></li>
     <li><h3>La inspección del edificio (ITE)</h3><p>La inspección recoge 22 deficiencias, ninguna grave. La comunidad las conoce y las está resolviendo.</p></li>
     <li><h3>La comunidad</h3><p>Las actas muestran unos 151.000 € invertidos en obras en tres años, pagados con los fondos de la comunidad, para poner el edificio al día.</p></li>
     <li><h3>La oferta y el contrato de arras</h3><p>Revisamos los modelos de la agencia. Eran equilibrados para el comprador, y no había nada que cambiar ni añadir.</p></li>
@@ -507,15 +543,16 @@ footer a{color:#d3d6d9}
 <section class="dossier" id="dossier"><div class="wrap dz">
   <div>
     <h2>Consulta el dossier completo de este caso.</h2>
-    <p class="big">El documento que recibieron los clientes: nuestra revisión de cada papel, el informe del abogado sobre la oferta y el contrato de arras, y el informe del arquitecto con fotografías y costes. Sin nombres, sin dirección y sin otros datos confidenciales.</p>
+    <p class="big">El documento que recibieron los clientes: nuestra revisión de cada papel, el informe del abogado sobre la oferta y el contrato de arras, y el informe del arquitecto técnico con fotografías y costes. Sin nombres, sin dirección y sin otros datos confidenciales.</p>
     <p class="small">Te lo enviamos por correo electrónico, normalmente en un día laborable.</p>
   </div>
   <form id="dz" novalidate>
+    <p class="fpre">Este formulario prepara un correo en tu propia aplicación de correo. Tu solicitud nos llega cuando pulsas enviar allí.</p>
     <label>Tu nombre<input name="name" required autocomplete="name"></label>
     <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
     <label class="chk"><input type="checkbox" name="ok" required> <span>He leído la <a href="../privacidad.html">información de privacidad</a>. Bullok Advisory, S.L. usará estos datos para enviarme el dossier y responder a mis preguntas.</span></label>
-    <button class="btn" type="submit">Enviadme el dossier</button>
-    <p class="fnote" id="dzmsg" role="status">Se abrirá tu aplicación de correo con la solicitud lista para enviar a hola@bullokproperties.es.</p>
+    <button class="btn" type="submit">Abrir borrador de correo</button>
+    <p class="fnote" id="dzmsg" role="status">¿No tienes aplicación de correo en este dispositivo? Escribe a hola@bullokproperties.es y pide el dossier.</p>
   </form>
 </div></section>
 
@@ -542,12 +579,12 @@ footer a{color:#d3d6d9}
 
 
 <section id="checks"><div class="wrap checks">
-  <figure><img src="../assets/eixample-aerial.jpg" alt="Manzanas del Eixample de Barcelona vistas desde el aire"><figcaption>Eixample, Barcelona.</figcaption></figure>
+  <figure><img loading="lazy" src="../assets/eixample-aerial.jpg" alt="Manzanas del Eixample de Barcelona vistas desde el aire"><figcaption>Eixample, Barcelona.</figcaption></figure>
   <div>
     <h2>Una inspección de la vivienda, y todo lo que la rodea.</h2>
     <p class="big">Un hogar es donde va a vivir tu familia y donde va a estar buena parte de tus ahorros. También es un edificio, una comunidad de propietarios y un conjunto de contratos. Lo miramos todo y te damos una sola conclusión.</p>
     <ul class="list">
-      <li><b>La vivienda</b><span>Una inspección de la vivienda por un arquitecto antes de comprar: estructura, humedades, instalaciones y lo que una reforma tendría que resolver.</span></li>
+      <li><b>La vivienda</b><span>Una inspección de la vivienda por un arquitecto técnico antes de comprar: estructura, humedades, instalaciones y lo que una reforma tendría que resolver.</span></li>
       <li><b>El edificio</b><span>Su estado, su inspección técnica (ITE), y las obras y derramas que la comunidad de propietarios ha aprobado o está debatiendo.</span></li>
       <li><b>Los papeles</b><span>La nota simple, las cargas y deudas, la cédula de habitabilidad y el certificado energético, y si lo registrado coincide con lo que has visto.</span></li>
       <li><b>El contrato</b><span>La oferta de compra, la reserva y el contrato de arras: a qué te comprometes, hasta cuándo, y qué pasa si algo sale mal.</span></li>
@@ -558,12 +595,12 @@ footer a{color:#d3d6d9}
 <section class="dark" id="team"><div class="wrap">
   <h2 class="teamtitle">Las personas que te acompañan.</h2>
   <div class="people">
-    <div><img src="../assets/founder.jpg" alt="Oliver Schuster, fundador de BULLOK Properties"><div class="who"><b>Oliver Schuster</b><span>Fundador. Es quien primero escucha tu caso y tu persona responsable hasta la firma.</span></div></div>
-    <div><img src="../assets/christian.jpg" alt="Christian Díaz Ruiz, arquitecto técnico que colabora con BULLOK Properties"><div class="who"><b>Christian Díaz Ruiz</b><span>Arquitecto Técnico e Ingeniero de Edificación, colegiado CAATEEB n.º 12310. Inspecciona la vivienda y el edificio y firma el informe técnico en INSPECT y ADVISE.</span></div></div>
+    <div><img loading="lazy" src="../assets/founder.jpg" alt="Oliver Schuster, fundador de BULLOK Properties"><div class="who"><b>Oliver Schuster</b><span>Fundador. Es quien primero escucha tu caso y tu persona responsable durante todo nuestro trabajo para ti.</span></div></div>
+    <div><img loading="lazy" src="../assets/christian.jpg" alt="Christian Díaz Ruiz, arquitecto técnico que colabora con BULLOK Properties"><div class="who"><b>Christian Díaz Ruiz</b><span>Arquitecto Técnico e Ingeniero de Edificación, colegiado CAATEEB n.º 12310. Inspecciona la vivienda y el edificio y firma el informe técnico en INSPECT y ADVISE.</span></div></div>
   </div>
   <div class="howcontact">
     <div><b>Una persona, con nombre</b><p>Siempre sabes quién es responsable de tu caso y cómo localizarle.</p></div>
-    <div><b>Acompañado hasta la firma</b><p>Tus preguntas por teléfono, correo o WhatsApp. Respondemos en un día laborable.</p></div>
+    <div><b>Alguien a quien preguntar, en todos los niveles</b><p>Tus preguntas por teléfono, correo o WhatsApp, con respuesta en un día laborable. En ADVISE te acompañamos durante la negociación, hasta la firma.</p></div>
     <div><b>Un abogado cuando hace falta</b><p>En ADVISE, la redacción de los contratos la hace un abogado independiente en ejercicio. Recibes sus datos con tu propuesta.</p></div>
   </div>
 </div></section>
@@ -572,8 +609,8 @@ footer a{color:#d3d6d9}
   <div class="svchead"><div><h2>Tres niveles. Una pregunta cada uno.</h2></div>
   <p class="big">Recomendamos un nivel después de una conversación breve sobre tu situación. El nivel depende de lo que necesitas de nosotros, no de tu presupuesto.</p></div>
   <div class="svcs">
-    <div class="svc"><p class="q">¿Qué debería preocuparme?</p><h3>CHECK</h3><div class="price">690 €</div><p class="vat">IVA incluido</p><ul><li>Revisión inicial de la documentación que nos facilitas</li><li>Informe escrito de riesgos y cuestiones abiertas, con sus fuentes</li><li>Una sesión para explicarte el informe</li></ul><div class="not"><b>No incluye</b>El análisis de los riesgos detectados, la visita al inmueble, la inspección de un arquitecto, la revisión de contratos, un dictamen jurídico ni una recomendación de comprar o no.</div></div>
-    <div class="svc main"><p class="q">¿Qué significan de verdad estos riesgos?</p><h3>INSPECT</h3><div class="price">2.474 €</div><p class="vat">IVA incluido</p><ul><li>Inspección de la vivienda por un arquitecto e informe técnico</li><li>Revisión completa de la documentación y de los contratos</li><li>Diagnóstico de cada riesgo relevante y una conclusión</li><li>Una reunión de resultados</li></ul><div class="not"><b>No incluye</b>Proponer condiciones alternativas, redactar cláusulas o contratos, negociar ni contactar con la agencia, el vendedor u otras partes en tu nombre.</div></div>
+    <div class="svc"><p class="q">¿Qué debería preocuparme?</p><h3>CHECK</h3><div class="price">690 €</div><p class="vat">IVA incluido</p><ul><li>Revisión inicial de la documentación que nos facilitas</li><li>Informe escrito de riesgos y cuestiones abiertas, con sus fuentes</li><li>Una sesión para explicarte el informe</li></ul><div class="not"><b>No incluye</b>El análisis de los riesgos detectados, la visita al inmueble, la inspección de un arquitecto técnico, la revisión de contratos, un dictamen jurídico ni una recomendación de comprar o no.</div></div>
+    <div class="svc main"><p class="q">¿Qué significan de verdad estos riesgos?</p><h3>INSPECT</h3><div class="price">2.474 €</div><p class="vat">IVA incluido</p><ul><li>Inspección de la vivienda por un arquitecto técnico e informe técnico</li><li>Revisión completa de la documentación y de los contratos</li><li>Diagnóstico de cada riesgo relevante y una conclusión</li><li>Una reunión de resultados</li></ul><div class="not"><b>No incluye</b>Proponer condiciones alternativas, redactar cláusulas o contratos, negociar ni contactar con la agencia, el vendedor u otras partes en tu nombre.</div></div>
     <div class="svc"><p class="q">¿Qué hacemos al respecto?</p><h3>ADVISE</h3><div class="price">5.374 €</div><p class="vat">IVA incluido</p><ul><li>Todo lo de INSPECT</li><li>Propuesta de condiciones de compra</li><li>Redacción de contratos por un abogado independiente en ejercicio</li><li>Orientación sobre el valor del inmueble</li><li>Comunicación con la agencia y las demás partes, y apoyo en la negociación, hasta la firma</li></ul><div class="not"><b>No incluye</b>Ninguna garantía de resultado, tasación oficial, búsqueda de inmuebles, gestión de hipotecas, asesoramiento fiscal, litigios ni obras de reforma.</div></div>
   </div>
   <div class="svcnote"><span>Honorarios fijos. Sin comisión. Sin prima de éxito.</span><a class="textlink" href="#dossier">Pide un dossier INSPECT real</a></div>
@@ -586,7 +623,7 @@ footer a{color:#d3d6d9}
   <table><thead><tr><th>BULLOK sí</th><th>BULLOK no</th></tr></thead><tbody>
   <tr><td>Trabaja solo para el comprador, por honorarios fijos</td><td>Vende, anuncia o busca inmuebles</td></tr>
   <tr><td>Identifica, analiza y explica los riesgos del inmueble que has encontrado</td><td>Garantiza que un inmueble no tiene defectos</td></tr>
-  <tr><td>Incorpora a un arquitecto para la inspección</td><td>Ejecuta obras de reforma</td></tr>
+  <tr><td>Incorpora a un arquitecto técnico para la inspección</td><td>Ejecuta obras de reforma</td></tr>
   <tr><td>Cuenta con un abogado independiente para redactar contratos en ADVISE</td><td>Actúa como despacho de abogados ni da asesoramiento fiscal o hipotecario</td></tr>
   <tr><td>Te dice cuándo estarías mejor atendido en otro sitio</td><td>Acepta pagos de vendedores o agencias</td></tr></tbody></table>
 </div></section>
@@ -594,11 +631,11 @@ footer a{color:#d3d6d9}
 <section id="faq"><div class="wrap faq">
   <h2>Lo que preguntan los compradores antes de firmar.</h2>
   <div>
-  <details><summary>¿Qué debo comprobar antes de firmar el contrato de arras?</summary><p>Antes de la firma de arras, lo que más suele importar es: quién es de verdad el propietario y qué cargas tiene el inmueble (la nota simple), el estado de la vivienda y del edificio, si el edificio ha pasado la inspección técnica (ITE), las cuentas y las obras previstas de la comunidad de propietarios, y qué dice el contrato sobre tu señal si te deniegan la hipoteca o aparece un problema. Lo comprobamos todo y te lo explicamos antes de firmar.</p></details>
+  <details><summary>¿Qué debo comprobar antes de firmar el contrato de arras?</summary><p>Antes de la firma de arras, lo que más suele importar es: quién es de verdad el propietario y qué cargas tiene el inmueble (la nota simple), el estado de la vivienda y del edificio, si el edificio ha pasado la inspección técnica (ITE), las cuentas y las obras previstas de la comunidad de propietarios, y qué dice el contrato sobre tu señal si te deniegan la hipoteca o aparece un problema. INSPECT y ADVISE cubren todo esto, incluida la inspección. CHECK cubre lo que pueden mostrar los documentos que ya tienes.</p></details>
   <details><summary>¿Qué es un contrato de arras?</summary><p>El contrato de arras es el contrato privado que comprador y vendedor firman antes de la escritura. Fija el precio y los plazos, y con él entregas una señal, a menudo el 10 % del precio. Qué pasa con esa señal si una de las partes se retira depende de cómo esté redactado el contrato. Es la firma que te compromete; por eso las comprobaciones van antes.</p></details>
   <details><summary>¿Qué es una nota simple y por qué importa?</summary><p>La nota simple es el extracto del Registro de la Propiedad. Dice quién es el propietario, cómo se describe la finca y qué cargas tiene, como hipotecas o embargos. Cualquiera puede pedirla por unos euros. Su valor está en leerla junto al anuncio y los planos: así es como se detecta, por ejemplo, una terraza que se enseña pero no está registrada.</p></details>
   <details><summary>¿Qué es la ITE?</summary><p>La ITE es la inspección técnica que deben pasar los edificios de viviendas antiguos en Cataluña. Recoge el estado de la cubierta, las fachadas, la estructura y las instalaciones, y lo que hay que reparar. Si falta o es desfavorable, las reparaciones suelen pagarlas los propietarios mediante derramas, así que debe entrar en tu decisión antes de hacer una oferta.</p></details>
-  <details><summary>¿Es esto una inspección de viviendas?</summary><p>INSPECT y ADVISE incluyen una inspección de la vivienda antes de comprar (también llamada inspección técnica de vivienda) hecha por un arquitecto colegiado. Además cubren lo que una inspección sola no cubre: la documentación, la comunidad de propietarios y los contratos que te piden firmar. Hay quien llama a todo el conjunto due diligence inmobiliaria.</p></details>
+  <details><summary>¿Es esto una inspección de viviendas?</summary><p>INSPECT y ADVISE incluyen una inspección de la vivienda antes de comprar (también llamada inspección técnica de vivienda) hecha por un arquitecto técnico colegiado. Además cubren lo que una inspección sola no cubre: la documentación, la comunidad de propietarios y los contratos que te piden firmar. Hay quien llama a todo el conjunto due diligence inmobiliaria.</p></details>
   <details><summary>¿Podéis garantizar que el inmueble no tiene problemas?</summary><p>No, y nadie puede. Informamos de lo que muestran los documentos y la inspección, decimos dónde falta información y dejamos abierto lo que no se puede comprobar.</p></details>
   <details><summary>Me han dado unos días para decidir. ¿Es suficiente?</summary><p>Dinos primero la fecha. Antes de que nos contrates te decimos qué se puede entregar en ese tiempo, y te avisamos si el plazo es demasiado corto para que el trabajo sea útil.</p></details>
   <details><summary>Ya he pagado una reserva. ¿Es demasiado tarde?</summary><p>No necesariamente. Todavía podemos analizar el inmueble y explicarte a qué te has comprometido.</p></details>
@@ -610,9 +647,10 @@ footer a{color:#d3d6d9}
 
 <section class="dark" id="contact"><div class="wrap contact">
   <div><h2>Háblanos de tu futuro hogar.</h2>
-  <p class="big">Envíanos el enlace del anuncio, en qué punto de la compra estás y la fecha en la que tienes que decidir. Respondemos en un día laborable.</p>
+  <p class="big">Envíanos el enlace del anuncio, en qué punto de la compra estás y la fecha en la que tienes que decidir. Respondemos en un día laborable desde que recibimos tu mensaje.</p>
   <p class="direct"><a href="tel:+34653170007">+34 653 170 007</a><br><a href="mailto:hola@bullokproperties.es">hola@bullokproperties.es</a><br><a href="https://wa.me/34653170007">WhatsApp</a></p></div>
   <div><form id="enq" novalidate>
+      <p class="fpre">Este formulario prepara un correo en tu propia aplicación de correo. Tu consulta nos llega cuando pulsas enviar allí. ¿Tienes prisa? WhatsApp o una llamada es más rápido.</p>
       <label>Tu nombre<input name="name" required autocomplete="name"></label>
       <label>Correo electrónico<input name="email" type="email" required autocomplete="email"></label>
       <label>¿En qué punto de la compra estás?
@@ -628,8 +666,8 @@ footer a{color:#d3d6d9}
           <option>Asistente de IA (ChatGPT, Claude u otro)</option><option>Búsqueda en Google</option><option>Recomendación</option><option>Redes sociales</option><option>Otro</option>
         </select></label>
       <label class="chk"><input type="checkbox" name="ok" required> <span>He leído la <a href="../privacidad.html">información de privacidad</a>. Bullok Advisory, S.L. usará estos datos solo para responder a mi consulta.</span></label>
-      <button class="btn onphoto" type="submit">Preparar mi consulta</button>
-      <p class="fnote" id="fmsg" role="status">Se abrirá tu aplicación de correo con la consulta lista para enviar a hola@bullokproperties.es. En esta web no se guarda nada. Por favor, no envíes documentos de identidad ni contratos firmados en el primer mensaje.</p>
+      <button class="btn onphoto" type="submit">Abrir borrador de correo</button>
+      <p class="fnote" id="fmsg" role="status">En esta web no se guarda nada. Por favor, no envíes documentos de identidad ni contratos firmados en el primer mensaje.</p>
     </form></div>
 </div></section>
 </main>
@@ -641,6 +679,10 @@ footer a{color:#d3d6d9}
 <script>
 (function(){
   var bar=document.getElementById('topbar');
+  var mb=document.querySelector('.menu'),nv=document.getElementById('mainnav');
+  mb.addEventListener('click',function(){var o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false')});
+  nv.addEventListener('click',function(e){if(e.target.tagName==='A'){nv.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+  if(location.protocol==='file:'){[].forEach.call(document.querySelectorAll('.lang a'),function(a){var h=a.getAttribute('href');if(h.slice(-1)==='/')a.setAttribute('href',h+'index.html')})}
   function onScroll(){bar.classList.toggle('solid',window.scrollY>40)}
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});
 
@@ -662,7 +704,7 @@ footer a{color:#d3d6d9}
       if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();pick((i+tabs.length-1)%tabs.length,true)}
     });
   });
-  pick(1);
+  pick(2);
 
   var photos=[
     ['taulat-01','En el anuncio: la terraza.','Terraza con mesa alta, taburetes y lucernarios de vidrio en el suelo'],

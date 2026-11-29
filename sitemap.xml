@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bullokproperties.es/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/"/>
+  </url>
+</urlset>

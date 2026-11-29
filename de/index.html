@@ -8,6 +8,17 @@
 <link rel="alternate" hreflang="en" href="https://bullokproperties.es/">
 <link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/">
 <link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/">
+<link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/">
+<link rel="canonical" href="https://bullokproperties.es/de/">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BULLOK Properties">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://bullokproperties.es/de/">
+<meta property="og:title" content="Eine Wohnung in Barcelona gefunden? Wissen Sie, was Sie kaufen, bevor Sie sich binden.">
+<meta property="og:description" content="Unabhängige Prüfung für Wohnungskäufer in Barcelona: Unterlagen, Verträge und technische Inspektion vor dem Angebot, der Reservierung oder dem Vorvertrag (arras). Festpreise ab 690 €.">
+<meta property="og:image" content="https://bullokproperties.es/assets/case/codols-living.jpg">
 <style>
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:300;font-display:swap;src:url(../assets/fonts/dm-sans-latin-300-normal.woff2) format("woff2")}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-sans-latin-400-normal.woff2) format("woff2")}
@@ -47,13 +58,19 @@ h3{font-weight:500;font-size:21px;line-height:1.3;letter-spacing:-.005em}
 .lang a{color:#a9aeb3;text-decoration:none}
 .lang a[aria-current]{color:#fff;border-bottom:1px solid #fff}
 .top .btn{min-height:44px;padding:0 22px;font-size:15px;white-space:nowrap}
+.menu{display:none;background:none;border:1px solid #6b7076;color:#fff;font:inherit;font-size:15px;min-height:44px;padding:0 16px;cursor:pointer}
+.top nav .navcontact{display:none}
+.fpre{font-size:15px;margin:0 0 18px;padding:12px 14px;border-left:2px solid var(--plat)}
+.dz .fpre{border-left-color:var(--blue);color:#2c3033}
 
 /* hero */
 .hero{position:relative;background:#111 url(../assets/case/codols-living.jpg) 62% 55%/cover no-repeat;color:#fff;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:flex-end}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(98deg,rgba(14,12,10,.93) 0%,rgba(14,12,10,.8) 36%,rgba(20,16,12,.34) 66%,rgba(20,16,12,.16) 100%),linear-gradient(0deg,rgba(14,12,10,.72) 0%,rgba(14,12,10,0) 36%)}
 .heroin{position:relative;width:100%;padding-top:120px;padding-bottom:150px}
-.hero h1{max-width:8.5ch}
-.hook{margin-top:24px;max-width:40ch;font-size:clamp(18px,1.6vw,21px);line-height:1.45;font-weight:300;color:#f2f3f4}
+.hero h1{max-width:17ch;font-size:clamp(34px,4.5vw,64px);line-height:1.04;letter-spacing:-.03em}
+.over{font-size:clamp(17px,1.5vw,20px);margin-bottom:14px;color:#fff}
+.terms{margin-top:16px;font-size:15px;color:#e4e6e8}
+.hook{margin-top:20px;max-width:54ch;font-size:clamp(17px,1.4vw,19px);line-height:1.45;font-weight:300;color:#f2f3f4}
 .hero .cta{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:28px}
 .hero .textlink{color:#fff}
 .rise{opacity:0;transform:translateY(18px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
@@ -67,9 +84,9 @@ h3{font-weight:500;font-size:21px;line-height:1.3;letter-spacing:-.005em}
 .stagehead h2{font-size:clamp(24px,2.5vw,34px);max-width:26ch;margin-bottom:10px}
 .stagehead p{font-size:15px;color:#33373b;max-width:78ch}
 .stagehead b{display:block;font-size:16px;font-weight:500;margin-top:20px}
-.path{display:grid;grid-template-columns:repeat(4,1fr);padding:14px 36px 0;position:relative}
+.path{display:grid;grid-template-columns:repeat(6,1fr);padding:14px 36px 0;position:relative}
 .path::before{content:"";position:absolute;left:36px;right:36px;top:22px;height:1px;background:var(--line)}
-.path button{position:relative;background:none;border:0;padding:0 16px 16px 0;text-align:left;font:inherit;font-size:15px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
+.path button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;position:relative;background:none;border:0;padding:0 14px 16px 0;text-align:left;font:inherit;font-size:14px;line-height:1.35;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
 .path button::before{content:"";display:block;width:17px;height:17px;border-radius:50%;background:#fff;border:1px solid #9aa0a6;margin-bottom:12px;transition:background .2s,border-color .2s,box-shadow .2s}
 .path button:hover{color:var(--ink)}
 .path button[aria-selected=true]{color:var(--ink);font-weight:500;border-bottom-color:var(--blue)}
@@ -302,7 +319,13 @@ footer a{color:#d3d6d9}
 
 @media(max-width:1020px){
   :root{--pad:24px}
-  .top nav{display:none}
+  .menu{display:inline-flex;align-items:center}
+  .top nav{display:none;position:absolute;top:72px;left:0;right:0;background:#111;flex-direction:column;gap:0;padding:4px var(--pad) 14px;border-top:1px solid #2a2d30;white-space:normal}
+  .top nav.open{display:flex}
+  .top nav a{padding:13px 0;border-bottom:1px solid #2a2d30;font-size:16px}
+  .top nav .navcontact{display:block}
+  .top .bar>.btn{display:none}
+  .hero h1{max-width:none}
   .bar{height:72px}.bar img{height:42px}
   section{padding:56px 0}
   .heroin{padding-top:104px;padding-bottom:0}
@@ -323,7 +346,7 @@ footer a{color:#d3d6d9}
   .stagehead,.path,.pane{padding-left:24px;padding-right:24px}
   .path{grid-template-columns:1fr;padding-top:18px}
   .path::before{display:none}
-  .path button{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:0;border-left:0}
+  .path button{display:flex;flex-direction:row;align-items:center;gap:14px;padding:12px 0;border-bottom:0;border-left:0}
   .path button::before{margin:0;flex:none}
   .pane{grid-template-columns:1fr;gap:28px}
   .promise{gap:14px;flex-direction:column}
@@ -340,23 +363,26 @@ footer a{color:#d3d6d9}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{animation:none;opacity:1;transform:none}}
 @media(max-width:480px){.bar{gap:12px}.bar img{height:34px}.top .btn{padding:0 12px;font-size:14px}.lang{gap:9px}}
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "BULLOK Properties", "legalName": "Bullok Advisory, S.L.", "url": "https://bullokproperties.es/de/", "description": "Unabhängige Hausinspektion, Prüfung der Unterlagen und rechtliche Prüfung für Wohnungskäufer in Barcelona, vor dem Angebot und dem Vorvertrag (contrato de arras). Festpreise, keine Provision, nur für den Käufer.", "telephone": "+34653170007", "email": "hola@bullokproperties.es", "address": {"@type": "PostalAddress", "streetAddress": "Calle Taulat 40, 1º 2ª", "postalCode": "08005", "addressLocality": "Barcelona", "addressCountry": "ES"}, "areaServed": ["Barcelona", "Barcelona metropolitan area", "Maresme"], "knowsLanguage": ["en", "es", "de"], "founder": {"@type": "Person", "name": "Oliver Schuster"}, "makesOffer": [{"@type": "Offer", "name": "CHECK", "price": "690", "priceCurrency": "EUR", "description": "Erste Prüfung der Unterlagen der Immobilie: schriftlicher Bericht über Risiken und offene Fragen und ein Gespräch zur Erklärung."}, {"@type": "Offer", "name": "INSPECT", "price": "2474", "priceCurrency": "EUR", "description": "Hausinspektion durch einen Architekten mit technischem Bericht, vollständige Prüfung von Unterlagen und Verträgen, Einschätzung jedes wesentlichen Risikos und ein Ergebnis."}, {"@type": "Offer", "name": "ADVISE", "price": "5374", "priceCurrency": "EUR", "description": "Alles aus INSPECT plus Vorschlag für Kaufbedingungen, Vertragsentwurf durch einen unabhängigen Anwalt und Begleitung bis zur Unterschrift."}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was sollte ich prüfen, bevor ich den Vorvertrag (contrato de arras) unterschreibe?", "acceptedAnswer": {"@type": "Answer", "text": "Vor der Unterschrift unter den Arras-Vertrag kommt es meist auf Folgendes an: wem die Immobilie wirklich gehört und welche Lasten auf ihr liegen (die nota simple), den Zustand der Wohnung und des Gebäudes, ob das Gebäude die technische Prüfung (ITE) bestanden hat, die Abrechnungen und geplanten Arbeiten der Eigentümergemeinschaft, und was der Vertrag zu Ihrer Anzahlung sagt, wenn die Finanzierung abgelehnt wird oder ein Problem auftaucht. Wir prüfen all das und erklären es Ihnen, bevor Sie unterschreiben."}}, {"@type": "Question", "name": "Was ist ein contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "Der contrato de arras ist der private Vorvertrag, den Käufer und Verkäufer vor der notariellen Urkunde unterschreiben. Er legt Preis und Fristen fest, und mit ihm leisten Sie eine Anzahlung, oft 10 % des Preises. Was mit dieser Anzahlung geschieht, wenn eine Seite zurücktritt, hängt davon ab, wie der Vertrag formuliert ist. Es ist die Unterschrift, die Sie bindet; deshalb gehören die Prüfungen davor."}}, {"@type": "Question", "name": "Was ist eine nota simple, und warum ist sie wichtig?", "acceptedAnswer": {"@type": "Answer", "text": "Die nota simple ist der Auszug aus dem Grundbuch. Sie nennt den Eigentümer, die Beschreibung der Immobilie und die Lasten, etwa Hypotheken oder Pfändungen. Jeder kann sie für wenige Euro anfordern. Ihr Wert entsteht, wenn man sie neben das Inserat und die Pläne legt: So fällt zum Beispiel eine Terrasse auf, die gezeigt wird, aber nicht eingetragen ist."}}, {"@type": "Question", "name": "Was ist die ITE?", "acceptedAnswer": {"@type": "Answer", "text": "Die ITE ist die technische Prüfung, die ältere Wohngebäude in Katalonien bestehen müssen. Sie hält den Zustand von Dach, Fassaden, Tragwerk und Installationen fest und was repariert werden muss. Fehlt sie oder fällt sie negativ aus, zahlen die Eigentümer die Reparaturen in der Regel über Sonderumlagen; deshalb gehört sie in Ihre Entscheidung, bevor Sie ein Angebot abgeben."}}, {"@type": "Question", "name": "Ist das eine Hausinspektion?", "acceptedAnswer": {"@type": "Answer", "text": "INSPECT und ADVISE enthalten eine Hausinspektion (auch Immobilienprüfung oder Baugutachten genannt) durch einen Architekten. Sie decken außerdem ab, was eine Inspektion allein nicht abdeckt: die Unterlagen, die Eigentümergemeinschaft und die Verträge, die Sie unterschreiben sollen. Manche nennen das Ganze Immobilien-Due-Diligence."}}, {"@type": "Question", "name": "Können Sie garantieren, dass die Immobilie keine Probleme hat?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, und das kann niemand. Wir berichten, was die Unterlagen und die Inspektion zeigen, sagen, wo Informationen fehlen, und lassen offen, was sich nicht prüfen lässt."}}, {"@type": "Question", "name": "Man hat mir ein paar Tage Bedenkzeit gegeben. Reicht das?", "acceptedAnswer": {"@type": "Answer", "text": "Nennen Sie uns zuerst den Termin. Wir sagen Ihnen vor der Beauftragung, was in dieser Zeit lieferbar ist, und sagen es auch, wenn die Frist zu kurz ist, damit die Arbeit sinnvoll wäre."}}, {"@type": "Question", "name": "Ich habe bereits eine Reservierung bezahlt. Ist es zu spät?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht unbedingt. Wir können die Immobilie noch analysieren und erklären, wozu Sie sich verpflichtet haben."}}, {"@type": "Question", "name": "Reicht CHECK, wenn ich kurz vor der Unterschrift stehe?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel nicht. CHECK erkennt Risiken aus Unterlagen; es analysiert sie nicht und enthält keine Inspektion. Wenn Sie kurz vor der Unterschrift stehen, empfehlen wir normalerweise INSPECT oder ADVISE."}}, {"@type": "Question", "name": "Suchen Sie Immobilien?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Wir beginnen, wenn Sie eine Immobilie gefunden haben. Wir verkaufen, inserieren und suchen nicht."}}, {"@type": "Question", "name": "Wo arbeiten Sie, und in welchen Sprachen?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona, der Großraum Barcelona und die Küste des Maresme, auf Deutsch, Englisch und Spanisch."}}], "inLanguage": "de"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "BULLOK Properties", "legalName": "Bullok Advisory, S.L.", "url": "https://bullokproperties.es/de/", "description": "Unabhängige Prüfung für Wohnungskäufer in Barcelona vor dem Angebot, der Reservierung und dem Vorvertrag (contrato de arras): Unterlagen, Verträge und technische Inspektion von Wohnung und Gebäude. Festpreise, keine Provision, nur für den Käufer.", "telephone": "+34653170007", "email": "hola@bullokproperties.es", "address": {"@type": "PostalAddress", "streetAddress": "Calle Taulat 40, 1º 2ª", "postalCode": "08005", "addressLocality": "Barcelona", "addressCountry": "ES"}, "areaServed": ["Barcelona", "Barcelona metropolitan area", "Maresme"], "knowsLanguage": ["en", "es", "de"], "founder": {"@type": "Person", "name": "Oliver Schuster"}, "makesOffer": [{"@type": "Offer", "name": "CHECK", "price": "690", "priceCurrency": "EUR", "description": "Erste Prüfung der Unterlagen der Immobilie: schriftlicher Bericht über Risiken und offene Fragen und ein Gespräch zur Erklärung."}, {"@type": "Offer", "name": "INSPECT", "price": "2474", "priceCurrency": "EUR", "description": "Hausinspektion durch einen technischen Architekten mit technischem Bericht, vollständige Prüfung von Unterlagen und Verträgen, Einschätzung jedes wesentlichen Risikos und ein Ergebnis."}, {"@type": "Offer", "name": "ADVISE", "price": "5374", "priceCurrency": "EUR", "description": "Alles aus INSPECT plus Vorschlag für Kaufbedingungen, Vertragsentwurf durch einen unabhängigen Anwalt, Orientierung zum Wert der Immobilie, Kommunikation mit dem Makler und den anderen Parteien sowie Unterstützung in der Verhandlung bis zur Unterschrift."}], "logo": "https://bullokproperties.es/assets/logo-primary.png", "image": "https://bullokproperties.es/assets/case/codols-living.jpg", "sameAs": ["https://www.linkedin.com/company/bullok-properties"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was sollte ich prüfen, bevor ich den Vorvertrag (contrato de arras) unterschreibe?", "acceptedAnswer": {"@type": "Answer", "text": "Vor der Unterschrift unter den Arras-Vertrag kommt es meist auf Folgendes an: wem die Immobilie wirklich gehört und welche Lasten auf ihr liegen (die nota simple), den Zustand der Wohnung und des Gebäudes, ob das Gebäude die technische Prüfung (ITE) bestanden hat, die Abrechnungen und geplanten Arbeiten der Eigentümergemeinschaft, und was der Vertrag zu Ihrer Anzahlung sagt, wenn die Finanzierung abgelehnt wird oder ein Problem auftaucht. INSPECT und ADVISE decken all das ab, einschließlich der Inspektion. CHECK deckt ab, was die Unterlagen zeigen können, die Sie bereits haben."}}, {"@type": "Question", "name": "Was ist ein contrato de arras?", "acceptedAnswer": {"@type": "Answer", "text": "Der contrato de arras ist der private Vorvertrag, den Käufer und Verkäufer vor der notariellen Urkunde unterschreiben. Er legt Preis und Fristen fest, und mit ihm leisten Sie eine Anzahlung, oft 10 % des Preises. Was mit dieser Anzahlung geschieht, wenn eine Seite zurücktritt, hängt davon ab, wie der Vertrag formuliert ist. Es ist die Unterschrift, die Sie bindet; deshalb gehören die Prüfungen davor."}}, {"@type": "Question", "name": "Was ist eine nota simple, und warum ist sie wichtig?", "acceptedAnswer": {"@type": "Answer", "text": "Die nota simple ist der Auszug aus dem Grundbuch. Sie nennt den Eigentümer, die Beschreibung der Immobilie und die Lasten, etwa Hypotheken oder Pfändungen. Jeder kann sie für wenige Euro anfordern. Ihr Wert entsteht, wenn man sie neben das Inserat und die Pläne legt: So fällt zum Beispiel eine Terrasse auf, die gezeigt wird, aber nicht eingetragen ist."}}, {"@type": "Question", "name": "Was ist die ITE?", "acceptedAnswer": {"@type": "Answer", "text": "Die ITE ist die technische Prüfung, die ältere Wohngebäude in Katalonien bestehen müssen. Sie hält den Zustand von Dach, Fassaden, Tragwerk und Installationen fest und was repariert werden muss. Fehlt sie oder fällt sie negativ aus, zahlen die Eigentümer die Reparaturen in der Regel über Sonderumlagen; deshalb gehört sie in Ihre Entscheidung, bevor Sie ein Angebot abgeben."}}, {"@type": "Question", "name": "Ist das eine Hausinspektion?", "acceptedAnswer": {"@type": "Answer", "text": "INSPECT und ADVISE enthalten eine Hausinspektion (auch Immobilienprüfung oder Baugutachten genannt) durch einen technischen Architekten. Sie decken außerdem ab, was eine Inspektion allein nicht abdeckt: die Unterlagen, die Eigentümergemeinschaft und die Verträge, die Sie unterschreiben sollen. Manche nennen das Ganze Immobilien-Due-Diligence."}}, {"@type": "Question", "name": "Können Sie garantieren, dass die Immobilie keine Probleme hat?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, und das kann niemand. Wir berichten, was die Unterlagen und die Inspektion zeigen, sagen, wo Informationen fehlen, und lassen offen, was sich nicht prüfen lässt."}}, {"@type": "Question", "name": "Man hat mir ein paar Tage Bedenkzeit gegeben. Reicht das?", "acceptedAnswer": {"@type": "Answer", "text": "Nennen Sie uns zuerst den Termin. Wir sagen Ihnen vor der Beauftragung, was in dieser Zeit lieferbar ist, und sagen es auch, wenn die Frist zu kurz ist, damit die Arbeit sinnvoll wäre."}}, {"@type": "Question", "name": "Ich habe bereits eine Reservierung bezahlt. Ist es zu spät?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht unbedingt. Wir können die Immobilie noch analysieren und erklären, wozu Sie sich verpflichtet haben."}}, {"@type": "Question", "name": "Reicht CHECK, wenn ich kurz vor der Unterschrift stehe?", "acceptedAnswer": {"@type": "Answer", "text": "In der Regel nicht. CHECK erkennt Risiken aus Unterlagen; es analysiert sie nicht und enthält keine Inspektion. Wenn Sie kurz vor der Unterschrift stehen, empfehlen wir normalerweise INSPECT oder ADVISE."}}, {"@type": "Question", "name": "Suchen Sie Immobilien?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Wir beginnen, wenn Sie eine Immobilie gefunden haben. Wir verkaufen, inserieren und suchen nicht."}}, {"@type": "Question", "name": "Wo arbeiten Sie, und in welchen Sprachen?", "acceptedAnswer": {"@type": "Answer", "text": "Barcelona, der Großraum Barcelona und die Küste des Maresme, auf Deutsch, Englisch und Spanisch."}}], "inLanguage": "de"}]</script>
 </head>
 <body>
 
 <header class="top" id="topbar"><div class="wrap bar">
   <a href="#top" aria-label="BULLOK Properties, Startseite"><img src="../assets/logo-dark.png" alt="BULLOK Properties"></a>
-  <nav aria-label="Main"><a href="#stage">Ihr Schritt</a><a href="#case">Echte Fälle</a><a href="#team">Wer wir sind</a><a href="#services">Leistungen und Preise</a><a href="#faq">Fragen</a></nav>
-  <span class="lang"><a href="../index.html">EN</a><a href="../es/index.html">ES</a><a href="index.html" aria-current="true">DE</a></span>
+  <nav aria-label="Main" id="mainnav"><a href="#stage">Ihr Schritt</a><a href="#case">Echte Fälle</a><a href="#team">Wer wir sind</a><a href="#services">Leistungen und Preise</a><a href="#faq">Fragen</a><a class="navcontact" href="#contact">Kontakt</a></nav>
+  <span class="lang"><a href="../">EN</a><a href="../es/">ES</a><a href="./" aria-current="true">DE</a></span>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="mainnav">Menü</button>
   <a class="btn onphoto" href="#contact">Kontakt</a>
 </div></header>
 
 <main id="top">
 <div class="hero">
   <div class="wrap heroin">
-    <h1 class="rise">Sie kaufen nicht allein.</h1>
-    <p class="hook rise d1">Sie haben den Ort gefunden, der Ihr Zuhause werden soll. Bevor Sie ein Angebot abgeben oder den Vorvertrag (contrato de arras) unterschreiben, prüfen wir alles, was eine Besichtigung nicht zeigt, und begleiten Sie bis zur Unterschrift.</p>
-    <div class="cta rise d2"><a class="btn onphoto" href="#contact">Erzählen Sie uns von Ihrem künftigen Zuhause</a><a class="textlink" href="#services">Leistungen und Preise ansehen</a></div>
+    <p class="over rise">Sie kaufen nicht allein.</p>
+    <h1 class="rise">Eine Wohnung in Barcelona gefunden? Wissen Sie, was Sie kaufen, bevor Sie sich binden.</h1>
+    <p class="hook rise d1">BULLOK Properties arbeitet unabhängig für Käufer. Bevor Sie ein Angebot abgeben, eine Reservierung bezahlen oder den Vorvertrag (contrato de arras) unterschreiben, prüfen wir die Unterlagen und die Verträge, und ab der Stufe INSPECT prüft ein technischer Architekt die Wohnung und das Gebäude. Auf Deutsch, Englisch oder Spanisch.</p>
+    <div class="cta rise d2"><a class="btn onphoto" href="#contact">Inserat und Frist schicken</a><a class="textlink" href="#services">Leistungen und Preise vergleichen</a></div>
+    <p class="terms rise d2">Festpreise ab 690 €, inkl. MwSt. Keine Provision. Wir arbeiten nur für den Käufer.</p>
     <p class="credit">Eine Wohnung, die wir im November 2026 in Barcelona geprüft haben. Ihre Geschichte steht weiter unten.</p>
 </div>
 </div>
@@ -365,24 +391,34 @@ footer a{color:#d3d6d9}
   <div class="stage rise d3">
     <div class="stagehead"><div><h2>Der beste Moment, uns anzurufen, ist, bevor Sie irgendetwas unterschreiben.</h2><p>Solange Sie kein verbindliches Angebot unterschrieben, keine Reservierung bezahlt und den Vorvertrag (arras) nicht unterzeichnet haben, können Sie Fragen stellen, Bedingungen setzen und zurücktreten. Danach wird Ihr Spielraum kleiner.</p></div><b>Wo stehen Sie gerade?</b></div>
     <div class="path" role="tablist" aria-label="Ihr Schritt im Kauf">
-      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" class="done">Ich habe eine Wohnung gefunden, die mir gefällt</button>
-      <button role="tab" id="t2" aria-controls="p2" aria-selected="true">Ich stehe kurz vor einem Angebot</button>
-      <button role="tab" id="t3" aria-controls="p3" aria-selected="false">Der Vorvertrag (arras) liegt auf dem Tisch</button>
-      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">Ich habe bereits unterschrieben</button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" class="done">Ich suche noch</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" class="done">Ich habe eine Wohnung gefunden, die mir gefällt</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="true">Ich stehe kurz vor einem Angebot oder einer Reservierung</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false">Ich habe eine Reservierung bezahlt</button>
+      <button role="tab" id="t5" aria-controls="p5" aria-selected="false">Der Vorvertrag (arras) liegt auf dem Tisch</button>
+      <button role="tab" id="t6" aria-controls="p6" aria-selected="false">Ich habe den Vorvertrag (arras) unterschrieben</button>
     </div>
     <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+      <div><h3>Suchen Sie weiter. Kommen Sie mit der ersten Wohnung zurück, die Sie ernsthaft interessiert.</h3><p>Wir suchen keine Immobilien, deshalb gibt es noch nichts zu bezahlen. Bitten Sie den Makler bei jeder Besichtigung um drei Dinge: den Grundbuchauszug (<em>nota simple</em>), die technische Gebäudeprüfung (<em>ITE</em>) und die letzten Protokolle der Eigentümergemeinschaft.</p></div>
+      <div class="do"><b>Was wir jetzt tun würden</b><p>Noch nichts. Schicken Sie uns das Inserat, wenn eine Wohnung einen zweiten Besuch wert ist. Wir sagen Ihnen, welche Stufe passt und wie schnell wir arbeiten können.</p><a class="btn" href="#contact">Ein Inserat schicken</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
       <div><h3>Der beste Moment. Nichts ist unterschrieben.</h3><p>Sie können noch jede Frage stellen und ohne Kosten zurücktreten. Was wir jetzt finden, kann mitentscheiden, ob dies Ihr Zuhause wird, und zu welchem Preis.</p></div>
       <div class="do"><b>Was wir jetzt tun würden</b><p>Die Unterlagen lesen und Ihnen sagen, worauf Sie achten sollten, bevor Sie noch mehr Zeit und Herz investieren.</p><a class="btn" href="#contact">Inserat schicken</a></div>
     </div>
-    <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2">
+    <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3">
       <div><h3>Geben Sie Ihr Angebot mit einem sicheren Gefühl ab.</h3><p>Der Makler bittet vielleicht um eine schnelle Antwort; das gehört zu einem Verkauf dazu. Ein paar Tage Prüfung jetzt sind mehr wert als jede Prüfung nach Ihrer Zusage: Was wir finden, kann Ihren Preis und Ihre Bedingungen noch beeinflussen.</p></div>
-      <div class="do"><b>Was wir jetzt tun würden</b><p>Ein Architekt prüft die Wohnung und das Gebäude. Wir prüfen die Unterlagen und die Vertragsentwürfe und erklären, was sie für Ihr Angebot bedeuten.</p><a class="btn" href="#contact">Nennen Sie uns Ihre Frist</a></div>
+      <div class="do"><b>Was wir jetzt tun würden</b><p>In INSPECT und ADVISE prüft ein technischer Architekt die Wohnung und das Gebäude. Wir prüfen die Unterlagen und die Vertragsentwürfe und erklären, was sie für Ihr Angebot bedeuten.</p><a class="btn" href="#contact">Nennen Sie uns Ihre Frist</a></div>
     </div>
-    <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <div><h3>Reserviert, und der Vorvertrag ist noch nicht unterschrieben.</h3><p>Eine Reservierung hält die Wohnung meist für kurze Zeit frei, bis zum Vorvertrag (arras). Was mit dem Geld geschieht, wenn Sie zurücktreten, hängt von dem Dokument ab, das Sie unterschrieben haben. Sagen Sie uns, was Sie bezahlt und unterschrieben haben und welchen nächsten Termin man Ihnen genannt hat.</p></div>
+      <div class="do"><b>Was wir jetzt tun würden</b><p>Das Reservierungsdokument lesen, die Termine auflisten und die Zeit vor dem Vorvertrag nutzen, um Wohnung, Gebäude und Vertrag zu prüfen. Ob sich Bedingungen noch ändern lassen, beurteilt ein Anwalt im Rahmen von ADVISE.</p><a class="btn" href="#contact">Sagen Sie uns, was Sie reserviert haben</a></div>
+    </div>
+    <div class="pane" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
       <div><h3>Das ist die Unterschrift, die Sie bindet.</h3><p>Der Vorvertrag (<em>contrato de arras</em>) ist der private Vertrag, der vor der notariellen Urkunde Preis und Fristen festlegt; mit ihm leisten Sie eine Anzahlung. Nennen Sie uns den Termin, den man Ihnen gegeben hat. Wir sagen ehrlich, was in der verbleibenden Zeit geprüft werden kann und was nicht.</p></div>
       <div class="do"><b>Was wir jetzt tun würden</b><p>Zuerst den Vertragsentwurf und die laufenden Fristen ansehen, dann die Wohnung und das Gebäude in der verfügbaren Zeit.</p><a class="btn" href="#contact">Nennen Sie uns Ihren Termin</a></div>
     </div>
-    <div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <div class="pane" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
       <div><h3>Sie können noch verstehen, was Sie gekauft haben.</h3><p>Eine Verpflichtung können wir nicht rückgängig machen. Wir können Ihnen zeigen, was Ihre neue Wohnung, das Gebäude und Ihr Vertrag wirklich aussagen, damit Sie wissen, was Sie erwartet. Ob sich Bedingungen noch ändern lassen, beurteilt ein Anwalt im Rahmen von ADVISE.</p></div>
       <div class="do"><b>Was wir jetzt tun würden</b><p>Lesen, was Sie unterschrieben haben, die Fristen auflisten und Wohnung und Gebäude vor der Urkunde prüfen.</p><a class="btn" href="#contact">Sagen Sie uns, was Sie unterschrieben haben</a></div>
     </div>
@@ -394,7 +430,7 @@ footer a{color:#d3d6d9}
   <h2>Freude über die Wohnung, Unruhe vor der Unterschrift. Beides ist normal.</h2>
   <div>
     <p>Es ist wahrscheinlich die größte Entscheidung, die Sie treffen werden, und man erwartet sie von Ihnen in wenigen Tagen. Zuerst hören wir zu: Ihrer Situation, Ihrem Termin und dem, was Sie beunruhigt.</p>
-    <p>Dann sieht sich ein Architekt die Wohnung und das Gebäude an, und wir lesen jedes Dokument und jeden Vertrag, damit Sie sich mit Ihrer Unterschrift sicher fühlen. Eine feste Ansprechperson begleitet Sie den ganzen Weg. Jede Entscheidung bleibt Ihre. Sie treffen sie nur nicht allein.</p>
+    <p>Dann sieht sich ein technischer Architekt die Wohnung und das Gebäude an, und wir lesen jedes Dokument und jeden Vertrag, damit Sie sich mit Ihrer Unterschrift sicher fühlen. Eine feste Ansprechperson beantwortet Ihre Fragen, solange wir für Sie arbeiten. Jede Entscheidung bleibt Ihre. Sie treffen sie nur nicht allein.</p>
   </div>
 </div></section>
 
@@ -407,17 +443,17 @@ footer a{color:#d3d6d9}
   </div>
 
   <div class="cf-shown">
-    <figure class="wide"><img src="../assets/case/codols-dining.jpg" alt="Wohn- und Esszimmer der Wohnung mit langem Nussbaumtisch, Pendelleuchte und Balkontüren"><figcaption>Was eine Besichtigung zeigt: das Wohnzimmer, wie im Inserat.</figcaption></figure>
-    <figure><img src="../assets/case/codols-atrium.jpg" alt="Innenhof des Gebäudes mit verzierten Wänden, von der Galerie der Wohnung aus gesehen"><figcaption>Der Innenhof, bei unserem Besuch fotografiert.</figcaption></figure>
+    <figure class="wide"><img loading="lazy" src="../assets/case/codols-dining.jpg" alt="Wohn- und Esszimmer der Wohnung mit langem Nussbaumtisch, Pendelleuchte und Balkontüren"><figcaption>Was eine Besichtigung zeigt: das Wohnzimmer, wie im Inserat.</figcaption></figure>
+    <figure><img loading="lazy" src="../assets/case/codols-atrium.jpg" alt="Innenhof des Gebäudes mit verzierten Wänden, von der Galerie der Wohnung aus gesehen"><figcaption>Der Innenhof, bei unserem Besuch fotografiert.</figcaption></figure>
   </div>
 
   <h3 class="cf-sub">Was eine Besichtigung nicht zeigt</h3>
   <div class="cf-evidence">
-    <figure><img src="../assets/case/codols-roof-paint.jpg" alt="Gerissener und abblätternder Abdichtungsanstrich auf dem begehbaren Dach des Gebäudes">
-      <figcaption><b>Das Dach.</b> Der Abdichtungsanstrich des gemeinschaftlichen Dachs ist gerissen und blättert ab. Unser Architekt rechnet damit, dass die Eigentümergemeinschaft das Dach kurz- oder mittelfristig vollständig erneuern muss: rund 25.000 €.</figcaption></figure>
-    <figure><img src="../assets/case/codols-patio-render.jpg" alt="Eine Hand neben Putz, der sich von der Wand eines Innenhofs löst">
+    <figure><img loading="lazy" src="../assets/case/codols-roof-paint.jpg" alt="Gerissener und abblätternder Abdichtungsanstrich auf dem begehbaren Dach des Gebäudes">
+      <figcaption><b>Das Dach.</b> Der Abdichtungsanstrich des gemeinschaftlichen Dachs ist gerissen und blättert ab. Unser technischer Architekt rechnet damit, dass die Eigentümergemeinschaft das Dach kurz- oder mittelfristig vollständig erneuern muss: rund 25.000 €.</figcaption></figure>
+    <figure><img loading="lazy" src="../assets/case/codols-patio-render.jpg" alt="Eine Hand neben Putz, der sich von der Wand eines Innenhofs löst">
       <figcaption><b>Die Innenhöfe.</b> Der Putz löst sich in mehreren Höhen von den Wänden, Teile können herabfallen. Geschätzte Sanierung der Höfe für die Gemeinschaft: 35.000 bis 40.000 €.</figcaption></figure>
-    <figure><img src="../assets/case/codols-lintel.jpg" alt="Geschädigter Holzsturz über einem Hoffenster mit gerissenem Putz">
+    <figure><img loading="lazy" src="../assets/case/codols-lintel.jpg" alt="Geschädigter Holzsturz über einem Hoffenster mit gerissenem Putz">
       <figcaption><b>Das Holz.</b> Fensterrahmen und Stürze in den Höfen verfallen. Ein Gebäude von 1900 muss die technische Gebäudeprüfung (ITE) bestehen. Hier stand sie noch aus, und genau solche Befunde hält sie fest.</figcaption></figure>
   </div>
 
@@ -425,7 +461,7 @@ footer a{color:#d3d6d9}
     <div class="cf-why">
       <h3>Warum ein Käufer das allein nicht gefunden hätte</h3>
       <ul>
-        <li><b>Das Dach und die Höfe</b> gehören nicht zu einer Besichtigung. Unser Architekt ist mit den Schlüsseln hinaufgegangen.</li>
+        <li><b>Das Dach und die Höfe</b> gehören nicht zu einer Besichtigung. Unser technischer Architekt ist mit den Schlüsseln hinaufgegangen.</li>
         <li><b>Das städtische Archiv.</b> Der Makler ging davon aus, dass eine Sanierung von 2003 die Gebäudeprüfung überflüssig mache. Das Archiv ist öffentlich und verzeichnet keine Sanierung, die das Gebäude davon befreien würde.</li>
         <li><b>Die Protokolle und Abrechnungen der Eigentümergemeinschaft</b> zeigten ein Jahr mit Verlust, das über eine Sonderumlage gedeckt wurde. Eine Gemeinschaft ohne Rücklagen bezahlt Arbeiten über weitere Umlagen ihrer Eigentümer.</li>
         <li><b>Das Standard-Angebotsformular der Agentur</b> verzichtete auf das Rücktrittsrecht des Käufers bei abgelehnter Finanzierung, sofern nicht ein Kästchen angekreuzt wurde.</li>
@@ -438,14 +474,14 @@ footer a{color:#d3d6d9}
         <tr><td>Innenhöfe</td><td>35.000–40.000 €</td></tr>
         <tr class="tot"><td>Richtwert für die Gemeinschaft insgesamt</td><td>62.000–67.000 €</td></tr>
       </table>
-      <p>Schätzung des Architekten nach Sichtprüfung, verteilt auf zwanzig Eigentümer nach ihrem Anteil am Gebäude, vor allem, was die Prüfung selbst noch ergeben könnte.</p>
+      <p>Schätzung des technischen Architekten nach Sichtprüfung, verteilt auf zwanzig Eigentümer nach ihrem Anteil am Gebäude, vor allem, was die Prüfung selbst noch ergeben könnte.</p>
     </div>
   </div>
 
   <div class="cf-out">
     <p class="verdict">Mit allen Fakten auf dem Tisch entschieden sie, kein Angebot abzugeben.</p>
     <div>
-      <p>Es war eine sehr gute Wohnung, und der Angebotspreis war nicht das Problem. Das Gesamturteil unseres Architekten über Wohnung und Gebäude fiel positiv aus.</p>
+      <p>Es war eine sehr gute Wohnung, und der Angebotspreis war nicht das Problem. Das Gesamturteil unseres technischen Architekten über Wohnung und Gebäude fiel positiv aus.</p>
       <p>Was fehlte, war Transparenz: Kosten für die Gemeinschaft, die kein Inserat erwähnt, eine noch ausstehende Prüfung und ein Vertragsformular, das vor der Unterschrift geändert werden musste. Unsere Aufgabe war nicht, Ja oder Nein zu sagen. Sie war, die Entscheidung transparent zu machen, und das haben wir getan. Getroffen haben sie sie selbst.</p>
       <p class="small">Mit Erlaubnis der Kunden veröffentlicht. Dreizehn Dokumente geprüft, 63 Fotos beim Besuch aufgenommen. <a class="textlink" href="#dossier">Das vollständige Dossier dieses Falls anfordern</a></p>
     </div>
@@ -462,7 +498,7 @@ footer a{color:#d3d6d9}
     <figcaption class="small">Barcelona. Symbolfoto, nicht das geprüfte Gebäude. Foto: Oliver Schmid, Unsplash.</figcaption>
   </figure>
   <ul class="held-grid">
-    <li><h3>Die Wohnung</h3><p>Unser Architekt war vor Ort. Die Renovierung ist vollständig und sehr gut ausgeführt.</p></li>
+    <li><h3>Die Wohnung</h3><p>Unser technischer Architekt war vor Ort. Die Renovierung ist vollständig und sehr gut ausgeführt.</p></li>
     <li><h3>Die Gebäudeprüfung (ITE)</h3><p>Die Prüfung nennt 22 Mängel, keiner davon schwer. Die Gemeinschaft kennt sie und arbeitet sie ab.</p></li>
     <li><h3>Die Eigentümergemeinschaft</h3><p>Die Protokolle zeigen rund 151.000 € für Arbeiten in drei Jahren, bezahlt aus den Mitteln der Gemeinschaft, um das Gebäude auf den aktuellen Stand zu bringen.</p></li>
     <li><h3>Das Angebot und der Vorvertrag (arras)</h3><p>Wir haben die Formulare der Agentur geprüft. Sie waren fair gegenüber dem Käufer, und es gab nichts zu ändern oder zu ergänzen.</p></li>
@@ -507,15 +543,16 @@ footer a{color:#d3d6d9}
 <section class="dossier" id="dossier"><div class="wrap dz">
   <div>
     <h2>Sehen Sie das vollständige Dossier dieses Falls.</h2>
-    <p class="big">Das Dokument, das die Kunden erhalten haben: unsere Prüfung jedes Papiers, der Bericht des Anwalts zum Angebot und zum Vorvertrag (arras) und der Bericht des Architekten mit Fotos und Kosten. Namen, Adresse und andere vertrauliche Angaben sind entfernt. Auf Spanisch.</p>
+    <p class="big">Das Dokument, das die Kunden erhalten haben: unsere Prüfung jedes Papiers, der Bericht des Anwalts zum Angebot und zum Vorvertrag (arras) und der Bericht des technischen Architekten mit Fotos und Kosten. Namen, Adresse und andere vertrauliche Angaben sind entfernt. Auf Spanisch.</p>
     <p class="small">Wir senden es Ihnen per E-Mail, in der Regel innerhalb eines Werktags.</p>
   </div>
   <form id="dz" novalidate>
+    <p class="fpre">Dieses Formular bereitet eine E-Mail in Ihrem eigenen E-Mail-Programm vor. Ihre Anfrage erreicht uns erst, wenn Sie dort auf Senden klicken.</p>
     <label>Ihr Name<input name="name" required autocomplete="name"></label>
     <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
     <label class="chk"><input type="checkbox" name="ok" required> <span>Ich habe die <a href="../privacidad.html">Datenschutzhinweise</a> gelesen. Bullok Advisory, S.L. verwendet diese Angaben, um mir das Dossier zu senden und meine Fragen zu beantworten.</span></label>
-    <button class="btn" type="submit">Dossier zusenden</button>
-    <p class="fnote" id="dzmsg" role="status">Es öffnet sich Ihr E-Mail-Programm mit der fertigen Anfrage an hola@bullokproperties.es.</p>
+    <button class="btn" type="submit">E-Mail-Entwurf öffnen</button>
+    <p class="fnote" id="dzmsg" role="status">Kein E-Mail-Programm auf diesem Gerät? Schreiben Sie an hola@bullokproperties.es und bitten Sie um das Dossier.</p>
   </form>
 </div></section>
 
@@ -542,12 +579,12 @@ footer a{color:#d3d6d9}
 
 
 <section id="checks"><div class="wrap checks">
-  <figure><img src="../assets/eixample-aerial.jpg" alt="Häuserblöcke des Eixample in Barcelona von oben"><figcaption>Eixample, Barcelona.</figcaption></figure>
+  <figure><img loading="lazy" src="../assets/eixample-aerial.jpg" alt="Häuserblöcke des Eixample in Barcelona von oben"><figcaption>Eixample, Barcelona.</figcaption></figure>
   <div>
     <h2>Eine Hausinspektion, und alles darum herum.</h2>
     <p class="big">Ein Zuhause ist der Ort, an dem Ihre Familie leben wird und in dem ein großer Teil Ihrer Ersparnisse steckt. Es ist auch ein Gebäude, eine Eigentümergemeinschaft und ein Bündel von Verträgen. Wir sehen uns alles an und geben Ihnen ein Ergebnis.</p>
     <ul class="list">
-      <li><b>Die Wohnung</b><span>Eine Hausinspektion durch einen Architekten (spanisch <em>inspección de vivienda</em>): Bausubstanz, Feuchtigkeit, Installationen und was eine Renovierung lösen müsste.</span></li>
+      <li><b>Die Wohnung</b><span>Eine Hausinspektion durch einen technischen Architekten (spanisch <em>inspección de vivienda</em>): Bausubstanz, Feuchtigkeit, Installationen und was eine Renovierung lösen müsste.</span></li>
       <li><b>Das Gebäude</b><span>Sein Zustand, seine technische Gebäudeprüfung (<em>ITE</em>) sowie die Arbeiten und Sonderumlagen (<em>derramas</em>), die die Eigentümergemeinschaft beschlossen hat oder diskutiert.</span></li>
       <li><b>Die Unterlagen</b><span>Der Grundbuchauszug (<em>nota simple</em>), Lasten und Schulden, Bewohnbarkeits- und Energieausweis, und ob das Eingetragene mit dem übereinstimmt, was Sie gesehen haben.</span></li>
       <li><b>Der Vertrag</b><span>Das Kaufangebot, die Reservierung und der Vorvertrag (<em>contrato de arras</em>): wozu Sie sich verpflichten, bis wann, und was geschieht, wenn etwas schiefgeht.</span></li>
@@ -558,12 +595,12 @@ footer a{color:#d3d6d9}
 <section class="dark" id="team"><div class="wrap">
   <h2 class="teamtitle">Die Menschen, die Sie begleiten.</h2>
   <div class="people">
-    <div><img src="../assets/founder.jpg" alt="Oliver Schuster, Gründer von BULLOK Properties"><div class="who"><b>Oliver Schuster</b><span>Gründer. Er hört sich Ihren Fall als Erster an und ist Ihre Ansprechperson bis zur Unterschrift.</span></div></div>
-    <div><img src="../assets/christian.jpg" alt="Christian Díaz Ruiz, Architekt, der mit BULLOK Properties zusammenarbeitet"><div class="who"><b>Christian Díaz Ruiz</b><span>Architekt. Arquitecto Técnico e Ingeniero de Edificación, CAATEEB Nr. 12310. Prüft die Wohnung und das Gebäude und unterzeichnet den technischen Bericht in INSPECT und ADVISE.</span></div></div>
+    <div><img loading="lazy" src="../assets/founder.jpg" alt="Oliver Schuster, Gründer von BULLOK Properties"><div class="who"><b>Oliver Schuster</b><span>Gründer. Er hört sich Ihren Fall als Erster an und ist Ihre Ansprechperson während unserer gesamten Arbeit für Sie.</span></div></div>
+    <div><img loading="lazy" src="../assets/christian.jpg" alt="Christian Díaz Ruiz, technischer Architekt, der mit BULLOK Properties zusammenarbeitet"><div class="who"><b>Christian Díaz Ruiz</b><span>Technischer Architekt. Arquitecto Técnico e Ingeniero de Edificación, CAATEEB Nr. 12310. Prüft die Wohnung und das Gebäude und unterzeichnet den technischen Bericht in INSPECT und ADVISE.</span></div></div>
   </div>
   <div class="howcontact">
     <div><b>Eine feste Ansprechperson</b><p>Sie wissen immer, wer für Ihren Fall verantwortlich ist und wie Sie die Person erreichen.</p></div>
-    <div><b>Begleitet bis zur Unterschrift</b><p>Ihre Fragen per Telefon, E-Mail oder WhatsApp. Wir antworten innerhalb eines Werktags.</p></div>
+    <div><b>Jemand, den Sie fragen können, auf jeder Stufe</b><p>Ihre Fragen per Telefon, E-Mail oder WhatsApp, beantwortet innerhalb eines Werktags. In ADVISE begleiten wir Sie durch die Verhandlung, bis zur Unterschrift.</p></div>
     <div><b>Ein Anwalt, wenn es darauf ankommt</b><p>In ADVISE formuliert ein unabhängiger, zugelassener Anwalt die Vertragstexte. Seine Angaben erhalten Sie mit Ihrem Angebot.</p></div>
   </div>
 </div></section>
@@ -572,8 +609,8 @@ footer a{color:#d3d6d9}
   <div class="svchead"><div><h2>Drei Stufen. Jede beantwortet eine Frage.</h2></div>
   <p class="big">Wir empfehlen eine Stufe nach einem kurzen Gespräch über Ihre Situation. Die Stufe richtet sich danach, was Sie von uns brauchen, nicht nach Ihrem Budget.</p></div>
   <div class="svcs">
-    <div class="svc"><p class="q">Worüber sollte ich mir Sorgen machen?</p><h3>CHECK</h3><div class="price">690 €</div><p class="vat">inkl. MwSt.</p><ul><li>Erste Prüfung der Unterlagen, die Sie uns geben</li><li>Schriftlicher Bericht über Risiken und offene Fragen, mit Quellen</li><li>Ein Gespräch, in dem wir den Bericht erklären</li></ul><div class="not"><b>Nicht enthalten</b>Analyse der gefundenen Risiken, Besuch der Immobilie, Prüfung durch einen Architekten, Vertragsprüfung, Rechtsgutachten oder eine Empfehlung, zu kaufen oder nicht.</div></div>
-    <div class="svc main"><p class="q">Was bedeuten diese Risiken wirklich?</p><h3>INSPECT</h3><div class="price">2.474 €</div><p class="vat">inkl. MwSt.</p><ul><li>Hausinspektion durch einen Architekten und technischer Bericht</li><li>Vollständige Prüfung der Unterlagen und der Verträge</li><li>Eine Einschätzung jedes wesentlichen Risikos und ein Ergebnis</li><li>Ein Ergebnisgespräch</li></ul><div class="not"><b>Nicht enthalten</b>Alternative Bedingungen vorschlagen, Klauseln oder Verträge entwerfen, verhandeln oder in Ihrem Namen Makler, Verkäufer oder andere kontaktieren.</div></div>
+    <div class="svc"><p class="q">Worüber sollte ich mir Sorgen machen?</p><h3>CHECK</h3><div class="price">690 €</div><p class="vat">inkl. MwSt.</p><ul><li>Erste Prüfung der Unterlagen, die Sie uns geben</li><li>Schriftlicher Bericht über Risiken und offene Fragen, mit Quellen</li><li>Ein Gespräch, in dem wir den Bericht erklären</li></ul><div class="not"><b>Nicht enthalten</b>Analyse der gefundenen Risiken, Besuch der Immobilie, Prüfung durch einen technischen Architekten, Vertragsprüfung, Rechtsgutachten oder eine Empfehlung, zu kaufen oder nicht.</div></div>
+    <div class="svc main"><p class="q">Was bedeuten diese Risiken wirklich?</p><h3>INSPECT</h3><div class="price">2.474 €</div><p class="vat">inkl. MwSt.</p><ul><li>Hausinspektion durch einen technischen Architekten und technischer Bericht</li><li>Vollständige Prüfung der Unterlagen und der Verträge</li><li>Eine Einschätzung jedes wesentlichen Risikos und ein Ergebnis</li><li>Ein Ergebnisgespräch</li></ul><div class="not"><b>Nicht enthalten</b>Alternative Bedingungen vorschlagen, Klauseln oder Verträge entwerfen, verhandeln oder in Ihrem Namen Makler, Verkäufer oder andere kontaktieren.</div></div>
     <div class="svc"><p class="q">Was tun wir dagegen?</p><h3>ADVISE</h3><div class="price">5.374 €</div><p class="vat">inkl. MwSt.</p><ul><li>Alles aus INSPECT</li><li>Vorschlag für Kaufbedingungen</li><li>Vertragsentwurf durch einen unabhängigen, zugelassenen Anwalt</li><li>Orientierung zum Wert der Immobilie</li><li>Kommunikation mit dem Makler und den anderen Parteien sowie Unterstützung in der Verhandlung, bis zur Unterschrift</li></ul><div class="not"><b>Nicht enthalten</b>Eine Erfolgsgarantie, ein offizielles Wertgutachten, Immobiliensuche, Hypothekenvermittlung, Steuerberatung, Rechtsstreitigkeiten oder Renovierungsarbeiten.</div></div>
   </div>
   <div class="svcnote"><span>Festpreise. Keine Provision. Kein Erfolgshonorar.</span><a class="textlink" href="#dossier">Ein echtes INSPECT-Dossier anfordern</a></div>
@@ -586,7 +623,7 @@ footer a{color:#d3d6d9}
   <table><thead><tr><th>Was BULLOK tut</th><th>Was BULLOK nicht tut</th></tr></thead><tbody>
   <tr><td>Nur für den Käufer arbeiten, zum Festpreis</td><td>Immobilien verkaufen, inserieren oder suchen</td></tr>
   <tr><td>Risiken der Immobilie, die Sie gefunden haben, erkennen, analysieren und erklären</td><td>Garantieren, dass eine Immobilie mängelfrei ist</td></tr>
-  <tr><td>Einen Architekten für die Inspektion hinzuziehen</td><td>Renovierungsarbeiten ausführen</td></tr>
+  <tr><td>Einen technischen Architekten für die Inspektion hinzuziehen</td><td>Renovierungsarbeiten ausführen</td></tr>
   <tr><td>Für Vertragsentwürfe in ADVISE einen unabhängigen Anwalt einbeziehen</td><td>Als Anwaltskanzlei auftreten oder Steuer- oder Hypothekenberatung geben</td></tr>
   <tr><td>Ihnen sagen, wenn Sie anderswo besser aufgehoben wären</td><td>Zahlungen von Verkäufern oder Agenturen annehmen</td></tr></tbody></table>
 </div></section>
@@ -594,11 +631,11 @@ footer a{color:#d3d6d9}
 <section id="faq"><div class="wrap faq">
   <h2>Was Käufer vor der Unterschrift fragen.</h2>
   <div>
-  <details><summary>Was sollte ich prüfen, bevor ich den Vorvertrag (contrato de arras) unterschreibe?</summary><p>Vor der Unterschrift unter den Arras-Vertrag kommt es meist auf Folgendes an: wem die Immobilie wirklich gehört und welche Lasten auf ihr liegen (die nota simple), den Zustand der Wohnung und des Gebäudes, ob das Gebäude die technische Prüfung (ITE) bestanden hat, die Abrechnungen und geplanten Arbeiten der Eigentümergemeinschaft, und was der Vertrag zu Ihrer Anzahlung sagt, wenn die Finanzierung abgelehnt wird oder ein Problem auftaucht. Wir prüfen all das und erklären es Ihnen, bevor Sie unterschreiben.</p></details>
+  <details><summary>Was sollte ich prüfen, bevor ich den Vorvertrag (contrato de arras) unterschreibe?</summary><p>Vor der Unterschrift unter den Arras-Vertrag kommt es meist auf Folgendes an: wem die Immobilie wirklich gehört und welche Lasten auf ihr liegen (die nota simple), den Zustand der Wohnung und des Gebäudes, ob das Gebäude die technische Prüfung (ITE) bestanden hat, die Abrechnungen und geplanten Arbeiten der Eigentümergemeinschaft, und was der Vertrag zu Ihrer Anzahlung sagt, wenn die Finanzierung abgelehnt wird oder ein Problem auftaucht. INSPECT und ADVISE decken all das ab, einschließlich der Inspektion. CHECK deckt ab, was die Unterlagen zeigen können, die Sie bereits haben.</p></details>
   <details><summary>Was ist ein contrato de arras?</summary><p>Der contrato de arras ist der private Vorvertrag, den Käufer und Verkäufer vor der notariellen Urkunde unterschreiben. Er legt Preis und Fristen fest, und mit ihm leisten Sie eine Anzahlung, oft 10 % des Preises. Was mit dieser Anzahlung geschieht, wenn eine Seite zurücktritt, hängt davon ab, wie der Vertrag formuliert ist. Es ist die Unterschrift, die Sie bindet; deshalb gehören die Prüfungen davor.</p></details>
   <details><summary>Was ist eine nota simple, und warum ist sie wichtig?</summary><p>Die nota simple ist der Auszug aus dem Grundbuch. Sie nennt den Eigentümer, die Beschreibung der Immobilie und die Lasten, etwa Hypotheken oder Pfändungen. Jeder kann sie für wenige Euro anfordern. Ihr Wert entsteht, wenn man sie neben das Inserat und die Pläne legt: So fällt zum Beispiel eine Terrasse auf, die gezeigt wird, aber nicht eingetragen ist.</p></details>
   <details><summary>Was ist die ITE?</summary><p>Die ITE ist die technische Prüfung, die ältere Wohngebäude in Katalonien bestehen müssen. Sie hält den Zustand von Dach, Fassaden, Tragwerk und Installationen fest und was repariert werden muss. Fehlt sie oder fällt sie negativ aus, zahlen die Eigentümer die Reparaturen in der Regel über Sonderumlagen; deshalb gehört sie in Ihre Entscheidung, bevor Sie ein Angebot abgeben.</p></details>
-  <details><summary>Ist das eine Hausinspektion?</summary><p>INSPECT und ADVISE enthalten eine Hausinspektion (auch Immobilienprüfung oder Baugutachten genannt) durch einen Architekten. Sie decken außerdem ab, was eine Inspektion allein nicht abdeckt: die Unterlagen, die Eigentümergemeinschaft und die Verträge, die Sie unterschreiben sollen. Manche nennen das Ganze Immobilien-Due-Diligence.</p></details>
+  <details><summary>Ist das eine Hausinspektion?</summary><p>INSPECT und ADVISE enthalten eine Hausinspektion (auch Immobilienprüfung oder Baugutachten genannt) durch einen technischen Architekten. Sie decken außerdem ab, was eine Inspektion allein nicht abdeckt: die Unterlagen, die Eigentümergemeinschaft und die Verträge, die Sie unterschreiben sollen. Manche nennen das Ganze Immobilien-Due-Diligence.</p></details>
   <details><summary>Können Sie garantieren, dass die Immobilie keine Probleme hat?</summary><p>Nein, und das kann niemand. Wir berichten, was die Unterlagen und die Inspektion zeigen, sagen, wo Informationen fehlen, und lassen offen, was sich nicht prüfen lässt.</p></details>
   <details><summary>Man hat mir ein paar Tage Bedenkzeit gegeben. Reicht das?</summary><p>Nennen Sie uns zuerst den Termin. Wir sagen Ihnen vor der Beauftragung, was in dieser Zeit lieferbar ist, und sagen es auch, wenn die Frist zu kurz ist, damit die Arbeit sinnvoll wäre.</p></details>
   <details><summary>Ich habe bereits eine Reservierung bezahlt. Ist es zu spät?</summary><p>Nicht unbedingt. Wir können die Immobilie noch analysieren und erklären, wozu Sie sich verpflichtet haben.</p></details>
@@ -610,9 +647,10 @@ footer a{color:#d3d6d9}
 
 <section class="dark" id="contact"><div class="wrap contact">
   <div><h2>Erzählen Sie uns von Ihrem künftigen Zuhause.</h2>
-  <p class="big">Schicken Sie uns den Link zum Inserat, wo Sie im Kauf stehen und bis wann Sie entscheiden müssen. Wir antworten innerhalb eines Werktags.</p>
+  <p class="big">Schicken Sie uns den Link zum Inserat, wo Sie im Kauf stehen und bis wann Sie entscheiden müssen. Wir antworten innerhalb eines Werktags nach Eingang Ihrer Nachricht.</p>
   <p class="direct"><a href="tel:+34653170007">+34 653 170 007</a><br><a href="mailto:hola@bullokproperties.es">hola@bullokproperties.es</a><br><a href="https://wa.me/34653170007">WhatsApp</a></p></div>
   <div><form id="enq" novalidate>
+      <p class="fpre">Dieses Formular bereitet eine E-Mail in Ihrem eigenen E-Mail-Programm vor. Ihre Anfrage erreicht uns erst, wenn Sie dort auf Senden klicken. Eilig? WhatsApp oder ein Anruf geht schneller.</p>
       <label>Ihr Name<input name="name" required autocomplete="name"></label>
       <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
       <label>Wo stehen Sie im Kauf?
@@ -628,8 +666,8 @@ footer a{color:#d3d6d9}
           <option>KI-Assistent (ChatGPT, Claude oder anderer)</option><option>Google-Suche</option><option>Empfehlung</option><option>Soziale Medien</option><option>Anderes</option>
         </select></label>
       <label class="chk"><input type="checkbox" name="ok" required> <span>Ich habe die <a href="../privacidad.html">Datenschutzhinweise</a> gelesen. Bullok Advisory, S.L. verwendet diese Angaben nur, um meine Anfrage zu beantworten.</span></label>
-      <button class="btn onphoto" type="submit">Anfrage vorbereiten</button>
-      <p class="fnote" id="fmsg" role="status">Es öffnet sich Ihr E-Mail-Programm mit der fertigen Anfrage an hola@bullokproperties.es. Auf dieser Website wird nichts gespeichert. Bitte senden Sie in der ersten Nachricht keine Ausweise oder unterschriebenen Verträge.</p>
+      <button class="btn onphoto" type="submit">E-Mail-Entwurf öffnen</button>
+      <p class="fnote" id="fmsg" role="status">Auf dieser Website wird nichts gespeichert. Bitte senden Sie in der ersten Nachricht keine Ausweise oder unterschriebenen Verträge.</p>
     </form></div>
 </div></section>
 </main>
@@ -641,6 +679,10 @@ footer a{color:#d3d6d9}
 <script>
 (function(){
   var bar=document.getElementById('topbar');
+  var mb=document.querySelector('.menu'),nv=document.getElementById('mainnav');
+  mb.addEventListener('click',function(){var o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o?'true':'false')});
+  nv.addEventListener('click',function(e){if(e.target.tagName==='A'){nv.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+  if(location.protocol==='file:'){[].forEach.call(document.querySelectorAll('.lang a'),function(a){var h=a.getAttribute('href');if(h.slice(-1)==='/')a.setAttribute('href',h+'index.html')})}
   function onScroll(){bar.classList.toggle('solid',window.scrollY>40)}
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});
 
@@ -662,7 +704,7 @@ footer a{color:#d3d6d9}
       if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();pick((i+tabs.length-1)%tabs.length,true)}
     });
   });
-  pick(1);
+  pick(2);
 
   var photos=[
     ['taulat-01','Im Inserat: die Terrasse.','Terrasse mit Stehtisch, Hockern und Glasoberlichtern im Boden'],
