@@ -13,7 +13,7 @@ RewriteRule ^(es/|de/)?index\.html$ https://bullokproperties.es/%1 [R=301,L]
 # English used to live under /en
 RewriteRule ^en/about/?$ https://bullokproperties.es/#team [R=301,NE,L]
 RewriteRule ^en/?$ https://bullokproperties.es/ [R=301,L]
-RewriteRule ^en/(.*)$ https://bullokproperties.es/ [R=302,L]
+RewriteRule ^en/(.*)$ https://bullokproperties.es/ [R=301,L]
 
 # About pages
 RewriteRule ^quienes-somos/?$ /es/#team [R=301,NE,L]
@@ -25,7 +25,7 @@ RewriteRule ^aviso-legal/?$ /aviso-legal.html [R=301,L]
 RewriteRule ^privacidad/?$ /privacidad.html [R=301,L]
 
 # Pages without an equivalent yet (temporary)
-RewriteRule ^checklist/?$ /es/ [R=302,L]
-RewriteRule ^(es|de)/checklist/?$ /$1/ [R=302,L]
+RewriteRule ^checklist/?$ /es/ [R=301,L]
+RewriteRule ^(es|de)/checklist/?$ /$1/ [R=301,L]
 
 ErrorDocument 404 /404.html
