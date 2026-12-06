@@ -1,0 +1,45 @@
+# BULLOK Properties
+
+> Independent review for people buying a home in Barcelona, before they make an offer, pay a reservation or sign the arras (deposit) contract. BULLOK works only for the buyer, for a fixed fee, with no commission. It reviews the documents and the contracts and, from the INSPECT level, a technical architect inspects the home and the building. Barcelona, its metropolitan area and the Maresme coast, in English, Spanish and German.
+
+BULLOK Properties is a brand of Bullok Advisory, S.L. (NIF B05904602), Calle Taulat 40, 08005 Barcelona. Founder and responsible person: Oliver Schuster. Contact: hola@bullokproperties.es, +34 653 170 007 (phone and WhatsApp).
+
+BULLOK does not sell, list or search for property, and takes no payment from sellers or agencies. It does not guarantee that a property has no defects.
+
+## Services and prices (fixed fees, VAT included)
+
+- CHECK, €690: an initial review of the documents the buyer provides, with a written report of risks and open questions within 48 hours of receiving all the documents, and one session to explain it. No visit, no inspection, no contract review.
+- INSPECT, €2,474: a technical architect's home inspection and technical report, a full review of the documents, review of the contracts by an independent practising lawyer, a diagnosis of each material risk and a conclusion. No negotiation, drafting or contact with third parties.
+- ADVISE, €5,374: everything in INSPECT, plus proposed purchase conditions, contract drafting by an independent practising lawyer, guidance on the property's value, communication with the agent and other parties, and negotiation support through to the signature.
+- Details: [Services and prices](https://bullokproperties.es/#services)
+
+## Main pages
+
+- [Home (English)](https://bullokproperties.es/): what we check, two real cases, the team, services, FAQ, contact
+- [Inicio (Español)](https://bullokproperties.es/es/)
+- [Startseite (Deutsch)](https://bullokproperties.es/de/)
+- [Frequently asked questions](https://bullokproperties.es/#faq): arras contract, nota simple, ITE, home inspection, timing
+- [Resources: guides, cases and blog](https://bullokproperties.es/resources/)
+
+## Free guides (PDF, no sign-up)
+
+- [What homes in Barcelona actually sell for](https://bullokproperties.es/guides/barcelona-sold-prices/): Sold price per m² in all 70 neighbourhoods with data, January–June 2026, with a map and what €500,000 buys in each. Also in [Spanish](https://bullokproperties.es/es/guias/precios-de-venta-barcelona/) and [German](https://bullokproperties.es/de/ratgeber/verkaufspreise-barcelona/).
+- [How to make a smart purchase offer](https://bullokproperties.es/guides/smart-purchase-offer/): What an offer commits you to, which conditions protect you, and how to stay attractive to the seller. Also in [Spanish](https://bullokproperties.es/es/guias/oferta-de-compra-inteligente/).
+
+## Real cases
+
+- [The flat was beautiful. The questions were on the roof.](https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/): Roof, courtyards and a pending building inspection: €62,000–67,000 for the community. The couple decided not to make an offer.
+- [Another flat, a different answer: this one held up.](https://bullokproperties.es/cases/renovated-flat-that-held-up/): 22 minor items in the building inspection, a community already investing, fair contracts. Nothing stood in the way.
+- [My own flat: what I was not told.](https://bullokproperties.es/cases/founders-own-flat/): Sold with a terrace that is not in the land registry. The answers were in two documents nobody showed him.
+
+## Articles
+
+- [Sold price or asking price? What homes in Barcelona really cost](https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/): The average was €5,143 per m² in the first half of 2026. Behind it: a range from €2,296 to €7,866.
+- [The arras contract in Barcelona: what you sign, and when](https://bullokproperties.es/blog/arras-contract-explained/): The signature that commits you usually comes weeks before the notary. What it is, and what Catalan law says about your deposit.
+- [Living by the sea in Barcelona: Poblenou, Vila Olímpica or Diagonal Mar?](https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/): Three neighbourhoods by the beach, three very different lives. What each feels like for a family, and the catch in each.
+
+## Optional
+
+- [Full knowledge base in one file](https://bullokproperties.es/llms-full.txt): services in detail, all FAQ answers, the cases and the articles as plain text
+- [Legal notice](https://bullokproperties.es/aviso-legal.html) · [Privacy](https://bullokproperties.es/privacidad.html)
+- [Founder on LinkedIn](https://www.linkedin.com/in/oliver-schuster-mba-2686642/) · [Company on LinkedIn](https://www.linkedin.com/company/bullok-properties)
