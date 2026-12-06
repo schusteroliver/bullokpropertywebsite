@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bullokproperties.es/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://bullokproperties.es/es/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/"/>
@@ -18,10 +18,226 @@
   </url>
   <url>
     <loc>https://bullokproperties.es/de/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/resources/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/resources/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/recursos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/wissen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/resources/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/recursos/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/resources/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/recursos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/wissen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/resources/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/wissen/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/resources/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/recursos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/wissen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/resources/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/guides/barcelona-sold-prices/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/guides/barcelona-sold-prices/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/guias/precios-de-venta-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/ratgeber/verkaufspreise-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/guides/barcelona-sold-prices/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/guias/precios-de-venta-barcelona/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/guides/barcelona-sold-prices/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/guias/precios-de-venta-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/ratgeber/verkaufspreise-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/guides/barcelona-sold-prices/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/ratgeber/verkaufspreise-barcelona/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/guides/barcelona-sold-prices/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/guias/precios-de-venta-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/ratgeber/verkaufspreise-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/guides/barcelona-sold-prices/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/guides/smart-purchase-offer/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/guides/smart-purchase-offer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/guias/oferta-de-compra-inteligente/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/ratgeber/kaufangebot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/guides/smart-purchase-offer/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/guias/oferta-de-compra-inteligente/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/guides/smart-purchase-offer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/guias/oferta-de-compra-inteligente/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/ratgeber/kaufangebot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/guides/smart-purchase-offer/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/ratgeber/kaufangebot/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/guides/smart-purchase-offer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/guias/oferta-de-compra-inteligente/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/ratgeber/kaufangebot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/guides/smart-purchase-offer/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/piso-con-las-preguntas-en-el-tejado/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/wohnung-mit-den-fragen-auf-dem-dach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/casos/piso-con-las-preguntas-en-el-tejado/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/piso-con-las-preguntas-en-el-tejado/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/wohnung-mit-den-fragen-auf-dem-dach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/faelle/wohnung-mit-den-fragen-auf-dem-dach/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/piso-con-las-preguntas-en-el-tejado/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/wohnung-mit-den-fragen-auf-dem-dach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/cases/renovated-flat-that-held-up/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/renovated-flat-that-held-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/piso-reformado-que-supero-la-revision/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/renovierte-wohnung-die-standhielt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/renovated-flat-that-held-up/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/casos/piso-reformado-que-supero-la-revision/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/renovated-flat-that-held-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/piso-reformado-que-supero-la-revision/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/renovierte-wohnung-die-standhielt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/renovated-flat-that-held-up/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/faelle/renovierte-wohnung-die-standhielt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/renovated-flat-that-held-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/piso-reformado-que-supero-la-revision/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/renovierte-wohnung-die-standhielt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/renovated-flat-that-held-up/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/cases/founders-own-flat/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/founders-own-flat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/el-piso-del-fundador/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/die-wohnung-des-gruenders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/founders-own-flat/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/casos/el-piso-del-fundador/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/founders-own-flat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/el-piso-del-fundador/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/die-wohnung-des-gruenders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/founders-own-flat/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/faelle/die-wohnung-des-gruenders/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/cases/founders-own-flat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/casos/el-piso-del-fundador/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/faelle/die-wohnung-des-gruenders/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/cases/founders-own-flat/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/precio-de-venta-vs-precio-de-anuncio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/verkaufspreis-vs-angebotspreis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/blog/precio-de-venta-vs-precio-de-anuncio/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/precio-de-venta-vs-precio-de-anuncio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/verkaufspreis-vs-angebotspreis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/blog/verkaufspreis-vs-angebotspreis/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/precio-de-venta-vs-precio-de-anuncio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/verkaufspreis-vs-angebotspreis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/sold-vs-asking-prices-barcelona/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/blog/arras-contract-explained/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/arras-contract-explained/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/contrato-de-arras-explicado/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/arras-vertrag-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/arras-contract-explained/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/blog/contrato-de-arras-explicado/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/arras-contract-explained/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/contrato-de-arras-explicado/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/arras-vertrag-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/arras-contract-explained/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/blog/arras-vertrag-erklaert/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/arras-contract-explained/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/contrato-de-arras-explicado/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/arras-vertrag-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/arras-contract-explained/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+  </url>
+  <url>
+    <loc>https://bullokproperties.es/de/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bullokproperties.es/es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bullokproperties.es/de/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bullokproperties.es/blog/sant-marti-poblenou-vila-olimpica-diagonal-mar/"/>
   </url>
 </urlset>
