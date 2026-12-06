@@ -435,4 +435,9 @@ footer a{color:#d3d6d9}
 .archnote{padding-top:40px;padding-bottom:64px;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:end}
 .archnote p{max-width:62ch;color:#33373b;font-size:15px}
 .archnote .buy b{display:block;font-weight:500;font-size:18px}
+.mgr{padding:64px 0;border-bottom:1px solid var(--line)}
+.mgr .mg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.mgr ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}.mgr li{padding:13px 0;border-bottom:1px solid var(--line);font-size:17px}
+.mgr .sub{color:#33373b;margin:10px 0 24px;max-width:46ch}
+@media(max-width:900px){.mgr .mg{grid-template-columns:1fr;gap:28px}}
 @media(max-width:900px){.archhead,.svcgrid{grid-template-columns:1fr;gap:36px}.archhead img{max-width:320px}.howto ol{grid-template-columns:1fr}}
