@@ -461,6 +461,90 @@ Tell us how your family lives, and we will tell you which neighbourhood to look 
 
 Sources: Generalitat de Catalunya, Housing Secretariat, from Land Registry data (Col·legi de Registradors): average price per built m² of registered home sales, January–June 2026, published on [Barcelona City Council’s open data portal](https://opendata-ajuntament.barcelona.cat/) (CC BY 4.0). Park facilities: Barcelona City Council park pages (for example [Parc de Diagonal Mar](https://barcelona.cat/en/que-pots-fer-a-bcn/parcs-i-jardins/parc-de-diagonal-mar-99085102712)). Parc del Centre del Poblenou is officially in the neighbouring Provençals del Poblenou. The views on each neighbourhood are mine.
 
+## 12 checks before you sign the arras contract in Barcelona
+
+By Oliver Schuster, 6 December 2026. Page: https://bullokproperties.es/blog/checklist-before-signing-arras-barcelona/
+
+**The short answer:** before you sign the arras, check who is selling, what kind of arras you are signing, what the land registry and the certificates say, the state of the building and its community of owners, and the terms that protect your deposit. Twelve checks, in four groups.
+
+Before the arras, you can still ask for anything. After it, you are negotiating from inside a contract. And in Catalonia, a deposit only lets you walk away if the contract says so expressly. So the checks come first.
+
+### What you are signing
+
+- **The seller.** Is the person signing the registered owner, and are all the owners signing?
+- **The offer you already made.** Did you sign a purchase offer? Was it accepted, and does it already bind you?
+- **The type of arras.** Does the contract expressly allow withdrawal? What happens to the deposit on each side?
+
+### What the papers say
+
+- **Land Registry extract.** A current nota simple. Who owns the flat, and which mortgages or charges sit on it?
+- **Registry, cadastre and reality.** Do the surface, the rooms and the terrace match in all three?
+- **Certificates.** A valid occupancy certificate (cédula de habitabilidad) and energy certificate.
+
+### The building around the flat
+
+- **Building inspection (ITE).** Has the building passed? Is work pending? Have a technician look at the flat too.
+- **The owners’ community.** Recent minutes, debts, the statutes, and extra charges already voted (derramas).
+- **Past renovations.** Were they done with permits, and do they comply with planning rules?
+
+### The terms that protect you
+
+- **What you receive.** Free of tenants and occupants? What stays in the flat?
+- **Financing and review conditions.** If the mortgage is refused or a check fails, is the full deposit returned? In writing.
+- **Where the deposit sits.** Who holds it, when is it released, and what are the dates and extensions?
+
+Each check is a question worth asking before your money moves. Some you can answer yourself from the documents. Others need a technical architect, or a lawyer to read the contract.
+
+Why the type of arras matters so much, and what Catalan law says about a refused mortgage: [The arras contract in Barcelona: what you sign, and when](https://bullokproperties.es/blog/arras-contract-explained/).
+
+General information, not legal advice. Every contract has to be read on its own terms by a qualified professional.
+
+Sources: [Law 3/2017, Book Six of the Civil Code of Catalonia (BOE)](https://www.boe.es/buscar/act.php?id=BOE-A-2017-2466), articles 621-8 and 621-49.
+
+## Home inspection in Barcelona: what it covers, and what it does not
+
+By Oliver Schuster, 6 December 2026. Page: https://bullokproperties.es/blog/home-inspection-barcelona/
+
+**The short answer:** a home inspection (in Spanish, *inspección de vivienda*) is a visit by a technical architect who looks at the flat and the building: structure, damp, installations, and what a renovation would have to deal with. In Barcelona, where most buyers purchase a flat in an older building, the building and its community of owners matter as much as the flat. Do it before you make an offer, pay a reservation or sign the arras contract.
+
+### What the inspection looks at
+
+- **The flat:** structure, damp, installations, and what a renovation would have to deal with.
+
+- **The building:** its condition, its technical building inspection (*ITE*), and the parts a viewing does not show, such as the roof and the inner courtyards.
+
+### What an inspection alone does not cover
+
+A flat is also a building, a community of owners and a set of contracts. An inspection does not tell you:
+
+- what the land registry extract (*nota simple*) says about ownership and charges, and whether it matches what you were shown;
+
+- which works and extra levies (*derramas*) the community has agreed or is discussing;
+
+- what the offer, the reservation and the arras contract commit you to.
+
+That is why our INSPECT service combines the home inspection with a full review of the documents and a review of the contracts by an independent practising lawyer, and ends with one conclusion.
+
+### A real example
+
+In one flat we reviewed in Barcelona, our technical architect went up to the shared roof and into the inner courtyards: peeling waterproofing, render coming away from the walls, decaying timber lintels. His indicative estimate for the community was €62,000–67,000, and the building's inspection was still pending. None of it was visible on a viewing. [Read the case](https://bullokproperties.es/cases/flat-with-the-questions-on-the-roof/)
+
+### When to do it, and how long it takes
+
+Before the first signature that commits you. With BULLOK you receive the dossier within 48 hours of us having all the documents and making the visit, with drafts on the way so urgent findings do not wait. Tell us your date first: we say what can be done in the time you have.
+
+### What it costs with BULLOK
+
+INSPECT costs €2,474, VAT included, as a fixed fee: the home inspection and technical report, the full document review, the lawyer's contract review, a diagnosis of each material risk and a conclusion. No commission and no success fee. [Compare the three levels](https://bullokproperties.es/#services)
+
+### What an inspection cannot do
+
+No inspection can guarantee that a property has no problems. We report what the documents and the inspection show, say where information is missing, and leave open what cannot be checked.
+
+In BULLOK's INSPECT and ADVISE services, the inspection is done by Christian Díaz Ruiz, technical architect (CAATEEB no. 12310), who signs the technical report.
+
+Sources: The services, timing and prices described here are those published on [bullokproperties.es](https://bullokproperties.es/#services). The example is our own case, shared with the clients’ permission.
+
 ---
 
 # Contact
