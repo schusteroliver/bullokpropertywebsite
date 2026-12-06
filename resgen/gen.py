@@ -3,6 +3,7 @@
 import re, os, json, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from blog import ART
+from arch import ARCH, CSS as ARCH_CSS
 
 R = '/home/claude/schusteroliver/bullokpropertywebsite'
 SITE = 'https://bullokproperties.es'
@@ -88,25 +89,26 @@ css += r'''
 @media(max-width:980px){.cards{grid-template-columns:1fr 1fr}.gwrap{grid-template-columns:1fr;gap:40px}.gwrap .cov{max-width:380px}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}.phead{padding:44px 0 40px}.gbox{grid-template-columns:84px 1fr}.prose>p,.prose li{font-size:17px}.hubnav{gap:20px}}
 '''
+css += ARCH_CSS
 open(R + '/assets/res.css', 'w', encoding='utf-8').write(css)
 
 # ---------------------------------------------------------------- UI strings
 U = {
- 'en': dict(nav=[('#stage', 'Your step'), ('#case', 'Real cases'), ('RES', 'Resources'), ('#team', 'Who we are'), ('#services', 'Services and prices'), ('#faq', 'Questions')],
+ 'en': dict(nav=[('#stage', 'Your step'), ('#case', 'Real cases'), ('RES', 'Resources'), ('ARCH', ARCH['en']['nav']), ('#team', 'Who we are'), ('#services', 'Services and prices'), ('#faq', 'Questions')],
    contact='Contact us', hub='/resources/', hubname='Resources', guides='Guides', cases='Cases', blog='Blog', menu='Menu', guide='Guide', case='Case', article='Article',
    hubtitle='Learn before you buy.', hublede='Free guides to download, real cases from our work in Barcelona, and short articles on the questions buyers ask us.',
    gintro='Free PDFs. No sign-up, no email needed.', cintro='Real purchases we reviewed in Barcelona, shared with the clients’ permission.', bintro='Short answers to the questions we hear most.',
    band_h='Found a home? Tell us before you sign.', band_p='Send the listing and your date. We reply within one working day.', band_b='Send us the listing', wa='WhatsApp',
    by='Oliver Schuster', byrole='Founder, BULLOK Properties', src='Sources', dl='Download the PDF', free='Free · no sign-up', inside='What’s inside', more_c='More cases', more_b='More articles',
    readguide='Free guide', alsoin='Also in', hubdesc='Free guides, real cases and articles for people buying a home in Barcelona.', allres='All resources'),
- 'es': dict(nav=[('#stage', 'Tu momento'), ('#case', 'Casos reales'), ('RES', 'Recursos'), ('#team', 'Quiénes somos'), ('#services', 'Servicios y precios'), ('#faq', 'Preguntas')],
+ 'es': dict(nav=[('#stage', 'Tu momento'), ('#case', 'Casos reales'), ('RES', 'Recursos'), ('ARCH', ARCH['es']['nav']), ('#team', 'Quiénes somos'), ('#services', 'Servicios y precios'), ('#faq', 'Preguntas')],
    contact='Contacto', hub='/es/recursos/', hubname='Recursos', guides='Guías', cases='Casos', blog='Blog', menu='Menú', guide='Guía', case='Caso', article='Artículo',
    hubtitle='Aprende antes de comprar.', hublede='Guías gratuitas para descargar, casos reales de nuestro trabajo en Barcelona y artículos breves sobre las preguntas que nos hacen los compradores.',
    gintro='PDF gratuitos. Sin registro y sin dejar tu email.', cintro='Compras reales que revisamos en Barcelona, compartidas con permiso de los clientes.', bintro='Respuestas breves a las preguntas que más oímos.',
    band_h='¿Has encontrado casa? Cuéntanoslo antes de firmar.', band_p='Envíanos el anuncio y tu fecha. Respondemos en un día laborable.', band_b='Envíanos el anuncio', wa='WhatsApp',
    by='Oliver Schuster', byrole='Fundador, BULLOK Properties', src='Fuentes', dl='Descargar el PDF', free='Gratis · sin registro', inside='Qué contiene', more_c='Más casos', more_b='Más artículos',
    readguide='Guía gratuita', alsoin='También en', hubdesc='Guías gratuitas, casos reales y artículos para quien compra vivienda en Barcelona.', allres='Todos los recursos'),
- 'de': dict(nav=[('#stage', 'Ihr Schritt'), ('#case', 'Echte Fälle'), ('RES', 'Wissen'), ('#team', 'Wer wir sind'), ('#services', 'Leistungen und Preise'), ('#faq', 'Fragen')],
+ 'de': dict(nav=[('#stage', 'Ihr Schritt'), ('#case', 'Echte Fälle'), ('RES', 'Wissen'), ('ARCH', ARCH['de']['nav']), ('#team', 'Wer wir sind'), ('#services', 'Leistungen und Preise'), ('#faq', 'Fragen')],
    contact='Kontakt', hub='/de/wissen/', hubname='Wissen', guides='Ratgeber', cases='Fälle', blog='Blog', menu='Menü', guide='Ratgeber', case='Fall', article='Artikel',
    hubtitle='Erst verstehen, dann kaufen.', hublede='Kostenlose Ratgeber zum Herunterladen, echte Fälle aus unserer Arbeit in Barcelona und kurze Artikel zu den Fragen, die Käufer uns stellen.',
    gintro='Kostenlose PDFs. Ohne Anmeldung, ohne E-Mail.', cintro='Echte Käufe, die wir in Barcelona geprüft haben, mit Zustimmung der Kunden.', bintro='Kurze Antworten auf die Fragen, die wir am häufigsten hören.',
@@ -196,6 +198,7 @@ def url_of(kind, key, l):
     if kind == 'guide': return GUIDES[key][l]['slug']
     if kind == 'case': return CASES[key][l]['slug']
     if kind == 'blog': return ART[key][l]['slug']
+    if kind == 'arch': return ARCH[l]['slug']
 
 def links(s, l):
     return re.sub(r'\{case:(\w+)\}', lambda m: CASES[m.group(1)][l]['slug'], s)
@@ -205,11 +208,15 @@ def page(l, kind, key, title, desc, body, og_img, jsonld=None, extra_js=''):
     u = U[l]; me = url_of(kind, key, l)
     alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{SITE}{url_of(kind, key, x)}">\n' for x in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{url_of(kind, key, "en")}">\n'
-    nav = ''.join(f'<a href="{u["hub"] if h == "RES" else HOME[l] + h}"{" aria-current=\"page\"" if h == "RES" else ""}>{t}</a>' for h, t in u['nav'])
+    def _href(h): return u['hub'] if h == 'RES' else ARCH[l]['slug'] if h == 'ARCH' else HOME[l] + h
+    def _cur(h): return (h == 'ARCH' and kind == 'arch') or (h == 'RES' and kind != 'arch')
+    nav = ''.join(f'<a{" class=\"sec\"" if h in ("#case", "ARCH", "#faq") else ""} href="{_href(h)}"{" aria-current=\"page\"" if _cur(h) else ""}>{t}</a>' for h, t in u['nav'])
     nav += f'<a class="navcontact" href="{HOME[l]}#contact">{u["contact"]}</a>'
     lang = ''.join(f'<a href="{url_of(kind, key, x)}" hreflang="{x}"{" aria-current=\"true\"" if x == l else ""}>{x.upper()}</a>' for x in LANGS)
     crumbs = [{'@type': 'ListItem', 'position': 1, 'name': 'BULLOK Properties', 'item': SITE + HOME[l]}, {'@type': 'ListItem', 'position': 2, 'name': u['hubname'], 'item': SITE + u['hub']}]
-    if kind != 'hub':
+    if kind == 'arch':
+        crumbs = [crumbs[0], {'@type': 'ListItem', 'position': 2, 'name': ARCH[l]['nav'], 'item': SITE + me}]
+    elif kind != 'hub':
         crumbs.append({'@type': 'ListItem', 'position': 3, 'name': title, 'item': SITE + me})
     blocks = ([jsonld] if jsonld else []) + [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': crumbs}]
     ld = f'<script type="application/ld+json">{json.dumps(blocks, ensure_ascii=False)}</script>\n'
@@ -349,6 +356,30 @@ for l in LANGS:
         ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': d['title'], 'description': d['desc'], 'url': SITE + d['slug'], 'inLanguage': l, 'datePublished': a['date'], 'author': {'@type': 'Person', 'name': 'Oliver Schuster', 'url': 'https://www.linkedin.com/in/oliver-schuster-mba-2686642/'}, 'publisher': ORG, 'image': SITE + img}
         built.append(write(d['slug'], page(l, 'blog', k, d['title'], d['desc'], body, img, ld)))
 
+
+# ---------------------------------------------------------------- architecture page
+for l in LANGS:
+    a = ARCH[l]
+    body = f"""<section class="phead"><div class="wrap archhead">
+  <div><h1>{a['h1']}</h1><p class="lede">{a['lede']}</p><p class="hubnav"><a href="#buyers">{a['nav1']}</a><a href="#communities">{a['nav2']}</a></p></div>
+  <figure><img src="/assets/christian.jpg" alt="Christian Díaz Ruiz" width="800" height="800"><figcaption class="cap"><b>{a['who']}</b>{a['role']}</figcaption></figure>
+</div></section>
+<div class="wrap svcgrid" id="buyers">
+  <div><h2>{a['g1']}</h2><p class="sub">{a['g1p']}</p><ul>{''.join(f'<li>{x}</li>' for x in a['s1'])}</ul></div>
+  <div><h2>{a['g2']}</h2><p class="sub">{a['g2p']}</p><ul>{''.join(f'<li>{x}</li>' for x in a['s2'])}</ul></div>
+</div>
+<section class="howto"><div class="wrap"><h2>{a['how']}</h2><ol>{''.join(f'<li>{x}</li>' for x in a['how_p'])}</ol></div></section>
+<section class="mgr" id="communities"><div class="wrap mg">
+  <div><h2>{a['g3']}</h2><p class="sub">{a['g3p']}</p><p>{a['g3c']}</p><p style="margin-top:20px"><a class="btn" href="{HOME[l]}#contact">{a['g3b']}</a></p></div>
+  <ul>{''.join(f'<li>{x}</li>' for x in a['s3'])}</ul>
+</div></section>
+<div class="wrap archnote"><p>{a['note']}</p><p class="buy"><b>{a['more']}</b>{a['more_p']} <a class="textlink" href="{HOME[l]}#services">{a['more_l']}</a></p></div>"""
+    ld = {'@context': 'https://schema.org', '@type': 'Service', 'name': a['title'], 'description': a['desc'], 'url': SITE + a['slug'], 'areaServed': 'Barcelona', 'inLanguage': l,
+          'provider': {'@type': 'Person', 'name': 'Christian Díaz Ruiz', 'jobTitle': 'Arquitecto Técnico e Ingeniero de Edificación'}, 'broker': ORG}
+    pg = page(l, 'arch', None, a['title'], a['desc'], body, '/assets/christian.jpg', ld)
+    pg = pg.replace(U[l]['band_p'], a['band_p']).replace(U[l]['band_h'], a['band_h']).replace('>' + U[l]['band_b'] + '<', '>' + a['band_b'] + '<')
+    built.append(write(a['slug'], pg))
+
 # section index addresses that would otherwise 404 (/guides/, /cases/, /blog/ …) → hub anchors
 for l, pairs in {'en': [('/guides/', 'guides'), ('/cases/', 'cases'), ('/blog/', 'blog')], 'es': [('/es/guias/', 'guides'), ('/es/casos/', 'cases'), ('/es/blog/', 'blog')], 'de': [('/de/ratgeber/', 'guides'), ('/de/faelle/', 'cases'), ('/de/blog/', 'blog')]}.items():
     for p, a in pairs:
@@ -358,7 +389,7 @@ json.dump(built, open(os.path.dirname(__file__) + '/built.json', 'w'), indent=1)
 print(len(built), 'pages'); print('\n'.join(built))
 
 # ---------------------------------------------------------------- sitemap (homepages + all resource pages)
-groups = [('hub', None)] + [('guide', k) for k in GUIDES] + [('case', k) for k in CASES] + [('blog', k) for k in ART]
+groups = [('hub', None), ('arch', None)] + [('guide', k) for k in GUIDES] + [('case', k) for k in CASES] + [('blog', k) for k in ART]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 def entry(loc, alts, mod):
     out = [f'  <url>', f'    <loc>{SITE}{loc}</loc>', f'    <lastmod>{mod}</lastmod>']

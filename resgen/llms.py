@@ -61,6 +61,7 @@ BULLOK does not sell, list or search for property, and takes no payment from sel
 - [Startseite (Deutsch)]({SITE}/de/)
 - [Frequently asked questions]({SITE}/#faq): arras contract, nota simple, ITE, home inspection, timing
 - [Resources: guides, cases and blog]({L('hub', None)})
+- [Architecture and renovation]({L('arch', None)}): Christian Díaz, architect in Barcelona since 2008 – renovation budgets, reports, ITE and habitability before you buy; licences, projects and site management after; for property managers and communities of owners: ITE, façade rehabilitation, lift projects, building logbook
 
 ## Free guides (PDF, no sign-up)
 
